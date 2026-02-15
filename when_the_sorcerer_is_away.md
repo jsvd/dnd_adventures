@@ -470,7 +470,9 @@ The spectator patrols the manor rather than waiting at a fixed point. When the p
 | 3 | Kitchen, blocking the direct cellar route |
 | 4 | Ground-floor corridor, between study and dining room |
 
-The spectator moves every 10 minutes (or when the party triggers noise). If the party is cautious (Stealth DC 12 for the group), they can avoid it. If they encounter it early, it delivers its warning telepathically — **"You will explain yourselves. Or you will be removed."** — then moves on, giving them one chance before attacking. The full confrontation happens in Act 4.
+The spectator moves every 10 minutes (or when the party triggers noise). If the party is cautious (Stealth DC 12 for the group), they can avoid it.
+
+**If the party encounters it early:** The spectator attacks immediately (telepathically declaring **"More intruders. You will be removed."**). Roll initiative. At the end of Round 1, the adult Kenku (hearing the confrontation from the cellar) mimics the sorcerer's voice: **"STAND DOWN!"** or **"Vorn commands: withdraw!"** The spectator freezes mid-action, eyes flickering in confusion — it hears its master's voice *again*, triggering memories of the break-in. It retreats to another location (reroll d4), muttering telepathically *"The voice... not real... not real..."* The party is left confused but unharmed. The full confrontation still happens in Act 4.
 
 \column
 
@@ -482,18 +484,9 @@ The spectator moves every 10 minutes (or when the party triggers noise). If the 
 
 **Kitchen.** An enchanted kettle sits on the cold stove. If anyone approaches, it heats itself and pours a cup of tea. Accepting triggers a recorded voice — the sorcerer's, warm and distracted: *"Welcome home. The cellar stores are stocked if you need anything. I'll be in the workshop."* This voice is useful later: the Kenku can mimic it, and the spectator recognizes it.
 
-**Study.** Scattered papers on curse theory and enchantment mechanics. The party finds the sorcerer's research notes:
+**Study.** Scattered papers on curse theory and enchantment mechanics. Half-finished diagrams of magical patterns. A workbench cluttered with components. Books on enchantment theory, planar mechanics, arcane linguistics.
 
-{{descriptive
-##### The Sorcerer's Notes
-*"The Kenku curse fascinates me. Not the cruelty of it — that's common enough among divine punishments — but the specificity. They lost their voices, yes. But they kept their minds. They can think original thoughts. They simply cannot express them.*
-
-*Telepathy bypasses vocalization entirely. If a Kenku could project thought directly, would the curse recognize it as speech? Or would it slip through?*
-
-*Theoretical. I have no Kenku to test this on, and no reason to seek one out."*
-}}
-
-The notes also reference *"the passage behind the third shelf — I really must fix that latch."* A DC 14 Investigation check on the bookcase reveals the hidden passage to the cellar. Characters who read the notes carefully find it automatically.
+A DC 14 Investigation check on the bookcase reveals a hidden passage behind the third shelf — the latch is loose, and careful examination shows recent disturbance in the dust pattern. This passage leads down to the cellar.
 
 {{pageNumber,auto}}
 {{footnote PART 2 | THE CHAOTIC MANOR}}
@@ -740,9 +733,7 @@ The sorcerer is present. The Kenku are free. The question is what happens next. 
 3. **Say nothing** and let the sorcerer decide on his own (he will help, but more slowly and cautiously)
 4. **Turn them over** to the spectator as intruders (morally ugly, but an option)
 
-Aldric's own research notes (found in the study) theorize about this exact situation. When the party points this out, the wheels turn fast.
-
-When he understands why they came (for the fledgling, for hope) something shifts in his expression.
+When he understands why they came (for the fledgling, for hope) something shifts in his expression. He's studied curses for decades. Enchantments. The nature of magic itself. And here, standing in his cellar, is a problem he's never encountered but has all the tools to solve.
 
 He asks to see the fledgling. He looks at her for a long moment.
 
@@ -959,18 +950,18 @@ ___
 **CR** :: 1
 ___
 ### Actions
-***Fearsome Claw.*** *Melee Attack:* +3 to hit, reach 5 ft. *Hit:* 6 (2d4 + 1) Slashing damage, and the target has the Frightened condition until the end of the scarecrow's next turn.
+***Fearsome Claw.*** *Melee Attack Roll:* +3, reach 5 ft. *Hit:* 6 (2d4 + 1) Slashing damage, and the target has the Frightened condition until the end of the scarecrow's next turn.
 
-***Glitching Glare (Modified).*** *Wisdom Save:* DC 11 *with advantage*, one creature within 30 ft. *Failure:* The target has the Frightened condition until the end of the scarecrow's next turn. While Frightened, the target has the Paralyzed condition.
+***Glitching Glare (Modified).*** *Wisdom Saving Throw:* DC 11 *with advantage*, one creature the scarecrow can see within 30 feet. *Failure:* The target has the Frightened condition until the end of the scarecrow's next turn. While Frightened, the target has the Paralyzed condition.
 }}
 
 \column
 
 ## Weakened Rug of Smothering
 
-Use the standard **Rug of Smothering** stat block with the following modifications:
+Use the standard **Rug of Smothering** (MM'25) stat block with the following modifications:
 
-- **Hit Points:** 18 (reduced from 27)
+- **Hit Points:** 22 (reduced from 27 due to days of grappling furniture)
 - The rug is already grappling furniture when combat begins
 - On its first turn, it must use its action to release the furniture before it can attack
 
@@ -979,21 +970,23 @@ Use the standard **Rug of Smothering** stat block with the following modificatio
 *Large Construct, Unaligned*
 ___
 **Armor Class** :: 12
-**Hit Points** :: 18 (reduced from 27)
+**Hit Points** :: 22 (4d10)
 **Speed** :: 10 ft.
-**Initiative** :: +4
+**Initiative** :: +2 (12)
 ___
 |STR|DEX|CON|INT|WIS|CHA|
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |17 (+3)|14 (+2)|10 (+0)|1 (-5)|3 (-4)|1 (-5)|
 ___
-**Immunities** :: Poison, Psychic; Blinded, Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned
-**Senses** :: Blindsight 60 ft. (can't see beyond), Passive Perception 6
+**Immunities** :: Poison, Psychic; Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned
+**Senses** :: Blindsight 60 ft., Passive Perception 6
 **Languages** :: —
-**CR** :: 2 (reduced effective difficulty due to weakened state)
+**CR** :: 2 (XP 450; PB +2)
 ___
 ### Actions
-***Smother.*** *Melee Attack:* +5 to hit, reach 5 ft., one Medium or smaller creature. *Hit:* The creature is grappled (escape DC 13). Until this grapple ends, the target is Restrained, Blinded, and at risk of suffocating, and the rug can't smother another target. At the start of each of the target's turns, the target takes 10 (2d6 + 3) Bludgeoning damage. The rug takes only half the damage dealt to it (rounded down), and the creature grappled by the rug takes the other half.
+***Smother.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 10 (2d6 + 3) Bludgeoning damage. If the target is a Medium or smaller creature, the rug can give it the Grappled condition (escape DC 13) instead of dealing damage. Until the grapple ends, the target has the Blinded and Restrained conditions, is suffocating, and takes 10 (2d6 + 3) Bludgeoning damage at the start of each of its turns. The rug can smother only one creature at a time.
+
+While grappling the target, the rug can't take this action, the rug halves the damage it takes (round down), and the target takes the same amount of damage.
 }}
 
 {{pageNumber,auto}}
@@ -1026,44 +1019,44 @@ What doesn't work: Lying. Claiming to speak for the sorcerer. Using the sorcerer
 
 {{monster,frame
 ## Confused Spectator
-*Medium Aberration, Lawful Neutral*
+*Medium Aberration (Beholder), Lawful Neutral*
 ___
-**Armor Class** :: 14 (natural armor)
-**Hit Points** :: 39 (6d8 + 12)
-**Speed** :: 0 ft., fly 30 ft. (hover)
-**Initiative** :: +2
+**Armor Class** :: 14
+**Hit Points** :: 45 (7d8 + 14)
+**Speed** :: 5 ft., Fly 30 ft. (hover)
+**Initiative** :: +2 (12)
 ___
 |STR|DEX|CON|INT|WIS|CHA|
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |8 (-1)|14 (+2)|14 (+2)|13 (+1)|14 (+2)|11 (+0)|
 ___
 **Skills** :: Perception +6
-**Immunities** :: Prone
+**Immunities** :: Exhaustion, Prone
 **Senses** :: Darkvision 120 ft., Passive Perception 16
-**Languages** :: Deep Speech, Undercommon, telepathy 120 ft.
-**CR** :: 3
+**Languages** :: Deep Speech, Undercommon; telepathy 120 ft.
+**CR** :: 3 (XP 700; PB +2)
 ___
-***Create Food and Water.*** The spectator magically creates enough food and water to sustain itself for 24 hours.
-
 ***Confused State (Partial or Full Trust).*** If the party earned at least partial Kenku trust, the spectator wastes its first turn in combat as mimicked voices paralyze it with indecision. It also has disadvantage on Bite attacks for the rest of the fight.
 
 ***Kenku Interference (Full Trust Only).*** If the party earned full Kenku trust, the spectator also has disadvantage on Eye Ray attacks as the Kenku actively distract it with sustained mimicked voices throughout the fight.
 
 ### Actions
-***Bite.*** *Melee Attack:* +1 to hit, reach 5 ft. *Hit:* 2 (1d6 - 1) Piercing damage.
+***Multiattack.*** The spectator uses Eye Rays twice.
 
-***Eye Rays.*** The spectator shoots up to two of the following magical eye rays at one or two creatures it can see within 90 ft. It can use each ray only once on a turn.
+***Bite.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 5 (1d6 + 2) Piercing damage.
 
-*1. Confusion Ray.* *Wisdom Save:* DC 13. *Failure:* The target can't take reactions until the end of its next turn. On its turn, the target can't move, and it uses its action to make a melee or ranged attack against a randomly determined creature within range. If the target can't attack, it does nothing on its turn.
+***Eye Rays.*** The spectator randomly shoots one of the following magical rays at a target it can see within 90 feet of itself (roll 1d4; reroll if the spectator has already used that ray during this turn):
 
-*2. Paralyzing Ray.* *Constitution Save:* DC 13. *Failure:* The target is Paralyzed for 1 minute. The target repeats the saving throw at the end of each of its turns, ending the effect on itself on a success.
+*1: Confusion Ray.* *Wisdom Saving Throw:* DC 12. *Failure:* 5 (2d4) Psychic damage, and the target can't take Reactions until the end of its next turn. On its next turn, the target can't move, and it uses its action to make a melee or ranged attack against a randomly determined creature within range. If the target can't attack, it does nothing on that turn.
 
-*3. Fear Ray.* *Wisdom Save:* DC 13. *Failure:* The target is Frightened for 1 minute. The target repeats the saving throw at the end of each of its turns, ending the effect on itself on a success.
+*2: Paralyzing Ray.* *Constitution Saving Throw:* DC 12. *Failure:* The target has the Paralyzed condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.
 
-*4. Wounding Ray.* *Constitution Save:* DC 13. *Failure:* 16 (3d10) Necrotic damage. *Success:* Half damage.
+*3: Fear Ray.* *Wisdom Saving Throw:* DC 12. *Failure:* 5 (2d4) Psychic damage, and the target has the Frightened condition until the end of its next turn.
+
+*4: Wounding Ray.* *Constitution Saving Throw:* DC 12. *Failure:* 16 (3d10) Necrotic damage. *Success:* Half damage.
 
 ### Reactions
-***Spell Reflection.*** If the spectator makes a successful saving throw against a spell, or a spell attack misses it, the spectator can choose another creature (including the spellcaster) it can see within 30 feet of it. The spell targets the chosen creature instead of the spectator. If the spell forced a saving throw, the chosen creature makes its own save. If the spell was an attack, the attack roll is rerolled against the chosen creature.
+***Spell Reflection.*** *Trigger:* The spectator succeeds on a saving throw against a spell, or a spell's attack roll misses it. *Response—Dexterity Saving Throw:* DC 12, one creature the spectator can see within 120 feet. *Failure:* 10 (3d6) Force damage.
 }}
 
 {{pageNumber,auto}}
@@ -1281,13 +1274,13 @@ The fledgling's survival is the emotional heart of this adventure. If the party'
 
 ## System Reference Document
 
-This adventure is designed for use with the fifth edition of the world's greatest roleplaying game. It uses rules and creature stat blocks available in the System Reference Document (SRD 5.1) published under the Creative Commons license (CC-BY-4.0) by Wizards of the Coast.
+This adventure is designed for use with the fifth edition of the world's greatest roleplaying game. It uses rules and creature stat blocks available in the System Reference Document (SRD 5.2.1) published under the Creative Commons license (CC-BY-4.0) by Wizards of the Coast.
 
 **Creatures used from the SRD:** Animated Armor, Flying Sword, Rug of Smothering, Scarecrow, Spectator. The Spectator is derived from the Beholder family but is included in the SRD and is available for use under the CC-BY-4.0 license.
 
 ## Licensing
 
-This work is published under the **Creative Commons Attribution 4.0 International License (CC-BY-4.0)**, consistent with the SRD 5.1 license terms. You are free to share and adapt this material for any purpose, including commercially, as long as you provide attribution.
+This work is published under the **Creative Commons Attribution 4.0 International License (CC-BY-4.0)**, consistent with the SRD 5.2.1 license terms. You are free to share and adapt this material for any purpose, including commercially, as long as you provide attribution.
 
 If distributing on **DMs Guild**, note that DMs Guild has its own license terms that supersede CC-BY-4.0 for content published on that platform. Review their Community Content Agreement before publishing.
 
@@ -1297,7 +1290,7 @@ All artwork in this adventure is **AI-generated**. Some publishing platforms (in
 
 ## Attribution
 
-*When the Sorcerer's Away* uses material from the Systems Reference Document 5.1 ("SRD 5.1") by Wizards of the Coast LLC, available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License.
+*When the Sorcerer's Away* uses material from the Systems Reference Document 5.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License.
 
 {{pageNumber,auto}}
 {{footnote APPENDIX F | LEGAL}}

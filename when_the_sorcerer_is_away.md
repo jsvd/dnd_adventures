@@ -22,6 +22,11 @@
   box-shadow: none;
 	filter: drop-shadow(2px 4px 6px #888);
 }
+
+.block.monster.frame {
+  box-shadow: none;
+	filter: drop-shadow(2px 4px 6px #888);
+}
 </style>
 
 

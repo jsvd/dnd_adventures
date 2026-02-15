@@ -1,3 +1,14 @@
+<style>
+.intro-columns {
+  text-align: left;
+  column-count: 2;
+  column-gap: 1cm;
+}
+.intro-columns .note {
+  column-span: all;
+}
+</style>
+
 {{frontCover}}
 
 # When the Sorcerer's Away
@@ -27,15 +38,12 @@ ___
 Written for new players and new Dungeon Masters, this adventure takes a party from level 1 to level 3 over approximately 6 hours of play.
 
 The adventure prioritizes clear structure with defined goals, escalating stakes across two sessions, a mix of combat, exploration, and roleplay, moral complexity without grimdark tone, and an emotional payoff that rewards player investment.
+:::
+<div class="intro-columns">
 
-{{pageNumber,auto}}
-{{footnote WHEN THE SORCERER'S AWAY}}
-
-\page
-
-# Introduction
+### At a Glance
+::
 {{note
-##### At a Glance
 **Players:** 4–5 | **Levels:** 1 → 3 | **Duration:** ~6 hours (two sessions)
 :
 **You need:** 2024 Player's Handbook and Monster Manual (or SRD equivalents), the stat blocks in Appendix B, and maps or theater-of-the-mind descriptions. See **Appendix A** for full NPC details.
@@ -48,7 +56,9 @@ The adventure prioritizes clear structure with defined goals, escalating stakes 
 A long rest occurs naturally between parts via the manor's nightfall lockdown.
 }}
 
-## The Premise
+\column
+
+### The Premise
 
 A reclusive sorcerer left his manor yesterday morning, the first time in years. Without his presence to stabilize them, his self-running enchantments have been degrading since. Unknown to anyone, a small group of Kenku broke into the manor that same evening, seeking help for a curse that has stolen their voices. Their presence accelerated the chaos, panicked the manor's guardian, and left them trapped inside. Today, the enchantments have fully broken loose, spilling animated objects into the village festival.
 
@@ -64,8 +74,10 @@ The adventure moves through three tonal phases:
 
 **Moral complexity and emotional payoff** (Part 2, Acts 4-5): The Kenku aren't villains, the spectator isn't evil, and the resolution depends on the party's choices.
 
+</div>
+
 {{pageNumber,auto}}
-{{footnote INTRODUCTION}}
+{{footnote WHEN THE SORCERER'S AWAY}}
 
 \page
 

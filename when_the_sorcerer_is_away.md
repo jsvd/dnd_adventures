@@ -7,7 +7,23 @@
 .intro-columns .note {
   column-span: all;
 }
+
+.intro-columns #at-a-glance {
+  font-size: .75cm;
+  line-height: .98em;
+  font-family: 'MrEavesRemake';
+  font-weight: bold;
+  letter-spacing: 0cm;
+  text-align: left;
+}
+
+
+.block.note {
+  box-shadow: none;
+	filter: drop-shadow(2px 4px 6px #888);
+}
 </style>
+
 
 {{frontCover}}
 
@@ -15,7 +31,6 @@
 
 ## A Two-Part Introductory Adventure
 ## For Levels 1–3
-
 ___
 
 {{banner HOMEBREW}}
@@ -31,17 +46,19 @@ For the world's greatest roleplaying game
 {{insideCover}}
 
 # When the Sorcerer's Away
-
+:
 ##### A two-session introductory adventure for 4-5 level 1 characters
 ___
 
+:
 Written for new players and new Dungeon Masters, this adventure takes a party from level 1 to level 3 over approximately 6 hours of play.
 
 The adventure prioritizes clear structure with defined goals, escalating stakes across two sessions, a mix of combat, exploration, and roleplay, moral complexity without grimdark tone, and an emotional payoff that rewards player investment.
 :::
+
 <div class="intro-columns">
 
-### At a Glance
+## At a Glance
 ::
 {{note
 **Players:** 4–5 | **Levels:** 1 → 3 | **Duration:** ~6 hours (two sessions)
@@ -86,7 +103,7 @@ The adventure moves through three tonal phases:
 # Part 1:
 # Festival in Chaos
 
-![Part 1 cover](https://raw.githubusercontent.com/jsvd/dnd_adventures/main/images/part1_cover.png){position:absolute,top:0,left:0,width:100%}
+![Part 1 cover](https://raw.githubusercontent.com/jsvd/dnd_adventures/main/images/part1_cover.png){position:absolute,top:0px,left:0,width:100%}
 
 {{pageNumber,auto}}
 
@@ -446,7 +463,7 @@ Black feathers are scattered across the marble floor. A broken shortsword lies n
 ##### Teaching Moment: Grapple and Restrain
 This fight reinforces the grapple and restrain mechanics from the rug's smother attack. Remind players they can use the Help action to assist an ally in escaping, or attack the rug to force it to release.
 }}
-
+:
 {{note
 ##### Class Spotlight: Fighter / Barbarian
 Grapple escape and raw damage output. High-Strength characters can break free and destroy the rug while others struggle. Rage damage resistance also helps a grappled barbarian survive.
@@ -1333,7 +1350,4 @@ ___
 {{logo
 ![](/assets/naturalCritLogoWhite.svg)
 }}
-
-
-\column
 

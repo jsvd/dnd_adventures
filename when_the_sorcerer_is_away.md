@@ -13,7 +13,7 @@ ___
 For the world's greatest roleplaying game
 }}
 
-![cover image](https://raw.githubusercontent.com/jsvd/dnd_adventures/main/images/cover.png){position:absolute,top:0,left:0,height:100%}
+![cover image](https://raw.githubusercontent.com/jsvd/dnd_adventures/main/images/cover.png){position:absolute,top:0px,left:0px,height:120%}
 
 \page
 
@@ -663,7 +663,7 @@ If the party attempts to negotiate before or during combat, run a skill challeng
 
 Playing the **music box** from the workshop gives advantage on one Persuasion check during parley.
 }}
-
+:
 {{note
 ##### Class Spotlight: All Classes
 This is a multi-solution encounter. Fighters can tank the eye rays, casters can counter or exploit its confusion, rogues can use evidence and Investigation, and bards/clerics can attempt parley. Every archetype has a path to contribution.
@@ -786,9 +786,7 @@ The party reaches **level 3**. They've completed a two-part adventure, navigated
 | Cellar Door | — | — | Earn Kenku trust (affects spectator fight) |
 | Spectator | 1 × Confused Spectator | Hard (variable) | Fight or parley |
 | Resolution | — | — | Advocate for Kenku, give helm → emotional climax |
-
-\column
-
+::
 {{note
 ##### Teaching Moments Summary
 
@@ -803,12 +801,15 @@ The party reaches **level 3**. They've completed a two-part adventure, navigated
 | Part 2, Act 3 | Roleplay, creative communication |
 | Part 2, Act 4 | Boss fights, skill challenges |
 }}
+:
 
 ## Closing Notes
 
 This adventure is built to teach: fast first combat, clear clues, escalating stakes, and a finale with multiple solutions. Keep descriptions tight, call for simple DCs, reward clever play, and let the emotional moments breathe.
 
 The sorcerer's sadness, the Kenku's desperation, and the fledgling's silence are the heart of Part 2. Don't rush them. The mechanics exist to support the story, not replace it.
+
+\column
 
 ## Consequences and Failure
 
@@ -890,8 +891,6 @@ If the spectator drops the entire party, it does **not** kill unconscious PCs. I
 **Voice:** Mimicry only. Fragments of the sorcerer's recorded voice, sounds collected over years, the voices of the dead. Communicates through tone, sequence, and gesture as much as sound.
 
 **Role:** The party's window into the Kenku's story. Their bridge to earning trust.
-
-\column
 
 ## The Fledgling
 *The Child*
@@ -1005,7 +1004,7 @@ Use the standard **Spectator** stat block with the following modifications based
 | **None** | No modifications; spectator fights at full power |
 | **Partial** | Wastes first turn; disadvantage on Bite attacks |
 | **Full** | Wastes first turn; disadvantage on Bite AND Eye Ray attacks |
-
+::
 {{note
 ##### Roleplaying the Spectator
 The spectator isn't evil. It's been tricked, confused, and is now deeply suspicious of everyone. It genuinely believes it's protecting the manor.
@@ -1016,7 +1015,7 @@ What works: Evidence. Showing it the Kenku bodies. Explaining the timeline. Demo
 
 What doesn't work: Lying. Claiming to speak for the sorcerer. Using the sorcerer's name as a password.
 }}
-
+:
 {{monster,frame
 ## Confused Spectator
 *Medium Aberration (Beholder), Lawful Neutral*
@@ -1322,3 +1321,7 @@ ___
 {{logo
 ![](/assets/naturalCritLogoWhite.svg)
 }}
+
+
+\column
+

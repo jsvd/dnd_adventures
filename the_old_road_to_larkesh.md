@@ -31,7 +31,7 @@
 
 {{frontCover}}
 
-# Ashes on the Wind
+# The Old Road to Larkesh
 
 ## A Greyhawk Introductory Adventure
 ## For Levels 1–2
@@ -43,13 +43,13 @@ ___
 For the world's greatest roleplaying game
 }}
 
-![cover image](https://raw.githubusercontent.com/jsvd/dnd_adventures/main/images/ashes_cover.png){position:absolute,top:0px,left:0px,height:120%}
+![cover image](https://raw.githubusercontent.com/jsvd/dnd_adventures/main/images/old_road_to_larkesh_cover.png){position:absolute,top:0px,left:0px,height:120%}
 
 \page
 
 {{insideCover}}
 
-# Ashes on the Wind
+# The Old Road to Larkesh
 :
 ##### A one- or two-session adventure for 4–5 level 1 characters
 ___
@@ -70,17 +70,17 @@ Two teenagers have vanished from Bramble Hollow. Their trail leads to the Ruined
 **Goal:** Find the teenagers and bring them home.
 }}
 
-The three acts are outlined here. The encounters, map, and escape procedure still need to be developed before play; see page 7.
+Scenes and expected challenges appear on pages 5–7. Final statistics, a keyed map, and escape adjudication remain to be prepared; see page 9.
 
 \column
 
 ### The Adventure
 
-**Act I: Bramble Hollow.** The characters investigate the disappearance. Families, travelers, and physical evidence offer different ways to find the trail.
+**Act I: Bramble Hollow.** The characters speak with the teenagers’ families and a fearful smith, then search an abandoned camp for the wagon’s trail. The challenges are social and investigative.
 
-**Act II: Old Road.** Following that trail brings the party into contact with the kidnapping operation. The encounter can turn into a pursuit, interrogation, stealth approach, or fight.
+**Act II: Old Road.** A washed causeway tests how the party travels. A guarded supply cart can be watched, bypassed, questioned, or fought.
 
-**Act III: Ruined Tower of Larkesh.** The characters explore the tower and try to free the three captives. A green dragon wyrmling commands the site. Its parent, Vyrathis, may arrive, but a swift rescue can put the characters safely away before he does.
+**Act III: Tower of Larkesh.** The characters choose an entry, free three captives, and escape the site’s response. A green dragon wyrmling commands the tower. Its parent, Vyrathis, may arrive, but a swift rescue can put the characters safely away before he does.
 
 The scout can direct the survivors to a trusted contact in Rookroost. Delivering the warning offers a way into the larger campaign; bringing the teenagers home completes this adventure.
 
@@ -91,7 +91,7 @@ Begin with a personal rescue, then reveal a wider operation through the characte
 </div>
 
 {{pageNumber,auto}}
-{{footnote ASHES ON THE WIND | ADVENTURE OVERVIEW}}
+{{footnote THE OLD ROAD TO LARKESH | ADVENTURE OVERVIEW}}
 
 \page
 
@@ -115,28 +115,28 @@ Vyrathis's visit is part of the tower's situation, not a required confrontation.
 
 ### The Warning
 
-The independent scout was investigating similar disappearances for a trusted contact in Rookroost. Captured before reporting back, the scout now tries to save the teenagers and get a warning to that person. The contact may be associated with Rookroost's small Fharlanghn congregation; their identity and exact role await development. Travel to the city can begin a later chapter.
+Dain Harrow was investigating similar disappearances for a trusted contact in Rookroost. Captured before reporting back, he now tries to save the teenagers and get a warning to that person. The contact may be associated with Rookroost's small Fharlanghn congregation; their identity and exact role await development. Travel to the city can begin a later chapter.
 
 \column
 
 ### Important Characters
 
-Names and personal histories for the captives remain open. The labels below identify their roles, not finalized identities.
+These characters drive the rescue. Further personal details can be added when the encounters are keyed.
 
 | Character | Role |
 |:----------|:-----|
-| Teenager One | Missing from Bramble Hollow; someone to bring home |
-| Teenager Two | Missing from Bramble Hollow; has distinct reactions and choices |
-| The Scout | Independent investigator; captive; knows a contact in Rookroost |
+| Mara Vale | Sixteen; followed a captive wagon; willing to distract a guard |
+| Tavin Holt | Seventeen; followed Mara; observant about routes and tracks |
+| Dain Harrow | Independent scout; captive; knows a contact in Rookroost |
 | Green Dragon Wyrmling | Vyrathis's offspring; directs the tower's inhabitants |
 | Vyrathis | Adult green dragon; inspects the tower |
 | Brotherhood Captors | Run a covert holding site and supply depot |
 
 ### Portraying the Captives
 
-For each teenager, prepare one ordinary hope, one way of speaking, and one reaction to danger. Reveal these through interaction rather than a biography. Avoid treating them as identical passengers for the party to transport.
+Mara is direct and impatient to act; Tavin slows down to observe before speaking. Give each an ordinary hope beyond escape and a reaction to danger. Reveal these through interaction rather than a biography. They can help, but should not solve the rescue for the party.
 
-For the scout, prepare a clear priority: protect the teenagers and get the warning through. The scout may advise or plead, but should not decide the adventurers' actions.
+Dain’s priorities are to protect the teenagers and get the warning through. He may advise or plead, but should not decide the adventurers’ actions.
 
 ### The Scout's Safety
 
@@ -148,7 +148,7 @@ The adventure begins in 576 CY in the eastern Fellreev. Rookroost and Greenkeep 
 }}
 
 {{pageNumber,auto}}
-{{footnote ASHES ON THE WIND | ADVENTURE BACKGROUND}}
+{{footnote THE OLD ROAD TO LARKESH | ADVENTURE BACKGROUND}}
 
 \page
 
@@ -219,66 +219,129 @@ Summarize what the party knows, the immediate problem, and the available surroun
 }}
 
 {{pageNumber,auto}}
-{{footnote ASHES ON THE WIND | RUNNING THE ADVENTURE}}
+{{footnote THE OLD ROAD TO LARKESH | RUNNING THE ADVENTURE}}
 
 \page
 
-# Running the Three Acts
+# Act I: Bramble Hollow
 
-### Act I: Bramble Hollow
+### What Happened
 
-**Player objective.** Find out where the missing people were taken.
+Mara Vale (16) and Tavin Holt (17) saw a bound traveler beneath the canvas of a supply wagon. They followed it toward the Old Road, hoping to learn where the traveler was being taken. Two captors seized them near an abandoned charcoal burner’s camp. The villagers know only that the teenagers failed to return; most suspect bandits.
 
-**DM priorities.** Make the teenagers and their families matter, communicate urgency, and supply a usable lead. Villagers suspect ordinary bandits and need not understand the wider operation.
+**Objective:** Find a reliable trail. **Expected encounters:** two social investigations and a physical search. There is no planned fight in the village.
 
-**Information flow.** During scene preparation, place essential information in more than one reachable source. The families, an inn, a campsite, a trader or smith, and tracks at the forest edge are possible channels. Let different combinations point toward the Old Road; specific clues remain to be written.
+### The Families · Social
 
-**Avoid a dead end.** A sensible examination of an obvious clue can simply reveal it. If uncertainty warrants a check, a failure should not erase every way to find the captives. Decide what information remains available and what complication follows.
+Mara’s mother asks the characters to bring both teenagers home. Tavin’s older sister reports that the pair left together before dusk with a lantern. She saw Mara arguing that someone was hidden in a passing wagon. Neither family knows where the wagon went.
 
-Move on when the party has an actionable trail and chooses to follow it. Summarize repeated conversations rather than requiring another round of identical questions.
+Let the players ask about habits and relationships. The families can identify a scarf or lantern found later. If the characters are brusque, the families may stop volunteering details, but the last sighting is available without a check. Their fear should matter more than their usefulness as clue sources.
 
-### Act II: Old Road
+### The Smith · Social and Investigation
 
-**Player objective.** Follow the captives' trail to the tower despite danger on the road.
+Halden, the village smith, recently repaired a supply wagon’s rear wheel. One spoke was split and bound with iron; he remembers its distinctive uneven track. Armed strangers warned him not to discuss their route. He will speak if reassured, shown evidence that the teenagers followed the wagon, or convinced the captors cannot reach him easily.
 
-**DM priorities.** Show that the kidnappers work under instructions, move prisoners alive, and use the tower as a staging point. Keep the rescue goal visible.
-
-**Let approach matter.** The confrontation can become combat, an ambush, a pursuit, interrogation, or stealth, depending on what the characters do. Teach the relevant rules as they arise.
-
-**Protect a fragile party.** Level 1 characters have little margin for error. Set enemy numbers, damage, and alternatives during encounter design; do not improvise a lethal fight to make the road feel threatening.
-
-**Leave a trace.** A coded order, unusual seal, or piece of scarlet cloth may hint at the Brotherhood without naming it. Move on when the party has a clear next destination, even if its route differs from the expected one.
+If Halden stays silent, the characters can still see the split spoke he replaced and find matching tracks at the forest edge. Threatening him may win an answer but costs the party a willing ally.
 
 \column
 
-### Act III: Larkesh's Tower
+### The Charcoal Camp · Exploration
 
-**Player objective.** Rescue the three captives and get away with what the party can learn.
+The abandoned camp lies just beyond the last cottages. A cold firepit, broken brush, and fresh wheel ruts make it a natural place to search. The party finds Mara’s torn scarf caught on a bramble and marks where two people were dragged toward the wagon. The ruts lead onto the Old Road.
 
-**DM priorities.** Keep the rescue central. Build a small explorable site with guards, captives, supplies, and multiple approaches. Show the wyrmling directing others without turning it into a direct-combat boss.
+No roll is needed to recognize the scarf or follow obvious ruts. A careful search can also reveal that several booted adults were present and that the wagon was heavily loaded. A poor roll costs time or leaves those details uncertain; it does not erase the route.
 
-**Make people visible.** Give the teenagers and scout opportunities to react and communicate when the situation allows. Their exact locations, restraints, and available routes must be settled with the tower map.
+### Following the Leads
 
-**Change the objective clearly** if Vyrathis arrives while the party remains. His presence establishes overwhelming danger. If the party has escaped, let them witness his approach from safety or learn of the visit later. See page 7.
+The sister’s account, Halden’s wheel, and the camp each point toward the Old Road. Use whichever leads the players pursue. A villager can point out the camp if the group overlooks it; finding the Old Road never depends on one conversation or check.
 
-Move on when the rescue and escape's immediate consequences are resolved. Leave time for an aftermath and the choice of whether to pursue the Rookroost lead.
+If the characters investigate elsewhere, answer from the established facts. The innkeeper saw the same wagon leave before nightfall but cannot identify its occupants. No one in Bramble Hollow knows about the Brotherhood or the dragons.
 
-### Responding to Another Plan
+### Leaving Bramble Hollow
 
-Players may sneak, bargain, retreat, divide their attention, or attempt something you did not anticipate. Ask what their approach could plausibly change, then respond using the situation and the other characters' goals.
-
-Do not secretly move a clue or obstacle merely to force the planned sequence. The act summaries establish the adventure's direction; they do not guarantee identical events at every table.
-
-### A Consistent Scene Format
-
-When the acts are developed, use the same reference order for each scene or keyed area:
-
-Objective → Arrival/read-aloud → DM facts → Player approaches → Rules or statistics → Developments.
-
-Keep critical facts and consequences beside the scene where they matter. Put reusable stat blocks, maps, and handouts in supporting sections. This is a preparation framework, not a finalized encounter.
+Before the party sets out, give them a chance to gather water, rope, or local directions. Ask how they intend to travel and whether they follow the wagon openly or try to conceal their approach. Those choices matter at the causeway and the guarded cart in Act II.
 
 {{pageNumber,auto}}
-{{footnote ASHES ON THE WIND | THREE ACTS}}
+{{footnote THE OLD ROAD TO LARKESH | ACT I}}
+
+\page
+
+# Act II: The Old Road
+
+### Following the Wagon · Exploration
+
+The split wheel leaves a repeated deep mark beside the ordinary wagon ruts. Following it requires attention but no repeated tracking rolls. At intervals, older traffic obscures the trail; a search of the next stretch restores it. The road leads through a damaged causeway toward Larkesh.
+
+{{descriptive
+##### Read Aloud
+The Old Road narrows between wet trees. Ahead, a section of stone has washed away, and wagon tracks turn off the road toward a shallow streambed. A mule stamps somewhere beyond the bend.
+}}
+
+### The Washed Causeway · Physical Obstacle
+
+Runoff has cut a gap through the raised road. The wagon took a shallow ford downstream. The characters can follow it safely but slowly, cross the broken stones with rope or help from companions, or search for another passage. Describe the unstable edge before anyone commits.
+
+A failed crossing makes someone wet, separated, or noisy; it need not cause severe damage. The ford preserves the trail and lets cautious characters proceed. This obstacle gives the party a meaningful choice about speed and stealth before it meets the guards.
+
+\column
+
+### The Supply Cart · Social, Stealth, or Combat
+
+Beyond the causeway, a Brotherhood operative and a hired teamster have stopped to secure a mule cart. It carries food, rope, spare restraints, and sealed supplies bound for the tower. They have no prisoners. The operative wants to protect the route; the teamster wants to be paid and go home.
+
+Characters who watch unseen hear the operative insist that the supplies reach **Larkesh before the next nightfall**. Travelers can bluff or bargain for directions. The teamster may disclose the destination if offered protection. An ambush or open challenge can become a short fight; the teamster tries to surrender or flee rather than die for the cell. Set their statistics before running the encounter, with level 1 survival in mind.
+
+Searching the cart reveals a supply slip marked *Larkesh* and a tally of three captives awaiting transfer. A scrap of scarlet cloth is tucked beneath the operative’s gear; its significance is not explained. The operative knows the tower’s immediate routine, not the wider conspiracy.
+
+### If the Party Avoids the Cart
+
+The wagon ruts and an old milestone still point toward Larkesh. Bypassing the guards preserves surprise but leaves the party with less information. If a guard escapes or sees the characters clearly, the tower becomes alert; add caution to its existing guards, not an extra wave of enemies.
+
+The party can pause where the tower first comes into view. This is the natural break between sessions. Ask how the characters intend to approach before moving into Act III.
+
+{{pageNumber,auto}}
+{{footnote THE OLD ROAD TO LARKESH | ACT II}}
+
+\page
+
+# Act III: Tower of Larkesh
+
+### The Site in Motion
+
+The ruined tower stands inside a low wall. The road reaches a **south gate** and open courtyard. A **ground-floor depot** holds supplies; a **cellar** holds Mara, Tavin, and the scout, Dain Harrow. A broken **east wall** offers a climbable approach, and a narrow **north drain** reaches the cellar. The wyrmling occupies an upper chamber and watches the work below.
+
+One lookout watches the gate while two operatives sort supplies or check captives. They are not gathered in one room. A keyed map and final guard statistics remain to be prepared, but these positions establish what the characters can observe and use.
+
+### Entering · Stealth, Deception, or Force
+
+From cover, the characters can study the gate routine and hear a guard complain about the coming transfer. They may pose as late suppliers, cross the broken wall, use the drain, lure a guard away, or attack. The wall risks noise and a fall; the drain is cramped and wet; the gate exposes visitors to questions. None requires the party to fight every guard.
+
+If the road guards warned the tower, the lookout demands a reason for entry and checks the courtyard more often. The wall and drain remain available.
+
+### Freeing the Captives · Rescue
+
+The cellar door is locked; the depot quartermaster carries the key. Picking the lock, forcing it, stealing the key, and persuading a guard to open it are all viable approaches. Mara offers to distract a guard if given a chance. Tavin can describe the path back to the broken wall. Dain knows the north drain and urges the party to take the teenagers out first.
+
+\column
+
+### The Wyrmling · Social Threat or Evasion
+
+The wyrmling wants Vyrathis to believe it controls the tower. It gives orders from above, boasts when it has an audience, and tries to contain evidence of a breach. Characters can distract it with a false report, exploit its concern about its parent, or slip away while it rebukes the guards.
+
+If confronted, it threatens and calls for help before risking itself. It may bargain over a captive or a supply record to keep its failure secret. A fight is possible if the party chooses it, but the wyrmling is a dangerous opponent for level 1 characters. Telegraph that danger and keep an exit open; defeating it is not required to complete the rescue.
+
+### Alarm and Transfer
+
+Run the tower’s response in three steps: **routine**, **alert**, then **evacuation**. Noise, a missing guard, or a warning from the road raises alert. The operatives search and guard the cellar. If the party stays or the transfer time arrives, they begin loading captives into a cart in the courtyard. This creates another rescue opportunity, not an automatic failure.
+
+The transfer is due by the next nightfall. If the captors leave with anyone, the party may follow the cart; do not end the adventure solely because the tower was missed. Vyrathis’s separate visit is handled on page 9.
+
+### Escape and Aftermath
+
+The gate, broken wall, and drain remain distinct ways out, though an alarm changes who watches them. Dain can tell the characters where to bring a warning in Rookroost. A supply slip or tally supports his account, but his testimony is enough to make the lead credible. Bringing Mara and Tavin home closes the local story, whether or not the party pursues the wider network.
+
+{{pageNumber,auto}}
+{{footnote THE OLD ROAD TO LARKESH | ACT III}}
 
 \page
 
@@ -345,37 +408,31 @@ Return the teenagers to their families or establish another outcome that follows
 Award **level 2** after the rescue adventure concludes, regardless of which adversaries the party fought.
 
 {{pageNumber,auto}}
-{{footnote ASHES ON THE WIND | SESSION PLANS}}
+{{footnote THE OLD ROAD TO LARKESH | SESSION PLANS}}
 
 \page
 
 # The Climax and Its Choices
 
-### Vyrathis Arrives
+### Vyrathis’s Visit
 
-Give the players signs of Vyrathis's approach. If the party remains at the tower, show the difference in scale and authority as he reprimands the wyrmling for endangering secrecy. Establish the danger, then leave room for the characters to respond.
+Vyrathis is expected after the planned transfer, around the next nightfall. If the party escapes earlier, it may see him approaching from the road; do not move him into its path. If the characters remain at the tower, warn them before he lands: birds burst from the canopy, the forest falls quiet, and heavy wingbeats cross the sky. Allow time to hide or head for an exit.
 
-If the party has already escaped, let the rescue stand. They may see his silhouette above the tower, hear his arrival from the road, or learn of it later through consequences. Do not move him into their path merely to stage a confrontation.
+He lands in the courtyard to inspect the operation. A breach draws his anger toward the wyrmling and its guards. While they answer to him, characters can use the drain, broken wall, or shadows to leave; they may also risk staying to overhear more. If he becomes aware of them, make the danger unmistakable. His priority is preserving the hidden operation, though reckless attacks can still have grave consequences.
 
-First-time players may assume every monster is a fair fight. If description is insufficient, state plainly: “Your characters recognize that confronting this dragon would be overwhelmingly dangerous. What do you want to protect or achieve right now?”
-
-Do not demonstrate power through arbitrary lethal damage. The adult dragon's arrival window, actions, and opportunities to avoid him must be designed before play.
+If description is insufficient for new players, say plainly: “Your characters recognize that confronting this dragon would be overwhelmingly dangerous. What do you want to protect or achieve right now?” Do not use arbitrary lethal damage merely to demonstrate his power.
 
 ### Preserve Player Agency
 
-The dragons' exchange is not a license to narrate the entire rescue and escape without interruption. Alternate brief description with opportunities to act.
-
-Before offering a choice, make its foreseeable stakes clear. Different actions should produce genuinely different responses. Do not offer two routes that secretly lead to identical consequences, or promise a rescue attempt whose success will be ignored.
-
-During escape design, consider choices about helping a captive, supporting a companion, carrying evidence, and finding another way out. These are design questions, not guaranteed options or established routes.
-
-### The Scout's Warning and Fate
-
-The scout tries to save the teenagers and urges the party to warn a trusted contact in Rookroost. Keep the plea clear without dictating a plan. The warning should not depend on one exact speech or the scout's survival.
-
-If danger threatens the scout, establish its cause and give the characters a fair chance to act. Honor a successful rescue. Any death should follow the situation and choices in play, with description proportionate to the table's agreed tone.
+The dragons’ exchange never suspends play. Alternate brief descriptions with chances to act. Make the likely costs of hiding, staying to listen, helping a captive, or carrying evidence clear before the party commits. Different routes should produce different responses.
 
 \column
+
+### Dain’s Warning and Fate
+
+Dain urges the party to warn his trusted contact in Rookroost. He can explain the abductions he traced, but does not know Vyrathis’s hidden-kingdom plan. If he cannot travel, he can tell the party where to go or leave a written message. His warning does not depend on one speech or his survival.
+
+If danger threatens him, show its cause and give the characters a fair chance to act. Honor a successful rescue. Any death follows the situation and choices in play, with description proportionate to the agreed tone.
 
 ### Meaningful Outcomes
 
@@ -387,32 +444,21 @@ If danger threatens the scout, establish its cause and give the characters a fai
 
 **Continuation.** The local rescue closes while the wider danger remains. Let the survivors' intentions suggest what happens next.
 
-### Development Checklist
+### Needed Before Play
 
-Before this introduction becomes a playable module, complete:
+The scenes establish events and choices. To run them with the 2024 rules, finish:
 
-- Bramble Hollow's families, witnesses, and multiple paths to the Old Road.
-- A road encounter with combat, pursuit, stealth, and interrogation possibilities; roster and 2024 statistics.
-- The tower map, approaches, captive locations, supplies, guards, and escape routes.
-- The wyrmling's command behavior.
-- Vyrathis's arrival window, warning signs, and immediate actions.
-- Escape opportunities, adjudication, and consequences.
-- The scout's contact and means to carry the warning if the scout cannot.
-- Rests, level 2 advancement, rewards, and an aftermath.
+- The road operative, teamster, tower guards, and wyrmling statistics; check their danger for a level 1 party.
+- A keyed tower map with distances, sightlines, locks, and exits.
+- Check difficulties and consequences for the causeway, infiltration, and escape.
+- The transfer timing, rests, rewards, and any handouts.
 
-The full module should follow this introduction with the three developed acts and a conclusion, supported by maps, creature references, and handouts as needed. The encounter chapters are not written in this revision.
-
-{{note
-##### Editorial and Formatting Notes
-The organization draws on the compact adventures in the 2024 Dungeon Master's Guide, the quick-prep approach of Dragon Delves, and published short-adventure conventions.
-
-The Homebrewery presentation follows *When the Sorcerer's Away*. No published adventure prose or encounter mechanics are reproduced here.
-}}
+Keep the three routes into and out of the tower usable when you key the map. The rescue should remain possible after an alarm or a failed check.
 
 Unofficial homebrew. Not approved or endorsed by Wizards of the Coast.
 
 {{pageNumber,auto}}
-{{footnote ASHES ON THE WIND | CLIMAX AND DEVELOPMENT}}
+{{footnote THE OLD ROAD TO LARKESH | CLIMAX AND DEVELOPMENT}}
 
 \page
 
@@ -420,7 +466,7 @@ Unofficial homebrew. Not approved or endorsed by Wizards of the Coast.
 
 ### Campaign Compass
 
-Ashes on the Wind opens a potential level 1–12 Greyhawk campaign in 576 CY. Its primary region is the Bandit Kingdoms and Fellreev Forest. Sword and sorcery, mystery, and political intrigue frame questions of power, manipulation, freedom, and loyalty. Chapter I must also satisfy a group that stops after bringing the teenagers home.
+The Old Road to Larkesh opens a potential level 1–12 Greyhawk campaign in 576 CY. Its primary region is the Bandit Kingdoms and Fellreev Forest. Sword and sorcery, mystery, and political intrigue frame questions of power, manipulation, freedom, and loyalty. Chapter I must also satisfy a group that stops after bringing the teenagers home.
 
 ### What the Antagonists Want
 
@@ -465,15 +511,13 @@ These phases are possibilities, not required chapters. The party may expose the 
 
 ### Open Design Decisions
 
-**Teenagers.** They may have witnessed something the cell needed hidden; settle what they saw before writing clues.
-
 **Regional commander.** Establish a mortal leader who is absent from Larkesh and has independent aims.
 
-**Wyrmling.** Develop an ambitious, insecure offspring seeking Vyrathis's approval.
+**Wyrmling.** Give Vyrathis’s offspring a name and settle how far it will go to hide its failure.
 
 **Scout's contact.** Develop a decent intermediary associated with Rookroost's small Fharlanghn congregation and its travelers, merchants, or underworld ties.
 
-**Advancement.** Award level 2 after the rescue adventure, regardless of which adversaries the party fought.
+**Future routes.** Decide where the captive transfer was headed once the next chapter takes shape. The characters need not learn that destination in this adventure.
 
 {{note
 ##### Source and Scope
@@ -481,6 +525,6 @@ The 2024 Dungeon Master's Guide establishes Greyhawk's 576 CY starting point. Ea
 }}
 
 {{pageNumber,auto}}
-{{footnote ASHES ON THE WIND | CAMPAIGN FRAMEWORK}}
+{{footnote THE OLD ROAD TO LARKESH | CAMPAIGN FRAMEWORK}}
 
 

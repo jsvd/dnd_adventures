@@ -86,7 +86,7 @@ The scout can direct the survivors to a trusted contact in Rookroost. Delivering
 
 ### Tone
 
-Begin with a personal rescue, then reveal a wider operation through the characters' discoveries. Let ingenuity and compassion matter. Vyrathis is a looming threat, not a required fight.
+Begin with a personal rescue, then reveal a wider operation through the characters' discoveries. Let ingenuity and compassion matter. Vyrathis is far beyond the characters’ power; his visit creates a reason to hide or escape.
 
 </div>
 
@@ -111,7 +111,7 @@ At the tower, the characters can discover an organized operation without learnin
 
 **Vyrathis.** This roughly 350-year-old adult green dragon is visiting to inspect his offspring and the Brotherhood's work. He is angered by anything that exposes the tower or endangers the hidden operation. His arrival shows how little authority the wyrmling truly possesses.
 
-Vyrathis's visit is part of the tower's situation, not a required confrontation. Set its timing and warning signs in the developed adventure. If the characters leave first, their success stands; they might see the dragon approaching from a distance.
+Vyrathis’s visit is a survival scene, never a level 1 combat encounter. Establish its timing and warning signs before play. If the characters leave first, their success stands; they might see him approaching from a distance.
 
 ### The Warning
 
@@ -348,15 +348,15 @@ Award **level 2** after the rescue adventure concludes, regardless of which adve
 
 \page
 
-# The Climax and Its Choices
+# Escape and Aftermath
 
 ### Vyrathis’s Visit
 
-Vyrathis is expected after the planned transfer, around the next nightfall. If the party escapes earlier, it may see him approaching from the road; do not move him into its path. If the characters remain at the tower, warn them before he lands: birds burst from the canopy, the forest falls quiet, and heavy wingbeats cross the sky. Allow time to hide or head for an exit.
+Vyrathis is expected after the planned transfer, around the next nightfall. If the party escapes earlier, it may see him approaching from the road; do not move him into its path. If the characters remain at the tower, warn them before he lands: birds burst from the canopy, the forest falls quiet, and heavy wingbeats cross the sky. Give them time to hide or reach an exit.
 
-He lands in the courtyard to inspect the operation. A breach draws his anger toward the wyrmling and its guards. While they answer to him, characters can use the drain, broken wall, or shadows to leave; they may also risk staying to overhear more. If he becomes aware of them, make the danger unmistakable. His priority is preserving the hidden operation, though reckless attacks can still have grave consequences.
+He lands in the courtyard to inspect the operation. A breach draws his anger toward the wyrmling and its guards. While they answer to him, characters can use the drain, broken wall, or shadows to leave. They may risk staying hidden to overhear more. Do not arrange a face-to-face confrontation to force a dramatic climax.
 
-If description is insufficient for new players, say plainly: “Your characters recognize that confronting this dragon would be overwhelmingly dangerous. What do you want to protect or achieve right now?” Do not use arbitrary lethal damage merely to demonstrate his power.
+The party has no credible chance of defeating an adult green dragon at this level. If a player proposes attacking him, say plainly: “Your characters know he could kill them. What are you trying to achieve?” If they deliberately expose themselves, adjudicate his response honestly. Do not present an unwinnable fight as a balanced encounter or use arbitrary lethal damage to prove his strength.
 
 ### Preserve Player Agency
 
@@ -394,7 +394,7 @@ Keep the three routes into and out of the tower usable when you key the map. The
 Unofficial homebrew. Not approved or endorsed by Wizards of the Coast.
 
 {{pageNumber,auto}}
-{{footnote THE OLD ROAD TO LARKESH | CLIMAX AND DEVELOPMENT}}
+{{footnote THE OLD ROAD TO LARKESH | ESCAPE AND DEVELOPMENT}}
 
 \page
 

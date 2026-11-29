@@ -56,7 +56,7 @@ ___
 
 Written for new players and Dungeon Masters, this rescue adventure takes four or five characters from level 1 to level 2. It takes place in Greyhawk's eastern Fellreev Forest in 576 CY, using the 2024 D&D rules. The rescue stands alone and can also open a longer campaign.
 
-Two teenagers have vanished from Bramble Hollow. Their trail leads to the Ruined Tower of Larkesh, where the captors also hold a scout of the Church of Fharlanghn who investigated earlier disappearances. The characters must find the prisoners and bring them out.
+Two teenagers have vanished from Bramble Hollow. Their trail leads to the Ruined Tower of Larkesh, where the captors also hold an independent scout who investigated earlier disappearances for a contact in the Church of Fharlanghn. The characters must find the prisoners and bring them out.
 
 <div class="intro-columns">
 
@@ -115,7 +115,7 @@ Vyrathis’s visit is a survival scene, never a level 1 combat encounter. Establ
 
 ### The Warning
 
-Dain Harrow serves the Church of Fharlanghn as a scout. He was investigating similar disappearances for a trusted Church contact in Rookroost. Captured before reporting back, he now tries to save the teenagers and get a warning to that person. The contact's identity and exact role await development. Travel to the city can begin a later chapter.
+Dain Harrow is an independent scout who has worked with the Church of Fharlanghn for some time. He was investigating similar disappearances for a trusted Church contact in Rookroost. Captured before reporting back, he now tries to save the teenagers and get a warning to that person. The contact's identity and exact role await development. Travel to the city can begin a later chapter.
 
 \column
 
@@ -127,7 +127,7 @@ These characters drive the rescue. Further personal details can be added when th
 |:----------|:-----|
 | Mara Vale | Sixteen; followed a captive wagon; willing to distract a guard |
 | Tavin Holt | Seventeen; followed Mara; observant about routes and tracks |
-| Dain Harrow | Church of Fharlanghn scout; captive; knows a contact in Rookroost |
+| Dain Harrow | Morally grey scout; Church collaborator; captive |
 | Green Dragon Wyrmling | Vyrathis's offspring; directs the tower's inhabitants |
 | Vyrathis | Adult green dragon; inspects the tower |
 | Brotherhood Captors | Run a covert holding site and supply depot |
@@ -136,7 +136,7 @@ These characters drive the rescue. Further personal details can be added when th
 
 Mara is direct and impatient to act; Tavin slows down to observe before speaking. Give each an ordinary hope beyond escape and a reaction to danger. Reveal these through interaction rather than a biography. They can help, but should not solve the rescue for the party.
 
-Dain’s priorities are to protect the teenagers and get the warning through. He may advise or plead, but should not decide the adventurers’ actions.
+Dain protects his sources and may bargain with unsavory people for information. His concern for the teenagers is sincere, and he wants the warning delivered. He may advise or plead, but should not decide the adventurers’ actions.
 
 ### The Scout's Safety
 

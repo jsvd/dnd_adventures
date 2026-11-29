@@ -43,11 +43,13 @@ Hollow and are taken when they follow the wagon. The trail leads along the
 Old Road to the ruined Tower of Larkesh. The tower is a temporary holding
 site and supply depot where a green dragon wyrmling directs the operation.
 
-Dain Harrow is a scout serving the Church of Fharlanghn. He was investigating
-similar disappearances for a trusted Church contact in Rookroost and was
-captured before he could report back. His connection provides a credible
-route from the local rescue into the wider campaign. The contact's identity
-and exact role are still open.
+Dain Harrow is an independent, morally grey scout who has worked with the
+Church of Fharlanghn for some time. He trades in favors, protects his
+sources, and is willing to deal with unsavory people to get information.
+A trusted Church contact in Rookroost asked him to investigate similar
+disappearances. He was captured before he could report back. His concern
+for the teenagers is sincere, even if his methods are questionable. The
+contact's identity and exact role are still open.
 
 The chapter should end with a meaningful local victory if the party brings
 the teenagers home. The characters can discover an organized abduction

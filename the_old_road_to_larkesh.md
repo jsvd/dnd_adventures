@@ -56,7 +56,7 @@ ___
 
 Written for new players and Dungeon Masters, this rescue adventure takes four or five characters from level 1 to level 2. It takes place in Greyhawk's eastern Fellreev Forest in 576 CY, using the 2024 D&D rules. The rescue stands alone and can also open a longer campaign.
 
-Two teenagers have vanished from Bramble Hollow. Their trail leads to the Ruined Tower of Larkesh, where the captors also hold an independent scout who investigated earlier disappearances for a contact in the Church of Fharlanghn. The characters must find the prisoners and bring them out.
+People have disappeared around the eastern Fellreev. Now two teenagers have vanished from Bramble Hollow. Their trail leads to the Ruined Tower of Larkesh, where the captors also hold an independent scout sent to investigate the earlier cases by a contact in the Church of Fharlanghn. The characters must find the prisoners and bring them out.
 
 <div class="intro-columns">
 
@@ -115,7 +115,7 @@ Vyrathis’s visit is a survival scene, never a level 1 combat encounter. Establ
 
 ### The Warning
 
-Dain Harrow is an independent scout who has worked with the Church of Fharlanghn for some time. He was investigating similar disappearances for a trusted Church contact in Rookroost. Captured before reporting back, he now tries to save the teenagers and get a warning to that person. The contact's identity and exact role await development. Travel to the city can begin a later chapter.
+A trusted Church of Fharlanghn contact in Rookroost sent Dain Harrow, an independent scout who has worked with the Church for some time, to investigate the missing people. Captured before reporting back, he now tries to save the teenagers and get a warning to that contact. The contact’s identity remains open.
 
 \column
 
@@ -127,7 +127,7 @@ These characters drive the rescue. Further personal details can be added when th
 |:----------|:-----|
 | Mara Vale | Sixteen; followed a captive wagon; willing to distract a guard |
 | Tavin Holt | Seventeen; followed Mara; observant about routes and tracks |
-| Dain Harrow | Morally grey scout; Church collaborator; captive |
+| Dain Harrow | Independent scout; Church collaborator; captive |
 | Green Dragon Wyrmling | Vyrathis's offspring; directs the tower's inhabitants |
 | Vyrathis | Adult green dragon; inspects the tower |
 | Brotherhood Captors | Run a covert holding site and supply depot |
@@ -136,11 +136,15 @@ These characters drive the rescue. Further personal details can be added when th
 
 Mara is direct and impatient to act; Tavin slows down to observe before speaking. Give each an ordinary hope beyond escape and a reaction to danger. Reveal these through interaction rather than a biography. They can help, but should not solve the rescue for the party.
 
-Dain protects his sources and may bargain with unsavory people for information. His concern for the teenagers is sincere, and he wants the warning delivered. He may advise or plead, but should not decide the adventurers’ actions.
+Dain wants the teenagers safe and the warning delivered. He may advise or plead, but should not decide the adventurers’ actions.
 
 ### The Scout's Safety
 
 The scout's survival depends on events and player choices. Do not predetermine a fatal sacrifice or introduce an unavoidable death to deliver the warning. If the scout dies, another credible route to the Rookroost contact must remain available.
+
+### The Church’s Network
+
+The Church calls on scouts, guards, and informants across regions for investigations, protection jobs, and infiltration of slavery networks. Dain is one of its independent collaborators.
 
 {{note
 ##### Greyhawk at This Table
@@ -156,9 +160,9 @@ The adventure begins in 576 CY in the eastern Fellreev. Rookroost and Greenkeep 
 
 ### What Happened
 
-Mara Vale (16) and Tavin Holt (17) saw a bound traveler beneath the canvas of a supply wagon. They followed it toward the Old Road, hoping to learn where the traveler was being taken. Two captors seized them near an abandoned charcoal burner’s camp. The villagers know only that the teenagers failed to return; most suspect bandits.
+Mara Vale (16) and Tavin Holt (17) saw a bound traveler beneath the canvas of a supply wagon. They followed it toward the Old Road, hoping to learn where the traveler was being taken. Two captors seized them near an abandoned charcoal burner’s camp. A missing drover and an outpost watchman were earlier victims of the same operation and have already been moved on. Most villagers suspect bandits.
 
-**Objective:** Find a reliable trail. **Expected encounters:** two social investigations and a physical search. There is no planned fight in the village.
+**Objective:** Find a reliable trail. **Expected encounters:** conversations with witnesses and a physical search. There is no planned fight in the village.
 
 ### Opening Scene
 
@@ -171,9 +175,13 @@ Rain drips from Bramble Hollow’s eaves. Mara Vale’s mother watches the Old R
 
 ### The Families · Social
 
-Mara’s mother says her daughter rarely leaves someone in trouble. Tavin’s older sister reports that the pair left together before dusk with a lantern. She saw Mara arguing that someone was hidden in a passing wagon. Neither family knows where the wagon went.
+Mara’s mother has heard of a missing drover and forest watchman; she fears the teenagers were taken too. Tavin’s older sister saw the pair leave before dusk with a lantern, arguing that someone was hidden in a passing wagon. Neither knows where it went.
 
 Let the players ask about habits and relationships. The families can identify a scarf or lantern found later. If the characters are brusque, the families may stop volunteering details, but the last sighting is available without a check. Their fear should matter more than their usefulness as clue sources.
+
+### The Inn · Regional Reports
+
+Travelers have reported a drover missing from the northern road and a watchman missing from a Fellreev outpost within the past ten days. The innkeeper saw the split-spoke wagon leave before nightfall. Dain Harrow, a scout working with the Church of Fharlanghn, asked about the earlier cases and has not returned. The reports suggest a regional pattern, though they do not yet prove one culprit is responsible.
 
 \column
 
@@ -189,9 +197,7 @@ The abandoned camp lies just beyond the last cottages. A cold firepit, broken br
 
 No roll is needed to recognize the scarf or follow obvious ruts. A careful search can also reveal that several booted adults were present and that the wagon was heavily loaded. A poor roll costs time or leaves those details uncertain; it does not erase the route.
 
-### Following the Leads
-
-The sister, smith, and camp independently point to the Old Road. If the group stalls, a villager can point out the camp. The innkeeper also saw the wagon leave before nightfall but cannot identify its occupants. No one here knows about the Brotherhood or the dragons.
+The sister, innkeeper, smith, and camp each offer a lead toward the Old Road. If the group stalls, a villager can point out the camp. No one here knows about the Brotherhood or the dragons.
 
 ### Leaving Bramble Hollow
 
@@ -457,7 +463,7 @@ These phases are possibilities, not required chapters. The party may expose the 
 
 {{note
 ##### Source and Scope
-The 2024 Dungeon Master's Guide establishes Greyhawk's 576 CY starting point. Earlier Greyhawk material establishes Rookroost, Greenkeep, and worship of Fharlanghn in Rookroost. This campaign's dragon, local Brotherhood conspiracy, settlement, road, and tower are original additions. Rules edition and historical faction naming are independent choices.
+The 2024 Dungeon Master's Guide establishes Greyhawk's 576 CY starting point. Earlier Greyhawk material establishes Rookroost, Greenkeep, and worship of Fharlanghn in Rookroost. The dragon, local Brotherhood conspiracy, Church network, settlement, road, and tower are campaign additions. Rules edition and historical faction naming are independent choices.
 }}
 
 {{pageNumber,auto}}

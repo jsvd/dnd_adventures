@@ -70,7 +70,7 @@ Two teenagers have vanished from Bramble Hollow. Their trail leads to the Ruined
 **Goal:** Find the teenagers and bring them home.
 }}
 
-Scenes and expected challenges appear on pages 5–7. Final statistics, a keyed map, and escape adjudication remain to be prepared; see page 9.
+Scenes and expected challenges appear on pages 4–6. Final statistics, a keyed map, and escape adjudication remain to be prepared; see page 8.
 
 \column
 
@@ -152,77 +152,6 @@ The adventure begins in 576 CY in the eastern Fellreev. Rookroost and Greenkeep 
 
 \page
 
-# Running the Adventure
-
-### Adventure Hooks
-
-Use one of the following approaches to connect the characters to the established rescue. These hooks add motivation, not new plot events.
-
-**Home and Community.** One or more characters know Bramble Hollow or someone affected by the disappearances. Ask each player to name a reason the missing people matter to them.
-
-**A Plea for Help.** The characters are visiting the village when they learn that two teenagers are missing. Begin with the request to find them; extended arrival scenes are unnecessary.
-
-**A Shared Duty.** The group has agreed to help vulnerable communities. Bramble Hollow gives that commitment a concrete purpose.
-
-Before play, ask: “Why will your character help, and why will they cooperate with this group?” Accept a simple answer. First-time players do not need elaborate backstories.
-
-### Before the Opening Scene
-
-Agree on the tone: frightened captives, coercion, dragon intimidation, and possible death. Ask what should be omitted or kept offstage, especially harm involving teenagers. Establish a simple way to pause the game.
-
-Have characters ready before the main session if possible. Introduce only the rules they need immediately. Tell the players that talking, exploring, helping, hiding, and withdrawing can all be useful.
-
-### Beginning the Adventure
-
-Use or paraphrase the following once the characters have agreed to help:
-
-{{descriptive
-##### Read Aloud
-The wind carries the smell of damp earth through Bramble Hollow. Doors stand open, but voices fall quiet as you pass. Beyond the last cottages, the Old Road disappears between the trees.
-
-Two teenagers have not come home. The village fears that waiting will cost them the chance to do so.
-}}
-
-Stop after the description. Ask what the characters do.
-
-\column
-
-### Helping New Players
-
-Explain the game's basic conversation:
-
-- Describe what the characters can perceive.
-- Ask what they want to achieve and how.
-- Decide whether the outcome is uncertain.
-- Apply a rule or ask for a roll when needed.
-- Describe the result and what changes.
-
-Ask for intentions. “I speak to whoever saw them last” is more useful than “I roll Investigation.” Help the player describe an approach before selecting a check.
-
-Offer examples. If someone freezes, suggest two possible actions and invite another idea. Examples are assistance, not a restricted menu.
-
-Share attention. Invite a quiet player to contribute after a confident player acts. Ask what their character notices, says, or does nearby.
-
-### Rules and Read-Aloud Text
-
-Use the 2024 rules as the reference. Teach a rule when play needs it, rather than lecturing through every option beforehand. For an unclear rule, check briefly or announce a temporary ruling and revisit it during a break.
-
-Read-aloud boxes describe what characters can perceive. Other text is for the DM. Paraphrase a box when earlier choices have changed the scene, and pause whenever a player interrupts to act.
-
-### Keep Decisions Informed
-
-Describe noticeable dangers and likely costs before a commitment. Separate visible facts, reasonable inferences, and uncertain information. Do not conceal something the characters would plainly recognize merely because beginners did not know to ask.
-
-{{note
-##### When the Table Gets Stuck
-Summarize what the party knows, the immediate problem, and the available surroundings. Then ask, “What are you trying to achieve?” Restore clarity without choosing the answer for them.
-}}
-
-{{pageNumber,auto}}
-{{footnote THE OLD ROAD TO LARKESH | RUNNING THE ADVENTURE}}
-
-\page
-
 # Act I: Bramble Hollow
 
 ### What Happened
@@ -231,19 +160,28 @@ Mara Vale (16) and Tavin Holt (17) saw a bound traveler beneath the canvas of a 
 
 **Objective:** Find a reliable trail. **Expected encounters:** two social investigations and a physical search. There is no planned fight in the village.
 
+### Opening Scene
+
+Begin when Mara’s mother asks the characters to help. Use or paraphrase this description, then ask what they do.
+
+{{descriptive
+##### Read Aloud
+Rain drips from Bramble Hollow’s eaves. Mara Vale’s mother watches the Old Road from her cottage step. “Mara and Tavin went after a wagon last night,” she says. “Neither came home.” Beyond the cottages, the road disappears into the Fellreev.
+}}
+
 ### The Families · Social
 
-Mara’s mother asks the characters to bring both teenagers home. Tavin’s older sister reports that the pair left together before dusk with a lantern. She saw Mara arguing that someone was hidden in a passing wagon. Neither family knows where the wagon went.
+Mara’s mother says her daughter rarely leaves someone in trouble. Tavin’s older sister reports that the pair left together before dusk with a lantern. She saw Mara arguing that someone was hidden in a passing wagon. Neither family knows where the wagon went.
 
 Let the players ask about habits and relationships. The families can identify a scarf or lantern found later. If the characters are brusque, the families may stop volunteering details, but the last sighting is available without a check. Their fear should matter more than their usefulness as clue sources.
+
+\column
 
 ### The Smith · Social and Investigation
 
 Halden, the village smith, recently repaired a supply wagon’s rear wheel. One spoke was split and bound with iron; he remembers its distinctive uneven track. Armed strangers warned him not to discuss their route. He will speak if reassured, shown evidence that the teenagers followed the wagon, or convinced the captors cannot reach him easily.
 
 If Halden stays silent, the characters can still see the split spoke he replaced and find matching tracks at the forest edge. Threatening him may win an answer but costs the party a willing ally.
-
-\column
 
 ### The Charcoal Camp · Exploration
 
@@ -253,9 +191,7 @@ No roll is needed to recognize the scarf or follow obvious ruts. A careful searc
 
 ### Following the Leads
 
-The sister’s account, Halden’s wheel, and the camp each point toward the Old Road. Use whichever leads the players pursue. A villager can point out the camp if the group overlooks it; finding the Old Road never depends on one conversation or check.
-
-If the characters investigate elsewhere, answer from the established facts. The innkeeper saw the same wagon leave before nightfall but cannot identify its occupants. No one in Bramble Hollow knows about the Brotherhood or the dragons.
+The sister, smith, and camp independently point to the Old Road. If the group stalls, a villager can point out the camp. The innkeeper also saw the wagon leave before nightfall but cannot identify its occupants. No one here knows about the Brotherhood or the dragons.
 
 ### Leaving Bramble Hollow
 
@@ -334,7 +270,7 @@ If confronted, it threatens and calls for help before risking itself. It may bar
 
 Run the tower’s response in three steps: **routine**, **alert**, then **evacuation**. Noise, a missing guard, or a warning from the road raises alert. The operatives search and guard the cellar. If the party stays or the transfer time arrives, they begin loading captives into a cart in the courtyard. This creates another rescue opportunity, not an automatic failure.
 
-The transfer is due by the next nightfall. If the captors leave with anyone, the party may follow the cart; do not end the adventure solely because the tower was missed. Vyrathis’s separate visit is handled on page 9.
+The transfer is due by the next nightfall. If the captors leave with anyone, the party may follow the cart; do not end the adventure solely because the tower was missed. Vyrathis’s separate visit is handled on page 8.
 
 ### Escape and Aftermath
 
@@ -526,5 +462,43 @@ The 2024 Dungeon Master's Guide establishes Greyhawk's 576 CY starting point. Ea
 
 {{pageNumber,auto}}
 {{footnote THE OLD ROAD TO LARKESH | CAMPAIGN FRAMEWORK}}
+
+\page
+
+# Optional DM Guidance
+
+### Bring the Party Together
+
+Ask each player why their character will help find Mara and Tavin, and why they will cooperate with the others. A simple answer is enough. They might know a family, be passing through when asked for help, or already work together to protect travelers.
+
+### Agree on Tone
+
+Before play, discuss frightened captives, coercion, dragon intimidation, and possible death. Ask what should be omitted or kept offstage, especially harm involving teenagers. Establish a simple way to pause the game.
+
+### Prepare the Characters
+
+Have characters ready before the main session if possible. Explain that talking, exploring, helping, hiding, and withdrawing can all be useful. Introduce rules when a choice calls for them.
+
+\column
+
+### Help New Players Act
+
+Describe what characters perceive, ask what they want to achieve, apply a rule only when the outcome is uncertain, and describe what changes. “I speak to whoever saw them last” gives the DM more to work with than “I roll Investigation.”
+
+If someone freezes, suggest two possible actions and invite another idea. Ask quieter players what their characters notice, say, or do nearby. Examples help; they are never a restricted menu.
+
+### Keep Choices Informed
+
+Describe noticeable danger and likely costs before a commitment. Separate visible facts from reasonable inferences. Do not conceal something the characters would plainly recognize because a new player did not know to ask.
+
+Read-aloud boxes describe what characters can perceive. Paraphrase them when earlier choices change a scene, and pause whenever a player interrupts to act. For an unclear rule, make a temporary ruling and check it during a break.
+
+{{note
+##### When the Table Gets Stuck
+Summarize what the party knows, the immediate problem, and the surroundings. Then ask, “What are you trying to achieve?” Restore clarity without choosing the answer for them.
+}}
+
+{{pageNumber,auto}}
+{{footnote THE OLD ROAD TO LARKESH | OPTIONAL DM GUIDANCE}}
 
 

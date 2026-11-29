@@ -56,7 +56,7 @@ ___
 
 Written for new players and Dungeon Masters, this rescue adventure takes four or five characters from level 1 to level 2. It takes place in Greyhawk's eastern Fellreev Forest in 576 CY, using the 2024 D&D rules. The rescue stands alone and can also open a longer campaign.
 
-Two teenagers have vanished from Bramble Hollow. Their trail leads to the Ruined Tower of Larkesh, where the captors also hold a scout who investigated earlier disappearances. The characters must find the prisoners and bring them out.
+Two teenagers have vanished from Bramble Hollow. Their trail leads to the Ruined Tower of Larkesh, where the captors also hold a scout of the Church of Fharlanghn who investigated earlier disappearances. The characters must find the prisoners and bring them out.
 
 <div class="intro-columns">
 
@@ -99,7 +99,7 @@ Begin with a personal rescue, then reveal a wider operation through the characte
 
 ### The Hidden Agreement
 
-Vyrathis wants a hidden realm within and around the Fellreev, governed through mortal intermediaries and eventually inherited by his offspring. He seeks control of roads, trade, tribute, and information. Iuz's return in 570 CY has made that ambition more urgent.
+Vyrathis wants a hidden realm within and around the Fellreev, governed through mortal intermediaries. He seeks control of roads, trade, tribute, and information. Iuz's return in 570 CY has made that ambition more urgent. His offspring serve as agents and have much to prove.
 
 A regional Scarlet Brotherhood commander has made a secret bargain with him. The cell wants a foothold in the northern Flanaess from which to infiltrate local powers and trade. Each ally expects to outmaneuver the other. The Brotherhood's operation at Larkesh abducts people and moves supplies, but its full network is beyond this chapter.
 
@@ -115,7 +115,7 @@ Vyrathis’s visit is a survival scene, never a level 1 combat encounter. Establ
 
 ### The Warning
 
-Dain Harrow was investigating similar disappearances for a trusted contact in Rookroost. Captured before reporting back, he now tries to save the teenagers and get a warning to that person. The contact may be associated with Rookroost's small Fharlanghn congregation; their identity and exact role await development. Travel to the city can begin a later chapter.
+Dain Harrow serves the Church of Fharlanghn as a scout. He was investigating similar disappearances for a trusted Church contact in Rookroost. Captured before reporting back, he now tries to save the teenagers and get a warning to that person. The contact's identity and exact role await development. Travel to the city can begin a later chapter.
 
 \column
 
@@ -127,7 +127,7 @@ These characters drive the rescue. Further personal details can be added when th
 |:----------|:-----|
 | Mara Vale | Sixteen; followed a captive wagon; willing to distract a guard |
 | Tavin Holt | Seventeen; followed Mara; observant about routes and tracks |
-| Dain Harrow | Independent scout; captive; knows a contact in Rookroost |
+| Dain Harrow | Church of Fharlanghn scout; captive; knows a contact in Rookroost |
 | Green Dragon Wyrmling | Vyrathis's offspring; directs the tower's inhabitants |
 | Vyrathis | Adult green dragon; inspects the tower |
 | Brotherhood Captors | Run a covert holding site and supply depot |
@@ -406,7 +406,7 @@ The Old Road to Larkesh opens a potential level 1–12 Greyhawk campaign in 576 
 
 ### What the Antagonists Want
 
-Vyrathis seeks a hidden kingdom in and around the Fellreev. Mortal agents would control commerce, tribute, information, and territory while concealing his rule. He intends his offspring to inherit it. The return of Iuz makes delay more dangerous to him.
+Vyrathis seeks a hidden kingdom in and around the Fellreev. Mortal agents would control commerce, tribute, information, and territory while concealing his rule. He uses his offspring as agents, testing how well they serve his aims. The return of Iuz makes delay more dangerous to him.
 
 The Brotherhood's regional commander wants a northern foothold, local informants, influence over trade, and access to unstable governments. The commander regards Vyrathis as a temporary ally. Vyrathis intends to take over the network once it serves his purposes. Neither side fully controls the other.
 
@@ -451,7 +451,7 @@ These phases are possibilities, not required chapters. The party may expose the 
 
 **Wyrmling.** Give Vyrathis’s offspring a name and settle how far it will go to hide its failure.
 
-**Scout's contact.** Develop a decent intermediary associated with Rookroost's small Fharlanghn congregation and its travelers, merchants, or underworld ties.
+**Scout's contact.** Develop Dain’s trusted contact in the Church of Fharlanghn at Rookroost and their ties to travelers, merchants, or the city’s underworld.
 
 **Future routes.** Decide where the captive transfer was headed once the next chapter takes shape. The characters need not learn that destination in this adventure.
 

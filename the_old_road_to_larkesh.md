@@ -192,7 +192,7 @@ Let the players ask about habits and relationships. The families can identify a 
 
 Travelers have reported a drover missing from the northern road and a watchman missing from a Fellreev outpost within the past ten days. The innkeeper saw the split-spoke wagon leave before nightfall. Dain Harrow, a scout working with the Church of Fharlanghn, asked about the earlier cases and has not returned. The reports suggest a regional pattern, though they do not yet prove one culprit is responsible.
 
-\column
+
 
 ### The Smith · Social & Investigation
 
@@ -329,7 +329,7 @@ Let the party scout the perimeter before committing. Three natural routes lead i
 
 *\*Modified for injury; see **Appendix B** for full stat blocks and **Appendix C** for sightlines and layout.*
 
-\column
+
 
 ### Keyed Areas of the Tower
 
@@ -770,7 +770,6 @@ ___
 
 *Uses the 2024 **Commoner**. Drops the reins, surrenders, or flees as soon as blades are drawn.*
 
-\column
 
 {{monster,frame
 ## Kobold Attendant
@@ -909,7 +908,7 @@ The ruined watchtower sits inside a mossy, 6-foot-high stone perimeter wall encl
 ##### Map & Theater-of-the-Mind Notes
 Keep all three routes usable even after an alarm. For theater of the mind, anchor every description on three spatial facts: **South = Gate & Road**, **North = Collapsed Wall behind the lean-to**, and **East = Drainage Culvert straight into the cellar**.
 }}
-
+\column
 ## Rewards & Treasure
 
 | Source | Reward |
@@ -919,7 +918,7 @@ Keep all three routes usable even after an alarm. For theater of the mind, ancho
 | Cart & tower salvage | 35 gp in Brotherhood silver and usable camping gear |
 | Rookroost lead *(optional)* | Dain's Church contact offers 50 gp and future work for delivering the warning |
 
-\column
+
 
 ## Printable Handouts
 

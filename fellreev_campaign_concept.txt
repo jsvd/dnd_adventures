@@ -73,22 +73,51 @@ Rookroost sends Dain Harrow (existing NPC), an independent, experienced
 scout of roughly level 2–3 ranger/rogue competence, to assess the situation
 and report, not to fight the local antagonists.
 
-Dain visits Bramble Hollow, then heads toward Larkesh. He encounters and
-wounds the wyrmling (the existing manuscript specifies a rigged timber and
-alchemical bolt, torn wing), but its allies overwhelm him. He is kept alive
-for interrogation: who sent him, what he knows, who else knows, and whether
-more investigators are coming.
+Dain uses Bramble Hollow as a temporary base, returning between reconnaissance
+trips. He investigates changing protection arrangements, reports of missing
+travellers, and the blacksmith's disappearance. Before his last departure he
+tells the innkeeper that he is heading toward Larkesh and gives an expected
+return. The innkeeper shares this information freely with the novice party;
+no clue chain or skill check is required to establish their destination.
+Dain expects criminals, not a dragon. He wounds the wyrmling before capture
+(the manuscript's rigged timber and alchemical bolt are provisional). He is
+kept alive for interrogation: who sent him, what he knows, and who else knows.
 
-The novice adventurers are travelling toward Rookroost seeking opportunity.
-They stop at Bramble Hollow and hear of the disturbed roads and overdue
-scout; they are not initially commissioned by the Church. Rescuing Dain or
-recovering his warning can earn a Church contact and open later adventures.
+The adventurers are travelling toward Rookroost seeking opportunity. They
+are not initially commissioned by the Church. They stop in Bramble Hollow,
+learn of the disturbances and overdue scout, and may choose to investigate.
+Rescuing Dain or carrying his warning can establish a Church contact.
 
-Retain existing local stakes: Mara Vale and Tavin Holt follow a suspicious
-wagon and are seized near the charcoal camp; their families want them home.
-This preserves the existing investigation, witnesses, cart, and cellar.
-The precise identity/fate of the captive they saw and of other missing
-travellers can be refined; do not imply a single regional abduction pipeline.
+Bramble Hollow suffers primarily indirectly: disrupted trade, missing
+travellers, and uncertain road safety, rather than a village-wide racket.
+Its blacksmith (Halden, a reused name) is an exception. He served customers
+across the old arrangements. The new group offered paid work and protection
+for iron and charcoal deliveries in return for prioritising its orders and
+ceasing to serve rival customers. He refused and was taken to Larkesh to
+compel exclusive service. His apprentice saw the dispute, not the seizure;
+locally it is unclear whether he accepted work or was forced to go.
+Merchants and villagers know of a new group from Rookroost, not its guild
+identity or the lieutenant's independent enterprise. The blacksmith is a
+rescue objective independent of Dain's fate.
+
+5A. SETTLED: ADVENTURE STRUCTURE AND INFORMATION PROGRESSION
+
+Act I: Bramble Hollow. Learn what has changed through travellers, the smith's
+apprentice and the innkeeper. Dain's last destination is the direct lead.
+Act II: The Old Road. Three displaced bandits confront a merchant who has
+already paid for the new group's protection. This is the likely first fight,
+but negotiation and avoidance remain possible. Reveal the territorial
+struggle and exclusive payments. A former bandit camp offers exploration,
+minor old traps, hurriedly abandoned supplies and a possible Short Rest or
+healing potion. Withered vegetation and ambiguous gouges or broken barriers
+foreshadow the wyrmling's earlier attack; no unexplained corpse or separate
+magical mystery. The route to Larkesh is not dependent on these encounters.
+Act III: Larkesh. Reveal the draconic alliance, recover the blacksmith and
+scout if possible, discover the link to Rookroost's guild, experience the
+adult's visit if present, and confront or otherwise disrupt the operation.
+The local victory does not depend on saving Dain or fighting every foe.
+The former central abduction storyline and its associated characters and
+encounters are superseded, not constraints on the new adventure.
 
 6. SETTLED: VYRATHIS'S TRIGGER AND INTENDED CLIMAX
 
@@ -125,7 +154,7 @@ way to carry information to Rookroost if he dies.
 
 - Names of the wyrmling, guild lieutenant, and Dain's Rookroost contact.
   Whether the lieutenant is physically at Larkesh or represented by its
-  operatives. The existing named NPCs are preserved.
+  operatives. Halden and Dain are retained; other NPC names are flexible.
 - Exact arrangement between the lieutenant and wyrmling: payments, tribute,
   scope of authority and what each conceals. Commercial/territorial aims
   are settled; detailed terms are not.
@@ -136,8 +165,11 @@ way to carry information to Rookroost if he dies.
   watchers offer a plausible relay for the kobold, but travel logistics and
   the adult's independent arrival window need refinement. Omens are cues,
   not a magical summons triggered by player actions.
-- Who the teenagers saw in the wagon, what happened to other missing people,
-  and the exact local clues and timetable; preserve multiple possible causes.
+- What happened to other missing people; preserve multiple possible causes.
+  The exact Larkesh operations, staffing, prisoner conditions, guild evidence
+  and consequences of disrupting the site remain to be developed.
+- Road encounter tuning, camp trap and cache details, and local rewards are
+  provisional implementation choices; the two-scene structure is settled.
 - The scout's exact statistics, where his prior confrontation occurred,
   what he recorded and when he was expected to return. The existing wound
   mechanism is retained provisionally.
@@ -154,7 +186,7 @@ way to carry information to Rookroost if he dies.
 
 8. POSSIBLE CAMPAIGN DEVELOPMENT (NOT A SCRIPT)
 
-Levels 1–2: Disturbed roads, local rescue, the younger dragon and the first
+Levels 1–2: Disturbed roads, Halden/Dain and the younger dragon; the first
 encounter with an overwhelming regional antagonist.
 Levels 3–5: Rookroost guild interests, commerce, rival groups and contacts.
 Levels 6–8: Regional powers and settlements respond to manipulation.

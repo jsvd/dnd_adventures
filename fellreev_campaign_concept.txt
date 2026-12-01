@@ -129,6 +129,12 @@ concerned for his offspring's physical wellbeing. The injury is evidence of
 poor judgement and exposure, not his motive in isolation. He need not lose
 an additional intermediary to justify investigating.
 
+Vyrathis arrives shortly after the party first finds the injured wyrmling,
+before the intended final fight. This is the scene's timing whether or not
+the party took a Short Rest at the camp. The spy's report gives Vyrathis his
+reason to come. If the party bypasses the wyrmling and leaves, the visit can
+happen offstage.
+
 Preferred dramatic sequence, conditional on what the party actually does:
 - Vyrathis descends from the sky and pins the wyrmling, demonstrating the
   difference in power without deliberately damaging it.
@@ -161,10 +167,10 @@ way to carry information to Rookroost if he dies.
 - Why the guild leadership has not intervened: plausible that the lieutenant
   still delivers expected revenues and disguises his side enterprise. Not
   yet settled. Its reaction after Larkesh is a possible future story.
-- Precise sequence, distances, reporting channel and timing: existing forest
-  watchers offer a plausible relay for the kobold, but travel logistics and
-  the adult's independent arrival window need refinement. Omens are cues,
-  not a magical summons triggered by player actions.
+- Travel distances and the spy's reporting channel: existing forest
+  watchers offer a plausible relay for the kobold. Local travel and the
+  reporting logistics still need refinement. Use the omens to foreshadow
+  Vyrathis's visit.
 - What happened to other missing people; preserve multiple possible causes.
   The exact Larkesh operations, staffing, prisoner conditions, guild evidence
   and consequences of disrupting the site remain to be developed.

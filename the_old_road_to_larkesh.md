@@ -88,7 +88,7 @@ Scenes and expected challenges appear on pages 4–7. Session planning and clima
 
 **Act II: Old Road.** Displaced bandits confront a merchant under new protection. An abandoned camp offers traps, unsettling clues, supplies and optional recovery.
 
-**Act III: Tower of Larkesh.** The characters choose an entry and attempt a rescue. A wounded green dragon wyrmling and a criminal cell share the tower. Its adult parent may arrive, punish its disobedience, and leave the party to face the younger dragon. A swift rescue can avoid the confrontation.
+**Act III: Tower of Larkesh.** The characters choose an entry and attempt a rescue. A wounded green dragon wyrmling and a criminal cell share the tower. Its adult parent arrives shortly after the party finds the wyrmling, rebukes it, and can leave the party to face it. The characters can bypass that confrontation by rescuing the captives and leaving without approaching the wyrmling.
 
 The scout or his dispatch can introduce the survivors to a trusted contact in Rookroost. Delivering the warning offers a way into the larger campaign; the local rescue remains a meaningful victory.
 
@@ -259,7 +259,7 @@ A torn shelter hangs between two trees. A low barricade has been splintered, and
 
 ***Old snare.*** A surviving bandit trap crosses the obvious entry path. Describe the thin cord and bent sapling if characters look carefully; otherwise passive Perception 11 notices it. A detected snare can be stepped over or disabled without a roll when the method is sensible. If triggered, DC 11 Dexterity save avoids it; failure leaves a boot caught until the character or an ally cuts the cord (an action). No damage. The camp is otherwise abandoned.
 
-***Recovery.*** The sheltered edge of the clearing can support a one-hour Short Rest. Explain Hit Dice and class resources that recover on a Short Rest. One potion is the provisional baseline; a second may be placed in the cache when preparing for an especially inexperienced party. Record elapsed time; Vyrathis travels independently, so resting can affect when he arrives without summoning him.
+***Recovery.*** The sheltered edge of the clearing can support a one-hour Short Rest. Explain Hit Dice and class resources that recover on a Short Rest. One potion is the provisional baseline; a second may be placed in the cache when preparing for an especially inexperienced party. Taking this rest does not change the order of the tower scenes.
 
 The main road continues to Larkesh. Pause here or at the first sight of the tower if splitting sessions.
 
@@ -296,7 +296,7 @@ Let the party scout the perimeter before committing. Three natural routes lead i
 | Guild Operative | 2 | 1/8 | Area 1 (Yard) |
 | Kobold Attendant | 4 | 1/8 | Areas 3 & 4 (one returning) |
 | Injured Green Dragon Wyrmling | 1 | 2* | Area 4 (Upper Ruin) |
-| Vyrathis | 1 | — | Arrival scene (Omen Clock) |
+| Vyrathis | 1 | — | Arrival scene (after the party finds the wyrmling) |
 
 *\*Modified for injury; see **Appendix B** for full stat blocks and **Appendix C** for sightlines and layout.*
 
@@ -335,7 +335,7 @@ If the party exploits the tension between the guild cell and the kobolds—such 
 
 ### Vyrathis Approaches · Escalating Tension
 
-The spy's report predates the party's arrival. Track Vyrathis independently of player actions. Use the omens in sequence as time passes; his exact travel time and arrival window remain provisional. A loud fight may reveal the party, but does not magically summon him. Fast parties can leave before he arrives.
+The spy's report brings Vyrathis to Larkesh. Once the party first finds the injured wyrmling, give the characters a brief moment to react, then bring Vyrathis down before the intended final fight. Use the first two omens as the party approaches or explores the ruin. The arrival coincides with the discovery whether the characters took a Short Rest or pressed on. If they bypass the wyrmling and leave, Vyrathis can inspect the tower offstage.
 
 | Stage | Omen | Effect |
 |:------|:-----|:-------|
@@ -442,7 +442,7 @@ Award **level 2** after the rescue adventure concludes, regardless of which adve
 
 ### Vyrathis’s Visit
 
-The kobold spy has reported operational failure, not a need for parental rescue. Vyrathis arrives on his own schedule (Act III). His aim is to contain exposure and reassert his authority. He pins and verbally rebukes the wyrmling, but does not wound it. He considers Dain a competent investigator who has already harmed a dragon; the inexperienced adventurers are beneath his attention.
+The kobold spy has reported operational failure, not a need for parental rescue. In Act III, Vyrathis arrives shortly after the party first finds the injured wyrmling, with the same timing whether or not they rested at the camp. His aim is to contain exposure and reassert his authority. He pins and verbally rebukes the wyrmling, but does not wound it. He considers Dain a competent investigator who has already harmed a dragon; the inexperienced adventurers are beneath his attention.
 
 If Dain is accessible and still captive, Vyrathis intends to kill him; the scout's defiance may reinforce that choice. Vyrathis orders the wyrmling to finish the intruders and departs. If the party has escaped or secured the scout, do not contrive a new capture or force the intended scene. The adult can inspect the site without meeting the characters.
 
@@ -535,7 +535,7 @@ These phases are possibilities, not required chapters. The party may expose the 
 
 ### Open Design Decisions
 
-Name the lieutenant and wyrmling; develop Dain's contact; refine the spy's reporting logistics, travel distances and arrival timing. Decide the guild leadership's knowledge and tune the final encounter for the actual party. See the separate **fellreev_campaign_concept.txt** for the authoritative DM-only decision log.
+Name the lieutenant and wyrmling; develop Dain's contact; refine the spy's reporting logistics and local travel distances. Decide the guild leadership's knowledge and tune the final encounter for the actual party. See the separate **fellreev_campaign_concept.txt** for the authoritative DM-only decision log.
 
 {{note
 ##### Source and Scope
@@ -664,7 +664,7 @@ Summarize what the party knows, the immediate problem, and the surroundings. The
 
 **Voice:** Deep, resonant, dripping quiet malice. "Sloppy work draws eyes. And you know what I do with eyes that linger."
 
-**Role:** Act III arrival tracked by the Omen Clock. Reasserts authority over the wyrmling and treats the novice party with contempt; never a balanced level 1 combat encounter.
+**Role:** Arrives in Act III shortly after the party first finds the injured wyrmling. Reasserts authority over the wyrmling and treats the novice party with contempt; never a balanced level 1 combat encounter.
 
 {{pageNumber,auto}}
 {{footnote APPENDIX A | NPCS}}

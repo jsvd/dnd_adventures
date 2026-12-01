@@ -56,7 +56,7 @@ ___
 
 Written for new players and Dungeon Masters, this rescue adventure takes four or five characters from level 1 to level 2. It takes place in Greyhawk's eastern Fellreev Forest in 576 CY, using the 2024 D&D rules. The rescue stands alone and can also open a longer campaign.
 
-People have disappeared around the eastern Fellreev. Now two teenagers have vanished from Bramble Hollow. Their trail leads to the Ruined Tower of Larkesh, where the captors also hold an independent scout sent to investigate the earlier cases by a contact in the Church of Fharlanghn. The characters must find the prisoners and bring them out.
+The roads around the eastern Fellreev have become unpredictable. Travellers vanish, old protection arrangements fail, and two teenagers have disappeared from Bramble Hollow. Adventurers passing through on their way to Rookroost learn that an independent scout sent by the Church of Fharlanghn has also failed to return. Their trail leads to the ruined Tower of Larkesh.
 
 <div class="intro-columns">
 
@@ -73,9 +73,9 @@ People have disappeared around the eastern Fellreev. Now two teenagers have vani
 |:----|:------|:-----------:|
 | Act I: Bramble Hollow | Investigation & social | 45–60 min |
 | Act II: The Old Road | Travel, obstacle, ambush | 45–60 min |
-| Act III: Tower of Larkesh | Infiltration, rescue, escape | 90–120 min |
+| Act III: Tower of Larkesh | Infiltration, rescue, confrontation | 90–120 min |
 
-**Goal:** Find the missing teenagers and bring them home alive.
+**Goal:** Find the missing teenagers and scout; uncover the cause of the disturbances and bring survivors home.
 }}
 
 Scenes and expected challenges appear on pages 4–7. Session planning and escape adjudication appear on pages 8–9, with full appendices starting on page 13.
@@ -88,13 +88,13 @@ Scenes and expected challenges appear on pages 4–7. Session planning and escap
 
 **Act II: Old Road.** A washed causeway tests how the party travels. A guarded supply cart can be watched, bypassed, questioned, or fought.
 
-**Act III: Tower of Larkesh.** The characters choose an entry, free three captives, and escape the site’s response. A green dragon wyrmling commands the tower. Its parent, Vyrathis, may arrive, but a swift rescue can put the characters safely away before he does.
+**Act III: Tower of Larkesh.** The characters choose an entry and attempt a rescue. A wounded green dragon wyrmling and a criminal cell share the tower. Its adult parent may arrive, punish its disobedience, and leave the party to face the younger dragon. A swift rescue can avoid the confrontation.
 
-The scout can direct the survivors to a trusted contact in Rookroost. Delivering the warning offers a way into the larger campaign; bringing the teenagers home completes this adventure.
+The scout or his dispatch can introduce the survivors to a trusted contact in Rookroost. Delivering the warning offers a way into the larger campaign; the local rescue remains a meaningful victory.
 
 ### Tone
 
-Begin with a personal rescue, then reveal a wider operation through the characters' discoveries. Let ingenuity and compassion matter. Vyrathis is far beyond the characters’ power; his visit creates a reason to hide or escape.
+Begin with a personal rescue, then reveal a wider operation through the characters' discoveries. Let ingenuity and compassion matter. Vyrathis is far beyond the characters’ power. His visit reveals the greater danger without requiring the party to fight him.
 
 </div>
 
@@ -107,23 +107,21 @@ Begin with a personal rescue, then reveal a wider operation through the characte
 
 ### The Hidden Agreement
 
-Vyrathis wants a hidden realm within and around the Fellreev, governed through mortal intermediaries. He seeks control of roads, trade, tribute, and information. Iuz's return in 570 CY has made that ambition more urgent. His offspring serve as agents and have much to prove.
+For centuries Vyrathis has lived deep within the Fellreev, seldom revealing himself. News of Iuz's release in 570 CY reached him gradually. Around 574–575 CY, he began cultivating discreet regional influence to protect his independence. The political fragmentation of the Bandit Kingdoms conceals his activities.
 
-A regional Scarlet Brotherhood commander has made a secret bargain with him. The cell wants a foothold in the northern Flanaess from which to infiltrate local powers and trade. Each ally expects to outmaneuver the other. The Brotherhood's operation at Larkesh abducts people and moves supplies, but its full network is beyond this chapter.
+In 575 CY he sent his offspring toward the eastern forest edge to observe routes and factions, cultivate useful contacts, and establish a concealed foothold. The wyrmling was to avoid exposing its patron, disrupting commerce unnecessarily, or making commitments in his name.
 
-At the tower, the characters can discover an organized operation without learning who directs it or what Vyrathis ultimately intends. Let the immediate rescue drive the adventure. The wider conflict emerges through what the characters find and choose to pursue.
+Instead, it secretly allied with an ambitious lieutenant of Rookroost's Thieves' Guild. The lieutenant seeks a commercial monopoly and eventual territorial power; the wyrmling wants its own domain, tribute and servants. Both exploit resources entrusted to them while concealing the extent of their enterprise. Their expansion has displaced rival bandits and upset protection agreements. The deaths and disappearances are consequences of this upheaval, not a single organized abduction program. Larkesh is simply their useful secluded base.
 
 ### The Dragons
 
-**The wyrmling.** Vyrathis's offspring is ambitious, insecure, and eager for approval. Its authority rests on giving orders and having kobold attendants obey them. Recently, Dain Harrow wounded the wyrmling during his capture—a desperate trick with a rigged timber and an alchemical bolt that tore one wing and left the dragon nursing a humiliating injury. Grounded and irritable, the wyrmling snaps at both its kobolds and the Brotherhood guards to hide its weakness. It is not designed as a fair level 1 boss fight, though its injury gives a desperate party a narrow margin to survive if they provoke it.
+**The wyrmling.** Ambitious and opportunistic, it treats its assignment as an opportunity to build an independent power base. Dain Harrow wounded it with a rigged timber and alchemical bolt before being captured. Its torn wing grounds it. It keeps Dain alive to learn who sent him, what he knows, and whether others are coming.
 
-**Vyrathis.** This roughly 350-year-old adult green dragon trusts no one—not even his own blood. When the wyrmling was wounded, one of its kobold attendants slipped away to alert Vyrathis's forest watchers. Now Vyrathis is coming to inspect the tower and punish any carelessness that threatens his hidden operation.
-
-Vyrathis’s arrival is a survival scene, never a level 1 combat encounter. Track his approach using the omen clock in Act III. If the characters leave before he arrives, their success stands; they may glimpse his shadow crossing the canopy from a safe distance.
+**Vyrathis.** The roughly 350-year-old adult green dragon monitors his offspring through a kobold spy. The report of the injury, unauthorized alliance and outside investigation convinces him that the operation risks drawing powerful interests into the Fellreev. He comes to reassert control, not to tend his offspring's wounds. His arrival is never a balanced level 1 combat encounter.
 
 ### The Warning
 
-A trusted Church of Fharlanghn contact in Rookroost sent Dain Harrow, an independent scout who has worked with the Church for some time, to investigate the missing people. Captured before reporting back, he now tries to save the teenagers and get a warning to that contact. The contact’s identity remains open.
+Fharlanghn's Church learns of changing road conditions through a loose network of travellers, merchants, guides and wandering clergy. A trusted Rookroost contact asked Dain Harrow, an experienced independent scout, to assess the disturbances and report. He was not sent to fight a dragon. The characters encounter news of his overdue return while passing through Bramble Hollow.
 
 \column
 
@@ -136,10 +134,10 @@ These characters drive the rescue.
 | Mara Vale | Sixteen; followed a captive wagon; willing to distract a guard |
 | Tavin Holt | Seventeen; followed Mara; observant about routes and tracks |
 | Dain Harrow | Independent scout; Church collaborator; wounded the wyrmling before capture |
-| Green Dragon Wyrmling | Vyrathis's injured, insecure offspring; commands the tower |
-| Kobold Attendants | Four kobolds tending the wyrmling; one secretly alerted Vyrathis's watchers |
-| Vyrathis | Adult green dragon; summoned by the kobold spy to inspect the site |
-| Brotherhood Captors | Two operatives running the covert holding site and supply depot |
+| Green Dragon Wyrmling | Vyrathis's wounded, ambitious offspring; independent ally of the guild cell |
+| Kobold Attendants | Four kobolds tending the wyrmling; one secretly reports to Vyrathis |
+| Vyrathis | Adult green dragon; responding to the spy’s report of operational failure |
+| Guild Cell | Two local operatives running the supply depot and detention site |
 
 ### Portraying the Captives
 
@@ -149,15 +147,15 @@ Dain wants the teenagers safe and the warning delivered. He may advise or plead,
 
 ### The Scout's Safety
 
-The scout's survival depends on events and player choices. Do not predetermine a fatal sacrifice or introduce an unavoidable death to deliver the warning. If the scout dies, another credible route to the Rookroost contact must remain available.
+If Dain remains captive when Vyrathis arrives, the adult intends to kill the investigator. If the characters free Dain or prevent his exposure, honor that outcome. His dispatch can carry the warning if he dies.
 
 ### The Church’s Network
 
-The Church calls on scouts, guards, and informants across regions for investigations, protection jobs, and infiltration of slavery networks. Dain is one of its independent collaborators.
+The Church receives reports through travellers and independent collaborators. Dain is a capable scout, not a priest; his task was to assess the situation and report back.
 
 {{note
 ##### Greyhawk at This Table
-The adventure begins in 576 CY in the eastern Fellreev. Rookroost and Greenkeep are the nearest political anchors; Tenh and Iuz create wider pressure. Bramble Hollow, the Old Road, Larkesh's tower, Vyrathis, and his alliance with the Brotherhood are adventure additions. Exact travel distances remain to be set with the local map. This booklet uses the historical Scarlet Brotherhood name while following the 2024 rules.
+The adventure begins in 576 CY in the eastern Fellreev. Rookroost and Greenkeep are the nearest political anchors; Tenh and Iuz create wider pressure. Bramble Hollow, the Old Road, Larkesh, Vyrathis and the guild lieutenant’s enterprise are adventure additions. Rookroost’s guild and temple draw on later published lore; their use in 576 CY is a reasonable extrapolation. Local distances remain open.
 }}
 
 {{pageNumber,auto}}
@@ -169,17 +167,19 @@ The adventure begins in 576 CY in the eastern Fellreev. Rookroost and Greenkeep 
 
 ### What Happened
 
-Mara Vale (16) and Tavin Holt (17) saw a bound traveler beneath the canvas of a supply wagon. They followed it toward the Old Road, hoping to learn where the traveler was being taken. Two captors seized them near an abandoned charcoal burner’s camp. A missing drover and an outpost watchman were earlier victims of the same operation and have already been moved on. Most villagers suspect bandits.
+Old protection arrangements are failing as a Rookroost criminal cell expands along the Old Road. A missing drover and an outpost watchman are among the recent victims; their fates are not necessarily connected to the same captors. Experienced scout Dain Harrow came to assess the reports, then left for Larkesh and failed to return.
 
-**Objective:** Find a reliable trail. **Expected encounters:** conversations with witnesses and a physical search. There is no planned fight in the village.
+Mara Vale (16) and Tavin Holt (17) saw a bound traveller beneath a wagon's canvas and followed it. Captors seized them near the charcoal camp. The teenagers are now held at Larkesh. Most villagers suspect bandits.
+
+**Objective:** Find the trail to Larkesh. **Expected encounters:** conversations and a physical search; no planned village fight.
 
 ### Opening Scene
 
-Begin when Mara’s mother asks the characters to help. Use or paraphrase this description, then ask what they do.
+The characters are travelling toward Rookroost in search of opportunities. Bramble Hollow is a natural stop. Local concern draws them into the events; they have no formal Church commission. Offer the families' plea and the innkeeper's account, then ask what the characters do.
 
 {{descriptive
 ##### Read Aloud
-Rain drips from Bramble Hollow’s eaves. Mara Vale’s mother watches the Old Road from her cottage step. “Mara and Tavin went after a wagon last night,” she says. “Neither came home.” Beyond the cottages, the road disappears into the Fellreev.
+Rain drips from Bramble Hollow's eaves. Inside the inn, talk turns to the Old Road: a seasoned scout left for Larkesh and never came back. A woman watches the road from her cottage step. “Mara and Tavin followed a wagon last night,” she says. “Neither came home.” Beyond the cottages, the road disappears into the Fellreev.
 }}
 
 ### The Families · Social
@@ -190,7 +190,7 @@ Let the players ask about habits and relationships. The families can identify a 
 
 ### The Inn · Regional Reports
 
-Travelers have reported a drover missing from the northern road and a watchman missing from a Fellreev outpost within the past ten days. The innkeeper saw the split-spoke wagon leave before nightfall. Dain Harrow, a scout working with the Church of Fharlanghn, asked about the earlier cases and has not returned. The reports suggest a regional pattern, though they do not yet prove one culprit is responsible.
+Travellers report a missing drover and watchman. Some formerly safe stretches are now dangerous; caravans under new protection pass unharmed. Dain Harrow, a scout working with Fharlanghn’s Church, asked about these changes, left towards Larkesh and is overdue. The innkeeper also saw the split-spoke wagon. The reports suggest upheaval, not one culprit for every victim.
 
 
 
@@ -217,7 +217,7 @@ The abandoned camp lies just beyond the last cottages: a cold firepit, broken br
 |:-----|:--:|:--------------|
 | Mara's torn scarf on a bramble & fresh wheel ruts | Free | Confirms the teenagers were here and taken onto the Old Road |
 | Drag marks beside boot prints | DC 11 Survival | Several booted adults seized two people quickly |
-| Deeply pressed rut edges | DC 12 Investigation | The wagon was heavily loaded with supplies and captives |
+| Deeply pressed rut edges | DC 12 Investigation | The wagon carried a heavy load; the drag marks suggest captives |
 
 {{note
 ##### Teaching Moment: Clues Without Dead Ends
@@ -265,11 +265,11 @@ If new players hesitate at the gap, remind them they can tie a rope, test stones
 
 ### The Supply Cart · Social, Stealth, or Combat
 
-Beyond the causeway, a **Brotherhood operative** and a **hired teamster** have stopped to secure a mule cart carrying food, rope, spare restraints, and sealed supplies bound for the tower. They have no prisoners.
+Beyond the causeway, a **guild operative** and a **hired teamster** have stopped to secure a mule cart carrying food, rope, spare restraints, and sealed supplies bound for the tower. They have no prisoners.
 
 | Creature | Count | CR |
 |:---------|:-----:|:--:|
-| Brotherhood Operative | 1 | 1/8 |
+| Guild Operative | 1 | 1/8 |
 | Hired Teamster | 1 | 0 |
 
 **Difficulty:** Easy *(see Appendix B for stat blocks)*
@@ -282,13 +282,13 @@ Beyond the causeway, a **Brotherhood operative** and a **hired teamster** have s
 - **Ambush or disarm:** A swift strike or intimidation causes the teamster to drop the reins and talk.
 
 {{note
-##### Clue: The Scarlet Cloth & Supply Slip
-Searching the cart reveals a supply slip marked *Larkesh* with a tally of three captives awaiting transfer (see **Appendix C**), plus a scrap of **scarlet cloth** tucked beneath the operative’s gear. Its significance is not explained yet; the operative knows only the tower's immediate routine, not the wider conspiracy.
+##### Clue: The Supply Slip
+Searching the cart reveals a supply slip marked *Larkesh* and a reference to a Rookroost account and disputed protection payments (see **Appendix C**). The operative knows the immediate routine, not the extent of either partner’s independent ambitions.
 }}
 
 ### If the Party Avoids the Cart
 
-The wagon ruts and an old milestone still point toward Larkesh. Bypassing the guards preserves surprise but yields less information. ***If a guard escapes or sees the party clearly:*** The tower becomes alert—both Brotherhood operatives stand watch at the gate in Act III, rather than adding extra enemies.
+The wagon ruts and an old milestone still point toward Larkesh. Bypassing the guards preserves surprise but yields less information. ***If a guard escapes or sees the party clearly:*** The tower becomes alert—both guild operatives stand watch at the gate in Act III, rather than adding extra enemies.
 
 The party can pause where the tower first comes into view. This is the natural break between sessions. Ask how the characters intend to approach before moving into Act III.
 
@@ -301,9 +301,9 @@ The party can pause where the tower first comes into view. This is the natural b
 
 ### The Site in Motion
 
-The ruined tower stands inside a low, moss-slicked stone wall where the Old Road ends in a muddy clearing. Rain drips from broken battlements. Two Scarlet Brotherhood operatives hold the yard and supply shed, while four kobolds tend the injured green dragon wyrmling inside the tower.
+The ruined tower stands inside a low moss-slicked wall in a muddy clearing. Two guild operatives hold the yard and supply shed. Four kobolds attend the injured green dragon wyrmling. The cell uses this site to store goods, collect tribute, and hold people who threaten its enterprise; it is not the destination of every missing traveller.
 
-The two groups do not get along. The Brotherhood operatives resent taking orders from a wounded dragon and its chittering servants; the kobolds obey only the wyrmling. One kobold has already slipped out through a drainage culvert to alert Vyrathis's forest watchers—and Vyrathis is on his way.
+The operatives and kobolds mistrust one another. One kobold has secretly reported the wyrmling's injury and exposure to Vyrathis through his forest watchers. The adult is on his way to assess the failure.
 
 {{descriptive
 ##### Read Aloud
@@ -314,7 +314,7 @@ Through the wet pines, a squat stone watchtower rises behind a crumbling perimet
 
 Let the party scout the perimeter before committing. Three natural routes lead inside:
 
-* **The Broken Gate:** The main wagon gap in the low wall. One Brotherhood operative watches it from the lean-to; if the tower was alerted in Act II, both operatives stand watch here.
+* **The Broken Gate:** The main wagon gap in the low wall. One guild operative watches it from the lean-to; if the tower was alerted in Act II, both operatives stand watch here.
 * **The Collapsed Wall:** A vine-choked breach on the north side opposite the gate. Easy to climb silently (DC 10 Athletics or Stealth), dropping into tall weeds behind the supply shed.
 * **The Drainage Culvert:** A narrow, root-tangled stone drain beneath the east wall leading into the tower's cellar. Small characters fit easily; Medium characters must squeeze (DC 11 Stealth to avoid scraping loose stone). Fresh muddy kobold footprints lead both out and back in.
 
@@ -322,10 +322,10 @@ Let the party scout the perimeter before committing. Three natural routes lead i
 
 | Creature | Count | CR | Location |
 |:---------|:-----:|:--:|:---------|
-| Brotherhood Operative | 2 | 1/8 | Area 1 (Yard) |
+| Guild Operative | 2 | 1/8 | Area 1 (Yard) |
 | Kobold Attendant | 4 | 1/8 | Areas 3 & 4 (one returning) |
 | Injured Green Dragon Wyrmling | 1 | 2* | Area 4 (Upper Ruin) |
-| Vyrathis | 1 | — | Survival hazard (Omen Clock) |
+| Vyrathis | 1 | — | Arrival scene (Omen Clock) |
 
 *\*Modified for injury; see **Appendix B** for full stat blocks and **Appendix C** for sightlines and layout.*
 
@@ -333,9 +333,9 @@ Let the party scout the perimeter before committing. Three natural routes lead i
 
 ### Keyed Areas of the Tower
 
-**1. The Yard & Supply Lean-To.** Crates of dried rations, rope, and spare manacles sit beneath tarps. **Two Brotherhood operatives** (one at the brazier, one checking inventory) work here. Searching the crates (DC 11 Investigation) yields a coded tally sheet (**Appendix C**) that under-reports supplies to the dragon—an early hint of friction between the Brotherhood and Vyrathis.
+**1. The Yard & Supply Lean-To.** Crates of dried rations, rope, and spare manacles sit beneath tarps. **Two guild operatives** (one at the brazier, one checking inventory) work here. Searching the crates (DC 11 Investigation) yields a coded tally sheet (**Appendix C**) that under-reports tribute to the wyrmling and references a Rookroost account—evidence of the partners’ mistrust.
 
-**2. The Cellar (Holding Cell).** Reached by a trapdoor in the ground floor or the east drainage culvert. **Mara Vale**, **Tavin Holt**, and **Dain Harrow** are bound here with rope and iron shackles (a key hangs on a peg near the trapdoor; picking the locks takes DC 12 Dexterity with thieves' tools). Dain is bruised but lucid; he urgently warns the party not to fight the dragon head-on and explains that he wounded its wing before being overwhelmed.
+**2. The Cellar (Holding Cell).** Reached by a trapdoor in the ground floor or the east drainage culvert. **Mara Vale**, **Tavin Holt**, and **Dain Harrow** are bound here with rope and iron shackles (a key hangs on a peg near the trapdoor; picking the locks takes DC 12 Dexterity with thieves' tools). Dain is bruised but lucid; he explains that he wounded the dragon before being captured. Its captors want to know who sent him and what he discovered. He warns the party about its breath.
 
 **3. The Ground Floor (Kobold Den).** A cluttered storeroom with a rickety wooden stair ascending to the upper floor. **Two kobolds** boil bitter herbs for a poultice and bicker over scraps. A **third kobold**—muddy and breathless from running its message to Vyrathis's watchers—slips in through the culvert shortly after the party arrives.
 
@@ -343,7 +343,7 @@ Let the party scout the perimeter before committing. Three natural routes lead i
 
 {{note
 ##### Running the Injured Wyrmling
-The wyrmling is still lethal to a level 1 party in a straight fight. Telegraph its danger clearly—show its fumes blistering stone or hear it hiss at a cowering kobold. If combat erupts anyway, reflect Dain's earlier ambush: the wyrmling cannot fly, begins at half hit points (19 HP), and its Poison Breath deals half damage (10 [3d6] Poison) and requires a round of coughing before attempting to recharge. It prioritizes looking strong over chasing fleeing intruders into the woods.
+Dain’s injury to the wyrmling explains its reduced strength. Telegraph the danger: no flight, 19 HP, one Rend per action and weakened breath (Appendix B). In the intended final fight use only 2–4 available minions; do not add enemies already bypassed or defeated. This balance is provisional. The adult’s arrival does not damage the wyrmling.
 }}
 
 {{pageNumber,auto}}
@@ -361,44 +361,46 @@ Damp stone smells of wet earth and old straw. Two teenagers—bruised, shivering
 The captives can help during the escape without bogging down combat. Move them on the party's initiative and let each offer one practical advantage:
 
 * **Tavin Holt** noticed the loose stone grate over the cellar's drainage culvert and can guide the group quietly into the treeline (grants advantage on the group's Stealth check leaving via the culvert).
-* **Mara Vale** is ready to toss a stone or shout from cover to pull a Brotherhood guard away from the gate.
+* **Mara Vale** is ready to toss a stone or shout from cover to pull a guild guard away from the gate.
 * **Dain Harrow** knows the eastern Fellreev paths and can cover the party's tracks once they clear the wall.
 
-If the party exploits the tension between the Brotherhood and the kobolds—such as staging a commotion at the supply shed or threatening to expose the tower—the two groups argue before coordinating, buying the party precious time.
+If the party exploits the tension between the guild cell and the kobolds—such as staging a commotion at the supply shed or threatening to expose the tower—the two groups argue before coordinating, buying the party precious time.
 
 ### Vyrathis Approaches · Escalating Tension
 
-Vyrathis does not arrive at random. Advance the **Omen Clock** by one step whenever the party takes a short rest, triggers a loud fight, or spends prolonged time inside the tower.
+The spy's report predates the party's arrival. Track Vyrathis independently of player actions. Use the omens in sequence as time passes; his exact travel time and arrival window remain provisional. A loud fight may reveal the party, but does not magically summon him. Fast parties can leave before he arrives.
 
 | Stage | Omen | Effect |
 |:------|:-----|:-------|
-| **1. Silence** | Forest birds go quiet; a vast shadow crosses the clouds above the Fellreev. | The muddy kobold looks relieved rather than frightened. |
-| **2. Panic** | A distant, resonant roar vibrates through the wet pines. | The wyrmling snaps at its kobolds to hide the mess; Brotherhood guards scramble to cover the crates. |
-| **3. Arrival** | Acrid green mist rolls down the Old Road; heavy wings beat above the canopy. | Vyrathis descends onto the tower. Anyone still in the open must hide or flee immediately. |
+| **1. Silence** | Forest birds fall silent; a vast shadow crosses distant clouds. | The spy looks expectant. |
+| **2. Panic** | A distant roar vibrates through the pines. | The wyrmling orders its servants to conceal the mess. |
+| **3. Arrival** | Heavy wings beat above the canopy. | Vyrathis descends upon the exposed upper ruin. |
 
 \column
 
-### Escaping the Tower
-
-Once the captives are free, the goal is getting clear of the clearing before Vyrathis lands—or slipping away under cover of the treeline while the adult dragon berates its offspring.
+### The Adult's Ultimatum
 
 {{descriptive
 ##### Read Aloud — Stage 3: Vyrathis Arrives
-Pine boughs thrash as a downdraft of acrid mist sweeps the clearing. Massive emerald-scaled wings snap shut above the ruin, and loose stone cascades from the battlements as an adult green dragon settles onto the tower's rim. Above you, the wyrmling's shrill snarl dies into a whimper.
+Pine boughs thrash. Massive emerald wings sweep over the ruin, and loose stone cascades from the battlements. A vast green dragon drops onto the smaller creature and pins it beneath one foreclaw. The wyrmling falls silent.
 }}
 
-If Vyrathis arrives while the characters are nearby, do not roll initiative against him. Describe his sheer scale as he lands on the battlements, forcing the wyrmling to cower, and give the players a tense stealth or flight sequence (group Stealth DC 12 with cover, or Athletics DC 11 to dash into the treeline) to slip into the wet forest. The muddy kobold's betrayal—and Vyrathis's fury at the sloppy operation—keeps the dragons distracted long enough for a clever party to vanish.
+Vyrathis rebukes his offspring: it was sent to observe, not to draw attention. The pin establishes dominance; it does not inflict damage. If Dain is still captive and accessible, the adult demands that the investigator be brought before him. Give the party a chance to act while this happens. Dain may defy him. Vyrathis kills the scout if no intervention prevents it, treating him as a proven threat.
+
+The adult regards the inexperienced adventurers as beneath his notice. To the wyrmling: **“Finish them, or I will end you myself.”** He releases it and flies away. Do not roll initiative against him unless the players deliberately initiate an unequal confrontation; warn them plainly first.
+
+The wounded wyrmling and its remaining servants now face the party. Use the injured stat block and 2–4 available minions; avoid adding reinforcements to force a fight. If the characters have already freed the scout, escaped, or defeated the wyrmling, adapt the visit rather than undoing their success.
 
 {{note
-##### Teaching Moment: Survival Over Combat
-New players often assume every monster on the board is meant to be fought. Let Dain's warning and the Omen Clock show that knowing when to slip past a stronger foe is smart, heroic play—and awards the same milestone.
+##### Teaching Moment: Choose Your Battles
+The adult is not a level 1 boss. Hiding, retreating, negotiating, rescuing captives, or defeating the younger dragon can all be valid responses. The players' choices still matter during the adult's visit.
 }}
 
 ### Aftermath & Returning Home
 
-Bringing Mara and Tavin back to Bramble Hollow completes the adventure. Their families and Halden the smith greet the party with relief and gratitude, and the characters advance to **level 2**.
+Bringing Mara and Tavin home gives Bramble Hollow a meaningful local victory; the characters advance to **level 2** when the adventure concludes. The wider road remains unsettled.
 
-If **Dain Harrow** survives, he asks the characters to carry his warning—about the organized abductions, the scarlet cloth, and the green dragons—to his trusted contact in the Church of Fharlanghn at **Rookroost**. If Dain falls during the escape, the characters find his sealed dispatch (**Appendix C**) and a rough map to Rookroost tucked inside his boot, keeping the road to the wider Fellreev campaign open.
+If Dain lives, he introduces the party to his trusted Church contact in **Rookroost**. If he dies, his dispatch and rough map (**Appendix C**) preserve the lead. The survivors may expose the guild cell and the existence of the dragons, but they do not yet understand Vyrathis's wider designs.
 
 {{pageNumber,auto}}
 {{footnote THE OLD ROAD TO LARKESH | ACT III}}
@@ -420,7 +422,7 @@ If **Dain Harrow** survives, he asks the characters to carry his warning—about
 |:----|:-----------:|:------|
 | Act I: Bramble Hollow | 45–60 min | Establish stakes, witnesses, and trail |
 | Act II: The Old Road | 45–60 min | Causeway obstacle and supply cart |
-| Act III: Tower of Larkesh | 90–120 min | Scouting, rescue, Omen Clock, escape |
+| Act III: Tower of Larkesh | 90–120 min | Scouting, rescue, dragon arrival, final encounter or escape |
 | Aftermath | 15–30 min | Return home, Dain's warning, level 2 |
 | **Total** | **3½–4½ hr** | **5–6 hr** including orientation and breaks |
 
@@ -428,7 +430,7 @@ If **Dain Harrow** survives, he asks the characters to carry his warning—about
 
 **One long session.** Allow 5–6 hours including breaks, with character creation handled separately. Compress redundant travel and conversations, but preserve earned information, captive interactions, and rescue decisions.
 
-**Two shorter sessions.** Plan 2–3 hours each. Session one establishes the rescue and resolves the road's danger; session two focuses on the tower, rescue, and escape. If the supply cart starts too late, pause before it and open session two there.
+**Two shorter sessions.** Plan 2–3 hours each. Session one establishes the rescue and resolves the road's danger; session two focuses on the tower, rescue, and confrontation or escape. If the supply cart starts too late, pause before it and open session two there.
 
 ### Between Sessions
 
@@ -440,8 +442,8 @@ Record only what you need to resume: the party's location, what it knows versus 
 
 | Party Size | Adjustments |
 |:-----------|:------------|
-| **3 players** | Give the road operative 8 HP; remove one kobold from Area 3; start the injured wyrmling at 15 HP and single Rend attack. |
-| **6+ players** | Add a second Brotherhood operative to the road cart; add a third operative patrolling the yard; increase the wyrmling's injured HP to 24. |
+| **3 players** | Give the road operative 8 HP; remove one kobold from Area 3; start the injured wyrmling at 15 HP; use two or fewer remaining minions. |
+| **6+ players** | Add a second guild operative to the road cart; increase the wyrmling’s injured HP to 24; use up to four available minions in the finale. |
 
 ### Where to Pause
 
@@ -469,52 +471,51 @@ Award **level 2** after the rescue adventure concludes, regardless of which adve
 
 \page
 
-# Escape and Aftermath
+# Climax and Aftermath
 
 ### Vyrathis’s Visit
 
-Vyrathis is already on his way, summoned by the kobold spy after Dain wounded the wyrmling. Track his approach using the Omen Clock in Act III (page 7). If the party escapes before Stage 3, it may glimpse his shadow crossing the canopy from a safe distance; do not move him into its path. If the characters remain at the tower, warn them through the omens before he lands and give them time to hide or reach an exit.
+The kobold spy has reported operational failure, not a need for parental rescue. Vyrathis arrives on his own schedule (Act III). His aim is to contain exposure and reassert his authority. He pins and verbally rebukes the wyrmling, but does not wound it. He considers Dain a competent investigator who has already harmed a dragon; the inexperienced adventurers are beneath his attention.
 
-He lands on the battlements to inspect the operation, forcing the wyrmling to cower. The muddy kobold's report and any sign of a breach draw his fury toward the wyrmling, its kobolds, and the Brotherhood guards. While they answer to him, characters can use the drainage culvert, the collapsed wall, or the shadows to slip into the treeline. They may risk staying hidden to overhear more. Do not arrange a face-to-face confrontation to force a dramatic climax.
-
-The party has no credible chance of defeating an adult green dragon at this level. If a player proposes attacking him, say plainly: “Your characters know he could kill them. What are you trying to achieve?” If they deliberately expose themselves, adjudicate his response honestly. Do not present an unwinnable fight as a balanced encounter or use arbitrary lethal damage to prove his strength.
+If Dain is accessible and still captive, Vyrathis intends to kill him; the scout's defiance may reinforce that choice. Vyrathis orders the wyrmling to finish the intruders and departs. If the party has escaped or secured the scout, do not contrive a new capture or force the intended scene. The adult can inspect the site without meeting the characters.
 
 ### Preserve Player Agency
 
-The dragons’ exchange never suspends play. Alternate brief descriptions with chances to act. Make the likely costs of hiding, staying to listen, helping a captive, or carrying evidence clear before the party commits. Different routes should produce different responses.
+Alternate short descriptions with opportunities to act. A successful rescue stands. Give a clear warning before an attack on Vyrathis: he is vastly beyond the party's power. Do not present him as a balanced combat encounter or require the players to stand still. If the wyrmling is dead or absent, the adult assesses the failure and may leave, question or dismiss the party rather than resurrecting the intended battle.
 
 ### Defeat & Capture Behavior
 
-If Brotherhood operatives drop the entire party in Act II or Act III, they do **not** execute unconscious level 1 characters—the cell collects live captives for transfer. Stabilize fallen PCs at 1 HP and bind them in **Area 2 (The Cellar)** alongside Mara, Tavin, and Dain. Their gear is stacked near the trapdoor or supply lean-to, turning defeat into a tense jailbreak with Tavin's drainage culvert and Dain's tactical help.
+Guild operatives may take useful intruders alive for interrogation. If they defeat the entire party before the ultimatum, stabilize and bind captured characters in Area 2 when plausible; their gear is nearby. The wyrmling's behavior after the ultimatum is more desperate, and capture is not guaranteed. Telegraph the stakes and retain opportunities to retreat or negotiate.
 
 \column
 
 ### Dain’s Warning and Fate
 
-Dain urges the party to warn his trusted contact in Rookroost. He can explain the abductions he traced, but does not know Vyrathis’s hidden-kingdom plan. If he cannot travel or falls during the escape, his sealed dispatch and rough map to Rookroost (**Appendix C**) ensure the warning still survives.
+Dain's assignment was to assess changing road conditions and report to his Rookroost contact. He knows the local cell and wyrmling are connected, not the adult's regional plans. His sealed dispatch and map (Appendix C) preserve a warning if he cannot deliver it himself.
 
-If danger threatens him, show its cause and give the characters a fair chance to act. Honor a successful rescue; any loss should follow established choices in play, never exist merely to prove a dragon is powerful.
+If the adult kills Dain, the loss must follow the actual situation in play. Do not undo a successful rescue to stage his death.
 
 ### Outcome Table
 
 | Outcome | What Happens |
 |:--------|:-------------|
-| **Clean rescue** | All three captives escape before Vyrathis lands. Bramble Hollow celebrates, and Dain personally briefs the party on his Rookroost contact. |
-| **Shadowed escape** | The party slips out during Stage 3 while Vyrathis berates the wyrmling. Everyone survives, carrying firsthand proof of an adult green dragon. |
-| **Costly rescue** | Mara and Tavin return home, but Dain falls or evidence is lost. His sealed dispatch keeps the Rookroost lead alive while the cost feels real. |
-| **Retreat or capture** | If forced back, the captors begin moving prisoners toward the next transfer by nightfall, letting the party regroup and ambush the wagon on the road. |
+| **Clean rescue** | The captives leave before Vyrathis arrives. Dain can brief the Church. |
+| **Costly victory** | Dain dies; the party rescues the teenagers and defeats or drives off the wyrmling. His dispatch preserves the lead. |
+| **Negotiated escape** | The party bargains, hides or withdraws with survivors. The wyrmling must deal with its failure. |
+| **Wyrmling absent or dead** | Vyrathis inspects the failed operation; adapt his response to what happened. |
+| **Retreat or capture** | The cell reacts to the breach; regrouping remains possible where the situation permits. |
 
 ### Appendices at a Glance
 
 Everything needed to run this adventure with the 2024 rules is included at the back of this booklet:
 
 - **Appendix A (page 13):** Full NPC profiles with appearance, personality, and voice cues.
-- **Appendix B (pages 14–15):** 2024-formatted stat blocks for all foes, faction notes, and Vyrathis escape DCs.
+- **Appendix B (pages 14–15):** 2024-formatted stat blocks for all foes, faction notes, and Vyrathis arrival guidance.
 - **Appendix C (page 16):** Tower spatial layout, sightlines, printable handouts, and village rewards.
 - **Appendix D (page 17):** Rules attribution and fan-content notice.
 
 {{pageNumber,auto}}
-{{footnote THE OLD ROAD TO LARKESH | ESCAPE AND AFTERMATH}}
+{{footnote THE OLD ROAD TO LARKESH | CLIMAX AND AFTERMATH}}
 
 \page
 
@@ -526,21 +527,21 @@ The Old Road to Larkesh opens a potential level 1–12 Greyhawk campaign in 576 
 
 ### What the Antagonists Want
 
-Vyrathis seeks a hidden kingdom in and around the Fellreev. Mortal agents would control commerce, tribute, information, and territory while concealing his rule. He uses his offspring as agents, testing how well they serve his aims. The return of Iuz makes delay more dangerous to him.
+Vyrathis seeks concealed regional influence, protecting his independence against Iuz's growing power. He has acted for roughly two years after centuries of relative isolation. His offspring is an agent, not an heir; obedience and competence matter more than affection.
 
-The Brotherhood's regional commander wants a northern foothold, local informants, influence over trade, and access to unstable governments. The commander regards Vyrathis as a temporary ally. Vyrathis intends to take over the network once it serves his purposes. Neither side fully controls the other.
+The ambitious Rookroost guild lieutenant and the wyrmling each seek independent power through their shared enterprise. The lieutenant wants control of commerce and eventually territory; the wyrmling wants a domain, tribute and servants. Neither has permission for the full extent of the arrangement.
 
 ### Regional Pressures
 
-**Rookroost.** A powerful, self-interested city in the Bandit Kingdoms. A warning needs a trustworthy recipient; city authorities cannot be assumed to act for the captives' benefit.
+**Rookroost.** A powerful, self-interested city in the Bandit Kingdoms. Its criminal and commercial interests overlap; local authorities lack a complete picture of the enterprise.
 
-**Greenkeep.** A Fellreev power with its own interests and capacity to resist encroachment. Its people need not share one view of Rookroost, the Brotherhood, or the dragon.
+**Greenkeep.** A forest power with its own interests and capacity to resist encroachment.
 
-**Tenh and Iuz.** Neighboring pressures that become more relevant as the party learns the region. Iuz's return is background in Chapter I, not an additional villain to defeat there.
+**Tenh and Iuz.** Wider pressures, not villains the party needs to defeat. Tiamat may have subtly nudged Vyrathis's ambitions; that possibility remains behind the campaign, not an explicit divine conflict.
 
 ### If No One Intervenes
 
-The Brotherhood builds routes and contacts through further abductions and covert trade. Vyrathis strengthens his claim through intermediaries, then tests how much of the network he can seize. Regional powers react according to what they notice and value. Revise this trajectory whenever player action changes the situation.
+The guild lieutenant and wyrmling expand their protection enterprise, displacing rivals and disturbing commerce. Vyrathis attempts to contain the fallout and strengthen his own influence. Regional powers respond according to what they notice and value. Revise this trajectory whenever the party changes it.
 
 \column
 
@@ -551,33 +552,27 @@ The Brotherhood builds routes and contacts through further abductions and covert
 | 1–2 | **The disappearances:** rescue captives and glimpse a greater draconic threat |
 | 3–5 | **The hidden network:** informants, smuggling routes, and competing interests |
 | 6–8 | **A kingdom divided:** regional powers react to pressure and manipulation |
-| 9–12 | **The hidden throne:** Vyrathis's ambitions emerge; the alliance may fracture |
+| 9–12 | **The hidden throne:** Vyrathis's ambitions emerge; his regional network can be challenged |
 
 These phases are possibilities, not required chapters. The party may expose the cell early, prevent a war, turn one antagonist against another, or pursue a different alliance.
 
 ### Chapter I's Information Boundary
 
-**Reveal.** People are being abducted systematically, and Larkesh is part of an organized operation.
+**Reveal.** Changing protection agreements and rival bandit activity are driving the disturbances; Larkesh is one local source of that instability.
 
-**Make discoverable.** The wyrmling serves an adult green dragon; the scout has a trusted Rookroost contact.
+**Make discoverable.** The guild cell has allied with a green dragon wyrmling; Dain has a trusted Rookroost contact; the younger dragon answers to an adult.
 
-**Hint.** The Brotherhood's involvement and the existence of other sites or routes.
+**Hint.** The lieutenant's Rookroost connections and the adult's concern with secrecy.
 
-**Keep behind the situation.** Vyrathis's plan for a hidden kingdom and the partners' intention to betray one another. If players uncover either through exceptional play, honor the discovery.
+**Keep behind the situation.** Vyrathis's wider political ambitions, Iuz's role as background pressure, and any possible influence of Tiamat.
 
 ### Open Design Decisions
 
-**Regional commander.** Establish a mortal leader who is absent from Larkesh and has independent aims.
-
-**Wyrmling.** Give Vyrathis’s offspring a name and settle how far it will go to hide its failure.
-
-**Scout's contact.** Develop Dain’s trusted contact in the Church of Fharlanghn at Rookroost and their ties to travelers, merchants, or the city’s underworld.
-
-**Future routes.** Decide where the captive transfer was headed once the next chapter takes shape. The characters need not learn that destination in this adventure.
+Name the lieutenant and wyrmling; develop Dain's contact; refine the spy's reporting logistics, travel distances and arrival timing. Decide the guild leadership's knowledge and tune the final encounter for the actual party. See the separate **fellreev_campaign_concept.txt** for the authoritative DM-only decision log.
 
 {{note
 ##### Source and Scope
-The 2024 Dungeon Master's Guide establishes Greyhawk's 576 CY starting point. Earlier Greyhawk material establishes Rookroost, Greenkeep, and worship of Fharlanghn in Rookroost. The dragon, local Brotherhood conspiracy, Church network, settlement, road, and tower are campaign additions. Rules edition and historical faction naming are independent choices.
+The 2024 Dungeon Master's Guide uses Greyhawk's 576 CY starting point. Earlier Greyhawk lore establishes Rookroost, Greenkeep and Fharlanghn's worship; the guild and temple material in WG8 Fate of Istus describes a later period. Their presence here is an extrapolation. The local enterprise and its characters are homebrew.
 }}
 
 {{pageNumber,auto}}
@@ -589,7 +584,7 @@ The 2024 Dungeon Master's Guide establishes Greyhawk's 576 CY starting point. Ea
 
 ### Bring the Party Together
 
-Ask each player why their character will help find Mara and Tavin, and why they will cooperate with the others. A simple answer is enough. They might know a family, be passing through when asked for help, or already work together to protect travelers.
+Ask each player why their character is travelling toward Rookroost and might help Bramble Hollow, and why they will cooperate with the others. A simple answer is enough. They might know a family, be passing through when asked for help, or already work together to protect travelers.
 
 ### Agree on Tone
 
@@ -643,7 +638,7 @@ Summarize what the party knows, the immediate problem, and the surroundings. The
 
 **Voice:** Quick, insistent. "Don't whisper at me—just get the lock off and give me a stone to throw."
 
-**Role:** Captive in Area 2. Willing to create a loud distraction from cover to pull a Brotherhood guard away from the broken gate.
+**Role:** Captive in Area 2. Willing to create a loud distraction from cover to pull a guild guard away from the broken gate.
 
 :
 
@@ -674,7 +669,7 @@ Summarize what the party knows, the immediate problem, and the surroundings. The
 \column
 
 ## Dain Harrow
-*Independent Scout & Church Collaborator*
+*Independent Scout & Church Collaborator (roughly level 2–3 competence)*
 
 **Appearance:** Wiry, weather-beaten traveler in patched green-grey leathers, dried blood crusted above one brow, a hidden flat pouch stitched inside his right boot.
 
@@ -682,7 +677,7 @@ Summarize what the party knows, the immediate problem, and the surroundings. The
 
 **Voice:** Raspy, tactical. "Listen closely. I tore its wing before they pinned me, so it can't fly—but it can still drop half of you in one breath. Get the kids out first."
 
-**Role:** Captive in Area 2. Warns the party about the wyrmling, covers tracks in the eastern Fellreev, and connects the party to his Church of Fharlanghn contact in Rookroost.
+**Role:** Captive in Area 2. Assessed the changing road conditions, wounded the wyrmling and was captured. Warns the party, assists escape if rescued and connects them to Fharlanghn’s Church in Rookroost.
 
 :
 
@@ -691,11 +686,11 @@ Summarize what the party knows, the immediate problem, and the surroundings. The
 
 **Appearance:** Roughly the size of a warhorse, sleek emerald scales marred by scorched, torn wing membranes and a ragged timber-splinter welt along one shoulder. Thin green fumes curl from its nostrils whenever it coughs.
 
-**Personality:** Ambitious, vain, and desperately insecure. Terrified of Vyrathis discovering its failure; snaps at kobolds and guards alike to mask its pain.
+**Personality:** Ambitious, vain and calculating. Conceals its independent enterprise from Vyrathis; now fears the operational consequences of discovery. Its pride and desire for autonomy drive its choices.
 
 **Voice:** Sibilant, brittle, punctuated by harsh coughs. "Obey, worms! You do not speak of my wing—not to the watch, not to anyone!"
 
-**Role:** Act III commander in Area 4. Can be bypassed, distracted, or bluffed; dangerous even injured if provoked into open battle.
+**Role:** Act III draconic partner in Area 4. Can be bypassed, distracted or bargained with. If Vyrathis issues his ultimatum, it fights to resolve its failure, but clever alternatives remain possible.
 
 :
 
@@ -708,7 +703,7 @@ Summarize what the party knows, the immediate problem, and the surroundings. The
 
 **Voice:** Deep, resonant, dripping quiet malice. "Sloppy work draws eyes. And you know what I do with eyes that linger."
 
-**Role:** Act III survival hazard tracked by the Omen Clock. Never a level 1 combat encounter.
+**Role:** Act III arrival tracked by the Omen Clock. Reasserts authority over the wyrmling and treats the novice party with contempt; never a balanced level 1 combat encounter.
 
 {{pageNumber,auto}}
 {{footnote APPENDIX A | NPCS}}
@@ -720,7 +715,7 @@ Summarize what the party knows, the immediate problem, and the surroundings. The
 Use these 2024-formatted stat blocks for encounters on the Old Road and at the Tower of Larkesh.
 
 {{monster,frame
-## Brotherhood Operative
+## Guild Operative
 *Medium or Small Humanoid, Lawful Evil*
 ___
 **Armor Class** :: 12 (Leather Armor)
@@ -743,7 +738,7 @@ ___
 ***Light Crossbow.*** *Ranged Attack Roll:* +3, range 80/320 ft. *Hit:* 5 (1d8 + 1) Piercing damage.
 }}
 
-*Adapted from the 2024 **Bandit** with Stealth proficiency. Operatives prefer cover and taking live prisoners over fighting to the death.*
+*Adapted from the 2024 **Bandit** with Stealth proficiency. Operatives prefer cover and taking useful witnesses alive over fighting to the death.*
 
 :
 
@@ -796,17 +791,17 @@ ___
 ***Dagger.*** *Melee or Ranged Attack Roll:* +4, reach 5 ft. or range 20/60 ft. *Hit:* 4 (1d4 + 2) Piercing damage.
 }}
 
-*Uses the 2024 **Kobold Warrior**. Four kobolds tend the wyrmling; one is the muddy spy who alerted Vyrathis's watchers.*
+*Uses the 2024 **Kobold Warrior**. Four kobolds serve the wyrmling; one is the muddy spy who reported its injury and exposure to Vyrathis’s watchers.*
 
 :
 
 {{note
 ##### Running the Tower Factions
-The Brotherhood operatives and the kobolds do not trust one another.
+The guild operatives and the kobolds do not trust one another.
 
 - **Morale:** A lone operative reduced below half HP retreats into cover or tries to warn the other guard. Kobolds scatter toward the upper floor if two fall.
 - **Exploiting Friction:** A staged commotion at the supply shed or an accusation about the under-reported crates wastes 1–2 rounds while the operatives and kobolds snap at each other instead of checking the cellar.
-- **The Muddy Spy:** The third kobold stays near the culvert and does not throw its life away—it wants to live long enough to watch Vyrathis punish the wyrmling.
+- **The Muddy Spy:** The third kobold stays near the culvert and does not throw its life away—it wants to survive and report accurately to its true patron.
 }}
 
 {{pageNumber,auto}}
@@ -818,7 +813,9 @@ The Brotherhood operatives and the kobolds do not trust one another.
 
 Use the 2024 **Green Dragon Wyrmling** stat block with the following modifications reflecting Dain Harrow's rigged timber and alchemical bolt:
 
-- **Hit Points:** 19 (reduced from 38)
+- **Hit Points:** 19 (reduced from 38; provisional balance)
+- **Rend:** One attack per action while injured (no Multiattack)
+- **Breath:** Starts unavailable; after the first turn it can attempt to recharge
 - **Torn Wing:** Loses its Fly speed while injured
 - **Ragged Breath:** Poison Breath deals half damage (10 [3d6] Poison) and requires one full round of coughing before the dragon can roll to recharge it
 
@@ -840,15 +837,13 @@ ___
 **Immunities** :: Poison; Poisoned
 **Senses** :: Blindsight 10 ft., Darkvision 60 ft., Passive Perception 14
 **Languages** :: Draconic
-**CR** :: 2 (XP 450; PB +2) *(effective threat reduced by injury)*
+**CR** :: 2 (XP 450; PB +2) *(injured variant; encounter balance provisional)*
 ___
 ***Torn Wing.*** The wyrmling cannot fly. It prioritizes appearing strong from its perch over pursuing fleeing intruders into the forest.
 
-***Ragged Breath.*** After using Poison Breath, the wyrmling coughs acrid fumes on its next turn and cannot roll to recharge Poison Breath until the turn after that.
+***Ragged Breath.*** Poison Breath starts unavailable. After the first turn, it can attempt to recharge normally. After using it, the wyrmling coughs on its next turn and cannot roll to recharge until the turn after that.
 
 ### Actions
-***Multiattack.*** The dragon makes two Rend attacks.
-
 ***Rend.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 7 (1d10 + 2) Slashing damage plus 3 (1d6) Poison damage.
 
 ***Poison Breath (Recharge 5–6, Modified).*** *Constitution Saving Throw:* DC 11, each creature in a 15-foot Cone. *Failure:* 10 (3d6) Poison damage. *Success:* Half damage.
@@ -858,10 +853,10 @@ ___
 
 {{note
 ##### Roleplaying the Wyrmling
-The wyrmling is proud, hurt, and desperate not to look weak in front of its kobolds or the Brotherhood.
+The wyrmling is proud, hurt, and desperate to retain the independent influence it has built. After Vyrathis’s ultimatum it faces the consequences of its own choices.
 
 **What works:**
-- **False reports or urgency** (Deception DC 12): Claiming scouts or watchmen are near the road makes it hiss orders at the Brotherhood guards instead of checking the cellar.
+- **False reports or urgency** (Deception DC 12): Claiming scouts or watchmen are near the road makes it hiss orders at the guild guards instead of checking the cellar.
 - **Playing on Vyrathis's arrival** (Persuasion or Intimidation DC 13): Hinting that a loud fight will bring Vyrathis down on a messy site may convince it to let intruders withdraw rather than risk exposure.
 - **Flattery:** Treating it like a grand lord buys a beat of gloating while allies slip out below.
 
@@ -871,16 +866,16 @@ The wyrmling is proud, hurt, and desperate not to look weak in front of its kobo
 
 :
 
-## Vyrathis (Survival Hazard)
+## Vyrathis (Overwhelming Presence)
 
-Do **not** roll initiative against Vyrathis or use his full combat statistics against level 1 characters. Treat Stage 3 of the Omen Clock as a fast-moving escape sequence using the benchmarks below:
+Do not treat Vyrathis as a balanced level 1 opponent. Use the Act III arrival scene and the checks below for characters who choose to hide, retreat or listen. His pin does not mechanically injure the wyrmling.
 
-| Escape Action | Suggested Check | Notes |
+| Action | Suggested Check | Notes |
 |:--------------|:---------------:|:------|
-| Slip through treeline or culvert under cover | Group Stealth DC 12 | Advantage if Tavin guides via the culvert or while Vyrathis berates the wyrmling |
-| Sprint across open mud before landing | Athletics or Acrobatics DC 11 | Failure slows a character or drops an item, raising tension rather than instant death |
-| Linger hidden to overhear the dragons | Stealth DC 14 | Success lets a PC hear Vyrathis rebuke the wyrmling for sloppy work and mention "the northern road" |
-| Cover tracks once clear of the wall | Survival DC 11 (auto with Dain) | Prevents Brotherhood operatives from pursuing after Vyrathis departs |
+| Slip through treeline or culvert | Group Stealth DC 12 | Advantage if Tavin guides via the culvert |
+| Sprint across open mud | Athletics or Acrobatics DC 11 | Failure slows or exposes a character |
+| Linger hidden to overhear | Stealth DC 14 | Hear his rebuke about unwanted attention |
+| Cover tracks beyond the wall | Survival DC 11 (auto with Dain) | Avoid pursuit if the cell has available operatives |
 
 {{pageNumber,auto}}
 {{footnote APPENDIX B | MONSTERS}}
@@ -915,7 +910,7 @@ Keep all three routes usable even after an alarm. For theater of the mind, ancho
 |:-------|:-------|
 | Bramble Hollow families | 30 gp pooled coin, warm lodging, and travel rations |
 | Halden the smith | Free weapon/armor repair plus a coil of rope or healer's kit |
-| Cart & tower salvage | 35 gp in Brotherhood silver and usable camping gear |
+| Cart & tower salvage | 35 gp in guild silver and usable camping gear |
 | Rookroost lead *(optional)* | Dain's Church contact offers 50 gp and future work for delivering the warning |
 
 
@@ -931,7 +926,8 @@ Use or read aloud these short pieces of evidence as the party discovers them.
 **Larkesh Depot — Urgent**
 Rations (6 days), hemp rope, 4 spare iron cuffs.
 Deliver **before next nightfall**.
-Hold: **3 parcels** awaiting northern transfer. Keep them quiet.
+Rookroost account: road protection receipts; old claims disputed.
+Hold: **3 witnesses**. No release without approval.
 }}
 
 :
@@ -946,7 +942,7 @@ Hold: **3 parcels** awaiting northern transfer. Keep them quiet.
 | Provisions | 4 crates | 7 crates |
 | Iron restraints | 3 sets | 8 sets |
 
-*Margin note in red ink:* "Feed the lizard's pride, not its hoard."
+*Margin note:* "Rookroost account: keep the extra receipts off the Perch tally."
 }}
 
 :
@@ -955,8 +951,8 @@ Hold: **3 parcels** awaiting northern transfer. Keep them quiet.
 ##### Handout 3: Dain's Sealed Dispatch (Act III)
 *Wax-sealed note hidden in Dain's boot alongside a rough charcoal map of the road to Rookroost:*
 
-"To our friend at the Wayfarer's Shrine in Rookroost—
-The eastern Fellreev disappearances are no bandit work. Organized abductions, red-cloth agents, and at least one green dragon at the ruined Tower of Larkesh. Send word south and watch the northern road. —D.H."
+"To our friend at the Wayfarer’s Shrine in Rookroost—
+Old protection agreements are failing. Some caravans pass safely while others vanish. A new group is expanding along the Old Road; I am following its trail toward Larkesh. This is more than ordinary banditry. —D.H."
 }}
 
 :
@@ -983,7 +979,7 @@ SRD 5.2.1 material is licensed under the **Creative Commons Attribution 4.0 Inte
 
 ## Unofficial Fan Content Notice
 
-*The Old Road to Larkesh* is **unofficial Fan Content** permitted under the Wizards of the Coast Fan Content Policy. It is not approved or endorsed by Wizards of the Coast. Portions of the materials used—including references to Greyhawk, the Fellreev Forest, Rookroost, Greenkeep, Tenh, Iuz, Fharlanghn, and the Scarlet Brotherhood—are property of Wizards of the Coast. ©Wizards of the Coast LLC.
+*The Old Road to Larkesh* is **unofficial Fan Content** permitted under the Wizards of the Coast Fan Content Policy. It is not approved or endorsed by Wizards of the Coast. Portions of the materials used—including references to Greyhawk, the Fellreev Forest, Rookroost, Greenkeep, Tenh, Iuz, Fharlanghn, Tiamat, and Rookroost’s Thieves’ Guild—are property of Wizards of the Coast. ©Wizards of the Coast LLC.
 
 Original adventure text, characters (Mara Vale, Tavin Holt, Halden, Dain Harrow, and Vyrathis), locations (Bramble Hollow and the Tower of Larkesh), and encounter design are homebrew creations for personal and community table play.
 
@@ -1000,11 +996,11 @@ People have been disappearing along the edges of the eastern Fellreev. Most vill
 
 Last night, two teenagers from Bramble Hollow saw a bound prisoner hidden beneath the canvas of a passing supply wagon. They followed its uneven wheel tracks into the rain-soaked pines—and never came home.
 
-Their trail leads down the Old Road to the ruined Tower of Larkesh, where covert captors, bickering kobolds, and a wounded green dragon wyrmling hold three prisoners for transfer. Worse still, a frightened kobold spy has already slipped into the woods to summon the wyrmling's terrifying parent, **Vyrathis**.
+Their trail leads down the Old Road to the ruined Tower of Larkesh, where criminal operatives, bickering kobolds and a wounded green dragon wyrmling hold three prisoners. Something has upset the fragile balance along the road, and a much greater power is taking notice.
 
 **The Old Road to Larkesh** is a one- or two-session Greyhawk introductory adventure for 4–5 level 1 characters using the 2024 D&D rules. Built for new players and Dungeon Masters, it rewards investigation, stealth, ingenuity, and compassion—and opens the road to a wider Fellreev campaign.
 
-Can you free the captives before the shadow crosses the canopy?
+Can you uncover the cause of the disturbances and free the captives before the shadow crosses the canopy?
 
 ___
 

@@ -1,90 +1,177 @@
 FELLREEV CAMPAIGN CONCEPT
-GM reference for The Old Road to Larkesh and a possible longer campaign
+DM-only reference for The Old Road to Larkesh and a possible longer campaign
 
-FOUNDATIONS
+1. SETTLED FOUNDATIONS
 
-Setting: Greyhawk, on Oerth, beginning in 576 CY.
-Region: The Bandit Kingdoms and the Fellreev Forest, with Rookroost and
-Greenkeep as the first political anchors. Tenh and Iuz become more relevant
-as the campaign widens.
-Rules and party: 2024 D&D rules, four or five players, approximately levels
-1–12 if the group continues beyond the first adventure.
-Genre and themes: Sword and sorcery, mystery, and political intrigue. The
-campaign asks what people do with power and what freedom and loyalty cost.
-Structure: A changing regional situation shaped by the players, rather than
-a sequence of predetermined chapters.
+Greyhawk, 576 CY. Eastern Fellreev and the Bandit Kingdoms, with Rookroost
+and Greenkeep as regional anchors. 2024 D&D rules, four or five level 1
+characters, advancing to level 2; a possible wider campaign to level 12.
+Sword and sorcery, mystery, intrigue and local consequences. No requirement
+to confront a god or demigod. The world moves independently of the party.
 
-THE SITUATION BEHIND THE ADVENTURES
+2. SETTLED: VYRATHIS AND THE REGIONAL SITUATION
 
-Vyrathis is an adult green dragon, roughly 350 years old, who lives in the
-Fellreev. He seeks durable, concealed control of territory, trade, tribute,
-and information. Mortal intermediaries would govern in public while he
-exerts power from behind them. The return of Iuz in 570 CY has made him more
-urgent about securing his position.
+Vyrathis is an adult green dragon (the existing manuscript makes him about
+350 years old). He has long inhabited the deep Fellreev, rarely showing
+himself. Stories of a dragon need not be unknown; his political activities
+are the secret. He is territorial, patient, manipulative, and distrustful.
 
-Vyrathis uses his offspring as agents and manpower. They have much to prove
-to him; he tests their competence and loyalty. There is no established plan
-for an offspring to inherit his realm.
+Iuz's release in 570 CY and subsequent growing regional influence threaten
+Vyrathis's independence. News reaches the reclusive dragon gradually; he
+begins to strengthen his grip around 574–575 CY, only one or two years
+before Chapter I. His old territorial dominance is not the same as his new
+political influence. He uses intermediaries, information and carefully
+managed instability. Fragmented authorities and competing bandit groups
+make it easy for a larger scheme to go unnoticed.
 
-A regional Scarlet Brotherhood commander has made a secret agreement with
-Vyrathis. The Brotherhood wants a covert foothold in the northern Flanaess,
-including routes, informants, and influence over local powers. The commander
-believes the dragon can be used. Vyrathis intends to take control of the
-network the Brotherhood builds. Neither side fully controls the other.
+Tiamat MAY have nudged Vyrathis toward action, perhaps indirectly thwarting
+some aspect of Iuz's plans. Plans within plans: the adult may be a pawn
+without realizing it. His motivations stand independently. This possibility
+is DM-only background and may never be revealed. Do not turn the level
+1–12 campaign into a Tiamat-versus-Iuz conflict. Iuz is geopolitical context;
+Vyrathis is the potential principal regional antagonist.
 
-Rookroost and Greenkeep have interests of their own. Their people need not
-agree on what the growing network means or how to respond. Tenh and Iuz are
-wider pressures, not additional villains the party must confront in Chapter I.
+3. SETTLED: THE WYRMLING'S ASSIGNMENT AND THE GUILD CELL
 
-THE CHURCH OF FHARLANGHN
+The wyrmling is Vyrathis's offspring and subordinate, not a child seeking
+approval. Their disagreement concerns authority, ambition and competence.
+In 575 CY Vyrathis assigns it to:
+- Observe local factions, routes, allegiances and movements.
+- Cultivate contacts and identify organizations that may serve his interests.
+- Establish a concealed lair and limited foothold near the eastern forest edge.
+It must avoid exposing Vyrathis, unnecessarily disrupting commerce, or
+making commitments on his behalf. It has discretion within those limits.
 
-The Church can call on a loose network of people in different regions. Some
-are devoted members; others are independent scouts, guides, guards, or
-informants who have worked with the Church over time. Local contacts can
-ask them to investigate disappearances, protect travelers or caravans, and
-infiltrate slavery networks. Dain Harrow is one of these independent scouts.
-His methods can be morally grey without making his history the focus of
-Chapter I.
+The wyrmling discovers an ambitious lieutenant of Rookroost's Thieves' Guild
+and conceals the opportunity from Vyrathis. It forms an independent alliance
+with the lieutenant's cell. The lieutenant wants commercial dominance and
+eventual territorial influence; the wyrmling wants its own power base,
+tribute, intelligence, servants and domain. Each considers the other an
+instrument and conceals the extent of the venture from its own superior.
+The Scarlet Brotherhood/Order is NOT responsible for the Chapter I operation.
+It could appear elsewhere later, but no role is presently established.
 
-CHAPTER I: THE OLD ROAD TO LARKESH
+4. SETTLED: WHY THE ROADS ARE CHANGING
 
-Several people have disappeared around the eastern Fellreev. Mara Vale and
-Tavin Holt witness a captive being transported near Bramble Hollow and are
-taken when they follow the wagon. The trail leads along the Old Road to the
-ruined Tower of Larkesh. The tower is a temporary holding site and supply
-depot where a green dragon wyrmling directs the operation.
+The alliance disturbs the balance among established protection rackets.
+Previously, experienced travellers knew whom to pay and which routes to
+avoid. The lieutenant's dragon-backed enterprise expands, absorbs or
+pushes aside competitors and seeks control of commerce. Some stretches
+become safer; others become dangerous when old arrangements collapse.
+Displaced bandits, retaliation, mistaken allegiances and opportunistic
+attacks produce deaths and disappearances. Not every victim was taken by
+the lieutenant's cell. Abduction is not the central enterprise. Larkesh is
+an ordinary abandoned fortification used for supplies, meetings and some
+detention, not a unique ancient vault, relic site or campaign keystone.
 
-A trusted Church contact in Rookroost called on Dain to investigate the
-regional disappearances. He was captured before he could report back. His
-concern for the teenagers is sincere. The contact's identity and exact role
-are still open.
+5. SETTLED: FHARLANGHN AND THE ADVENTURE HOOK
 
-The chapter should end with a meaningful local victory if the party brings
-the teenagers home. The characters can discover an organized abduction
-network, hints of the Brotherhood, and evidence that the wyrmling answers
-to an adult dragon. Vyrathis is far beyond the level 1 party's power; if
-they witness his visit, the scene concerns hiding, escape, and discovery.
-The wider campaign remains optional.
+Fharlanghn's Church is concerned with roads and travellers. Its loose
+network of travellers, merchants, guides, innkeepers and wandering clergy
+reports changing conditions. No priest needs to go missing. The Church in
+Rookroost sends Dain Harrow (existing NPC), an independent, experienced
+scout of roughly level 2–3 ranger/rogue competence, to assess the situation
+and report, not to fight the local antagonists.
 
-POSSIBLE CAMPAIGN DEVELOPMENT
+Dain visits Bramble Hollow, then heads toward Larkesh. He encounters and
+wounds the wyrmling (the existing manuscript specifies a rigged timber and
+alchemical bolt, torn wing), but its allies overwhelm him. He is kept alive
+for interrogation: who sent him, what he knows, who else knows, and whether
+more investigators are coming.
 
-Levels 1–2: The disappearances. Rescue captives and uncover the first signs
-of the network.
-Levels 3–5: The hidden network. Follow informants, supply routes, and
-competing interests toward Rookroost and other sites.
-Levels 6–8: A kingdom divided. Regional powers respond to pressure,
-manipulation, and whatever the characters have already changed.
-Levels 9–12: The hidden throne. Vyrathis's ambition becomes clear; his
-agreement with the Brotherhood may fracture. The characters have the power
-and alliances to challenge his dominion directly.
+The novice adventurers are travelling toward Rookroost seeking opportunity.
+They stop at Bramble Hollow and hear of the disturbed roads and overdue
+scout; they are not initially commissioned by the Church. Rescuing Dain or
+recovering his warning can earn a Church contact and open later adventures.
 
-These phases are possibilities, not scripted outcomes. The party may expose
-the cell early, prevent a conflict, change a regional alliance, or turn the
-Brotherhood and Vyrathis against one another.
+Retain existing local stakes: Mara Vale and Tavin Holt follow a suspicious
+wagon and are seized near the charcoal camp; their families want them home.
+This preserves the existing investigation, witnesses, cart, and cellar.
+The precise identity/fate of the captive they saw and of other missing
+travellers can be refined; do not imply a single regional abduction pipeline.
 
-OPEN QUESTIONS
+6. SETTLED: VYRATHIS'S TRIGGER AND INTENDED CLIMAX
 
-Name and develop the regional Brotherhood commander and the wyrmling.
-Define Dain's trusted Church contact in Rookroost.
-Decide where the captive transfers lead and how those routes change when
-the characters interfere.
+A kobold serving the wyrmling is secretly Vyrathis's spy. Its report of the
+injury and the unauthorized enterprise alerts the adult to a serious
+operational failure: an outside investigator has discovered the operation
+and could draw far more powerful people to the Fellreev. Vyrathis is not
+concerned for his offspring's physical wellbeing. The injury is evidence of
+poor judgement and exposure, not his motive in isolation. He need not lose
+an additional intermediary to justify investigating.
+
+Preferred dramatic sequence, conditional on what the party actually does:
+- Vyrathis descends from the sky and pins the wyrmling, demonstrating the
+  difference in power without deliberately damaging it.
+- He verbally rebukes his offspring for disobedience and exposure.
+- If Dain remains captive and accessible, Vyrathis kills him as a competent
+  investigator who has wounded a dragon. Defiance from Dain may reinforce
+  this action, but is not essential.
+- He regards the level 1 adventurers as insignificant, not worth his own
+  attention. He orders: "Finish them, or I will end you myself."
+- He releases the wyrmling and flies away. The intended final battle is
+  against the already wounded wyrmling and 2–4 remaining minions, not the
+  adult. The adult's contempt and delegation explain his departure.
+
+Vyrathis should not be a balanced combat encounter. Make his scale and
+power unmistakable. The above sequence is the desired default, not an
+uninterruptible cutscene. Preserve early rescues, escape, bargaining,
+prior defeat of the wyrmling, and other outcomes. If Dain is already safe,
+do not recapture or kill him solely to preserve the scene. The party must
+still earn a meaningful local victory. The scout's dispatch is an alternate
+way to carry information to Rookroost if he dies.
+
+7. OPEN / PROVISIONAL IMPLEMENTATION DECISIONS
+
+- Names of the wyrmling, guild lieutenant, and Dain's Rookroost contact.
+  Whether the lieutenant is physically at Larkesh or represented by its
+  operatives. The existing named NPCs are preserved.
+- Exact arrangement between the lieutenant and wyrmling: payments, tribute,
+  scope of authority and what each conceals. Commercial/territorial aims
+  are settled; detailed terms are not.
+- Why the guild leadership has not intervened: plausible that the lieutenant
+  still delivers expected revenues and disguises his side enterprise. Not
+  yet settled. Its reaction after Larkesh is a possible future story.
+- Precise sequence, distances, reporting channel and timing: existing forest
+  watchers offer a plausible relay for the kobold, but travel logistics and
+  the adult's independent arrival window need refinement. Omens are cues,
+  not a magical summons triggered by player actions.
+- Who the teenagers saw in the wagon, what happened to other missing people,
+  and the exact local clues and timetable; preserve multiple possible causes.
+- The scout's exact statistics, where his prior confrontation occurred,
+  what he recorded and when he was expected to return. The existing wound
+  mechanism is retained provisionally.
+- Encounter tuning: the manuscript's 19 HP, grounded, weakened-breath
+  variant is retained with provisional single Rend and initially unavailable
+  breath. The desired 2–4 minions are a target, not a mandatory spawn count.
+  Test against the actual party's resources and action economy. No playtest
+  has established that this is safe for beginners.
+- Arrival contingencies: what if the party frees Dain, kills the wyrmling,
+  hides, flees or negotiates before the adult lands? The principle is settled
+  (honor outcomes); exact adjudication and dialogue remain to be developed.
+- Exact local geography and map, page fit after Homebrewery rendering, and
+  consistency of the clues and rewards require review.
+
+8. POSSIBLE CAMPAIGN DEVELOPMENT (NOT A SCRIPT)
+
+Levels 1–2: Disturbed roads, local rescue, the younger dragon and the first
+encounter with an overwhelming regional antagonist.
+Levels 3–5: Rookroost guild interests, commerce, rival groups and contacts.
+Levels 6–8: Regional powers and settlements respond to manipulation.
+Levels 9–12: Discover and confront Vyrathis's expanding regional network;
+resolve his threat by the party's chosen means. No divine showdown required.
+
+9. SOURCE AND CANON BOUNDARY
+
+The 2024 Dungeon Master's Guide provides the Greyhawk 576 CY baseline,
+Iuz as an active pressure, and the possible wider chromatic-dragon threat.
+Classic Greyhawk chronology establishes Iuz's 570 CY release. WG8 Fate of
+Istus (1989) documents Rookroost's guilds and Fharlanghn worship in a later
+period (commonly dated around 581 CY). Using those institutions in 576 CY
+is reasonable campaign extrapolation, not a claim that every named office,
+leader or building is attested at that earlier date. Older material such as
+Iuz the Evil (585 CY setting) informs forest geography but its post-war
+political situation must not be imported wholesale into 576 CY.
+
+The specific dragon family, guild lieutenant/cell, Church scout and local
+enterprise, Bramble Hollow and Tower of Larkesh are original campaign lore.

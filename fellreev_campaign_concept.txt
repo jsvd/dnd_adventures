@@ -51,6 +51,10 @@ instrument and conceals the extent of the venture from its own superior.
 The Scarlet Brotherhood/Order is NOT responsible for the Chapter I operation.
 It could appear elsewhere later, but no role is presently established.
 
+The deal at Larkesh belongs to the wyrmling and one guild lieutenant.
+Greenkeep is a possible regional actor. Its dealings and Vyrathis's own
+moves after Larkesh remain open.
+
 4. SETTLED: WHY THE ROADS ARE CHANGING
 
 The alliance disturbs the balance among established protection rackets.
@@ -73,20 +77,24 @@ Rookroost sends Dain Harrow (existing NPC), an independent, experienced
 scout of roughly level 2–3 ranger/rogue competence, to assess the situation
 and report, not to fight the local antagonists.
 
-Dain uses Bramble Hollow as a temporary base, returning between reconnaissance
-trips. He investigates changing protection arrangements, reports of missing
-travellers, and the blacksmith's disappearance. Before his last departure he
-tells the innkeeper that he is heading toward Larkesh and gives an expected
-return. The innkeeper shares this information freely with the novice party;
-no clue chain or skill check is required to establish their destination.
-Dain expects criminals, not a dragon. He wounds the wyrmling before capture
-(the manuscript's rigged timber and alchemical bolt are provisional). He is
-kept alive for interrogation: who sent him, what he knows, and who else knows.
+Dain uses Bramble Hollow as a base for his investigation of the roads and
+Halden's disappearance. Before his last departure, he tells the innkeeper
+he is heading toward Larkesh and gives an expected return time. The
+innkeeper gives the party the lead freely.
+
+A few days before play, the cell seized Halden. Yesterday afternoon the
+wyrmling attacked a bandit camp after the rival gang resumed collecting
+payments. This was one of several times the wyrmling acted as muscle for
+the lieutenant. A veteran bandit captain tore its wing with a spear, and
+the grounded wyrmling made its way back to Larkesh. Yesterday evening Dain
+saw the cell sheltering it and was captured. The kobold spy sent word that
+night. When the party reaches Bramble Hollow today, Dain is overdue.
 
 The adventurers are travelling toward Rookroost seeking opportunity. They
 are not initially commissioned by the Church. They stop in Bramble Hollow,
 learn of the disturbances and overdue scout, and may choose to investigate.
-Rescuing Dain or carrying his warning can establish a Church contact.
+Dain's introduction, Halden's account, or the dispatch can lead the
+party to his Church contact at the Wayfarer's Shrine in Rookroost.
 
 Bramble Hollow suffers primarily indirectly: disrupted trade, missing
 travellers, and uncertain road safety, rather than a village-wide racket.
@@ -98,7 +106,10 @@ compel exclusive service. His apprentice saw the dispute, not the seizure;
 locally it is unclear whether he accepted work or was forced to go.
 Merchants and villagers know of a new group from Rookroost, not its guild
 identity or the lieutenant's independent enterprise. The blacksmith is a
-rescue objective independent of Dain's fate.
+rescue objective independent of Dain's fate. The cell held the two men
+together overnight. Dain told Halden what he had seen of the arrangement
+and whom to seek in Rookroost. He was taken upstairs for questioning
+before the party arrived.
 
 5A. SETTLED: ADVENTURE STRUCTURE AND INFORMATION PROGRESSION
 
@@ -110,8 +121,9 @@ but negotiation and avoidance remain possible. Reveal the territorial
 struggle and exclusive payments. A former bandit camp offers exploration,
 minor old traps, hurriedly abandoned supplies and a possible Short Rest or
 healing potion. Withered vegetation and ambiguous gouges or broken barriers
-foreshadow the wyrmling's earlier attack; no unexplained corpse or separate
-magical mystery. The route to Larkesh is not dependent on these encounters.
+foreshadow the wyrmling's attack the day before. One of the three bandits
+saw their captain spear a wing and can share that detail. The bloodied
+spearhead and the fresh damage corroborate the account. The route to Larkesh is not dependent on these encounters.
 Act III: Larkesh. Reveal the draconic alliance, recover the blacksmith and
 scout if possible, discover the link to Rookroost's guild, experience the
 adult's visit if present, and confront or otherwise disrupt the operation.
@@ -121,83 +133,77 @@ encounters are superseded, not constraints on the new adventure.
 
 6. SETTLED: VYRATHIS'S TRIGGER AND INTENDED CLIMAX
 
-A kobold serving the wyrmling is secretly Vyrathis's spy. Its report of the
-injury and the unauthorized enterprise alerts the adult to a serious
-operational failure: an outside investigator has discovered the operation
-and could draw far more powerful people to the Fellreev. Vyrathis is not
-concerned for his offspring's physical wellbeing. The injury is evidence of
-poor judgement and exposure, not his motive in isolation. He need not lose
-an additional intermediary to justify investigating.
+The kobold spy relays word of the camp raid, the injury and the scout's
+capture through Vyrathis's forest watchers. The raid exposed the wyrmling's
+unauthorized enterprise, and Dain can report the alliance to the Church.
+Vyrathis comes to contain the exposure and reassert his authority.
 
 Vyrathis arrives shortly after the party first finds the injured wyrmling,
-before the intended final fight. This is the scene's timing whether or not
-the party took a Short Rest at the camp. The spy's report gives Vyrathis his
-reason to come. If the party bypasses the wyrmling and leaves, the visit can
-happen offstage.
+whether or not they took a Short Rest. If they bypass the terrace and
+leave, his visit can happen offstage.
 
-Preferred dramatic sequence, conditional on what the party actually does:
-- Vyrathis descends from the sky and pins the wyrmling, demonstrating the
-  difference in power without deliberately damaging it.
-- He verbally rebukes his offspring for disobedience and exposure.
-- If Dain remains captive and accessible, Vyrathis kills him as a competent
-  investigator who has wounded a dragon. Defiance from Dain may reinforce
-  this action, but is not essential.
-- He regards the level 1 adventurers as insignificant, not worth his own
-  attention. He orders: "Finish them, or I will end you myself."
-- He releases the wyrmling and flies away. The intended final battle is
-  against the already wounded wyrmling and 2–4 remaining minions, not the
-  adult. The adult's contempt and delegation explain his departure.
+Default tower layout and staffing:
+- Halden is in the southwest ground-floor cell. From the screened west
+  side of the yard the party can help free him through the patched breach.
+  One guild operative watches the gate. Two kobolds prepare a poultice on
+  the ground floor, and the spy watches outside the yard.
+- On the roofless terrace, a kobold dresses the wyrmling's wing at its
+  northwest perch. Dain and an operative are together on that side. The
+  operative is already questioning him when the party reaches the east
+  stairhead. Give the party a chance to listen, speak or act.
 
-Vyrathis should not be a balanced combat encounter. Make his scale and
-power unmistakable. The above sequence is the desired default, not an
-uninterruptible cutscene. Preserve early rescues, escape, bargaining,
-prior defeat of the wyrmling, and other outcomes. If Dain is already safe,
-do not recapture or kill him solely to preserve the scene. The party must
-still earn a meaningful local victory. The scout's dispatch is an alternate
-way to carry information to Rookroost if he dies.
+Default climax, subject to player actions:
+- Vyrathis braces on the northwest outer wall and pins the wyrmling
+  without harming it. He identifies Dain from the spy's description and
+  gives the adventurers little attention.
+- Signal the direction of his breath and give the players time to act.
+  If they stay in its path, Dain and the nearby operative die. The
+  attendant takes cover. The wyrmling is immune to poison.
+- Vyrathis orders his offspring to finish the intruders, releases it and
+  flies away. The intended fight is the wounded wyrmling and the one
+  terrace attendant. Use the foes that are actually left.
+- Vyrathis believes eliminating Dain and leaving the other intruders to
+  his offspring contains the leak. He is unaware Dain told Halden what
+  he learned. If Halden made it back to Bramble Hollow, the information
+  has already escaped. Halden can brief the party in the village.
+
+Let an early rescue, an interruption, a retreat or the wyrmling's defeat
+change the scene. The adult can inspect the site or confront his offspring
+if Dain is out of reach. If the party reveals how much has got out,
+adapt his reaction. The intended deaths and fight follow from the
+positions and choices in play.
 
 7. OPEN / PROVISIONAL IMPLEMENTATION DECISIONS
 
 - Names of the wyrmling, guild lieutenant, and Dain's Rookroost contact.
-  Whether the lieutenant is physically at Larkesh or represented by its
-  operatives. Halden and Dain are retained; other NPC names are flexible.
-- Exact arrangement between the lieutenant and wyrmling: payments, tribute,
-  scope of authority and what each conceals. Commercial/territorial aims
-  are settled; detailed terms are not.
-- Why the guild leadership has not intervened: plausible that the lieutenant
-  still delivers expected revenues and disguises his side enterprise. Not
-  yet settled. Its reaction after Larkesh is a possible future story.
-- Travel distances and the spy's reporting channel: existing forest
-  watchers offer a plausible relay for the kobold. Local travel and the
-  reporting logistics still need refinement. Use the omens to foreshadow
-  Vyrathis's visit.
-- What happened to other missing people; preserve multiple possible causes.
-  The exact Larkesh operations, staffing, prisoner conditions, guild evidence
-  and consequences of disrupting the site remain to be developed.
-- Road encounter tuning, camp trap and cache details, and local rewards are
-  provisional implementation choices; the two-scene structure is settled.
-- The scout's exact statistics, where his prior confrontation occurred,
-  what he recorded and when he was expected to return. The existing wound
-  mechanism is retained provisionally.
-- Encounter tuning: the manuscript's 19 HP, grounded, weakened-breath
-  variant is retained with provisional single Rend and initially unavailable
-  breath. The desired 2–4 minions are a target, not a mandatory spawn count.
-  Test against the actual party's resources and action economy. No playtest
-  has established that this is safe for beginners.
-- Arrival contingencies: what if the party frees Dain, kills the wyrmling,
-  hides, flees or negotiates before the adult lands? The principle is settled
-  (honor outcomes); exact adjudication and dialogue remain to be developed.
-- Exact local geography and map, page fit after Homebrewery rendering, and
-  consistency of the clues and rewards require review.
+  Operatives represent the lieutenant at Larkesh.
+- Exact terms of the guild cell's protection arrangement and tribute, and
+  any documentary proof that ties the lieutenant to it. Halden supplies
+  testimony. The tally supplies a Rookroost connection and shows what
+  the cell conceals from the wyrmling.
+- What guild leadership knew, why it let the lieutenant operate, and how
+  it reacts if Dain or the party brings evidence to Rookroost. Expected
+  dues and deceptive accounting remain a possible explanation.
+- What happened to other missing people and what changes on the road
+  after a rescue that leaves Larkesh operating.
+- What brings Greenkeep into the conflict, what Vyrathis builds or
+  secures after Larkesh, and what the party could dismantle by level 12.
+- Exact local distances and the spy's relay logistics. Check the keyed
+  two-floor layout against the next map and preview Homebrewery page fit.
+- Final encounter tuning. The grounded wyrmling starts with 19 HP, one
+  Rend per action and weakened breath that begins unavailable. One
+  terrace attendant is the default ally. Playtest with the actual party.
 
 8. POSSIBLE CAMPAIGN DEVELOPMENT (NOT A SCRIPT)
 
 Levels 1–2: Disturbed roads, Halden/Dain and the younger dragon; the first
 encounter with an overwhelming regional antagonist.
-Levels 3–5: Rookroost guild interests, commerce, rival groups and contacts.
-Levels 6–8: Regional powers and settlements respond to manipulation.
-Levels 9–12: Discover and confront Vyrathis's expanding regional network;
-resolve his threat by the party's chosen means. No divine showdown required.
+Levels 3–5: Follow the warning to Rookroost and explore guild interests,
+commerce, rival groups and contacts.
+Levels 6–8: Regional powers and settlements respond. Greenkeep can act
+independently when the conflict affects people or routes it cares about.
+Levels 9–12: Discover what Vyrathis has built and challenge his hold by the
+party's chosen means. His concrete plan and the outcome remain open.
 
 9. SOURCE AND CANON BOUNDARY
 

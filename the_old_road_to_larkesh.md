@@ -1,23 +1,4 @@
 <style>
-.intro-columns {
-  text-align: left;
-  column-count: 2;
-  column-gap: 1cm;
-}
-
-.intro-columns .note {
-  column-span: all;
-}
-
-.intro-columns #at-a-glance {
-  font-size: .75cm;
-  line-height: .98em;
-  font-family: 'MrEavesRemake';
-  font-weight: bold;
-  letter-spacing: 0cm;
-  text-align: left;
-}
-
 .block.note {
   box-shadow: none;
   filter: drop-shadow(2px 4px 6px #888);
@@ -47,8 +28,6 @@ For the world's greatest roleplaying game
 
 \page
 
-{{insideCover}}
-
 # The Old Road to Larkesh
 :
 ##### A one- or two-session adventure for 4–5 level 1 characters
@@ -57,30 +36,6 @@ ___
 Written for new players and Dungeon Masters, this introductory adventure takes four or five characters from level 1 to level 2. It takes place in Greyhawk's eastern Fellreev Forest in 576 CY, using the 2024 D&D rules. The local story stands alone and can also open a longer campaign.
 
 The roads around the eastern Fellreev have become unpredictable. Old protection arrangements fail, travellers vanish, and a blacksmith has disappeared from Bramble Hollow. A scout investigating the disturbances has also failed to return from the ruined Tower of Larkesh. Adventurers passing through on their way to Rookroost can follow his trail and discover what has upset the region.
-
-<div class="intro-columns">
-
-## At a Glance
-::
-{{note
-**Players:** 4–5 | **Levels:** 1 → 2 | **Duration:** 1–2 sessions (~4–6 hours)
-:
-**Setting:** Eastern Fellreev, 576 CY | **Rules:** 2024 D&D
-:
-**You need:** 2024 Player's Handbook and Monster Manual (or SRD 5.2.1 equivalents), the NPC profiles in **Appendix A**, the stat blocks in **Appendix B**, and the tower layout and handouts in **Appendix C**.
-
-| Act | Focus | Target Time |
-|:----|:------|:-----------:|
-| Act I: Bramble Hollow | Investigation & social | 45–60 min |
-| Act II: The Old Road | Combat, exploration & recovery | 45–60 min |
-| Act III: Tower of Larkesh | Infiltration, rescue, confrontation | 90–120 min |
-
-**Goal:** Investigate the disturbances, find the missing scout and blacksmith, and disrupt the operation at Larkesh.
-}}
-
-Scenes and expected challenges appear on pages 4–7. Session planning and climax adjudication appear on pages 8–9, with full appendices starting on page 13.
-
-\column
 
 ### The Adventure
 
@@ -96,7 +51,26 @@ Dain, Halden, or the scout's dispatch can point the survivors toward a Church co
 
 Begin with a community facing an uncertain future, then reveal a wider operation through the characters’ discoveries. Let ingenuity and compassion matter. Vyrathis is far beyond the characters’ power; his visit reveals the greater danger without requiring the party to fight him.
 
-</div>
+\column
+
+## At a Glance
+{{note
+**Players:** 4–5 | **Levels:** 1 → 2 | **Duration:** 1–2 sessions (5–6 hours with breaks)
+:
+**Setting:** Eastern Fellreev, 576 CY | **Rules:** 2024 D&D
+:
+**You need:** 2024 Player's Handbook and Monster Manual (or SRD 5.2.1 equivalents), the NPC profiles in **Appendix A**, the stat blocks in **Appendix B**, and the tower layout and handouts in **Appendix C**.
+
+| Act | Focus | Target Time |
+|:----|:------|:-----------:|
+| Act I: Bramble Hollow | Investigation & social | 45–60 min |
+| Act II: The Old Road | Combat, exploration & recovery | 45–60 min |
+| Act III: Tower of Larkesh | Infiltration, rescue, confrontation | 90–120 min |
+
+**Goal:** Investigate the disturbances, find the missing scout and blacksmith, and disrupt the operation at Larkesh.
+}}
+
+See Acts I–III for the scenes and *Climax and Aftermath* for rescue outcomes.
 
 {{pageNumber,auto}}
 {{footnote THE OLD ROAD TO LARKESH | ADVENTURE OVERVIEW}}
@@ -121,7 +95,7 @@ Instead, it secretly allied with an ambitious lieutenant of Rookroost's Thieves'
 
 ### The Warning
 
-Fharlanghn's Church hears from travellers, merchants, guides and wandering clergy. Its Rookroost contact asked Dain Harrow, an independent scout, to assess the road. Yesterday evening Dain saw the cell tending the wounded wyrmling at Larkesh and was caught on his way out. By the time the party reaches Bramble Hollow today, he has missed the return time he gave the innkeeper.
+Fharlanghn's Church hears from travellers, merchants, guides and wandering clergy. Its Rookroost contact asked Dain Harrow, an independent scout, to assess the road. Yesterday evening Dain recognised a collector he had seen working for the Thieves’ Guild in Rookroost. As the kobolds helped the wounded dragon upstairs, the collector counted out silver. “Your share of the road tolls, as the lieutenant promised.” The crew caught Dain on his way out. He told Halden what he had seen while they shared the cell overnight. By the time the party reaches Bramble Hollow today, he has missed the return time he gave the innkeeper.
 
 \column
 
@@ -183,7 +157,7 @@ Rain beads on the eaves of Bramble Hollow. At the inn, traders argue about which
 
 ### The Inn · Dain's Last Report
 
-Dain Harrow, an independent scout working with Fharlanghn's Church, stayed here between reconnaissance trips. He had been asking about changing protection payments, rival groups and Halden. Before his last departure he said he intended to investigate Larkesh, an old ruined tower along the forest road. He gave an expected return time and is now overdue. The innkeeper gives directions freely; no check is required.
+Dain Harrow, an independent scout working with Fharlanghn's Church, stayed here between reconnaissance trips. He had been asking about changing protection payments, rival groups and Halden. A carter had seen the new collectors unloading supplies at Larkesh. Dain told the innkeeper he would follow that lead to the old watchtower. He gave an expected return time and is now overdue. The innkeeper gives directions freely; no check is required.
 
 ### The Forge · The Apprentice
 
@@ -272,7 +246,7 @@ The main road continues to Larkesh. Pause here or at the first sight of the towe
 
 ### The Site in Motion
 
-The tower stands inside a low moss-slicked wall in a muddy clearing. The cell stores goods, collects tribute and holds prisoners here. The ground-floor cell holds Halden. Dain spent the night there with him, then an operative took Dain upstairs to question him beside the wyrmling.
+The tower stands inside a low moss-slicked wall in a muddy clearing. The guild crew stores goods, collects tribute and holds prisoners here. The ground-floor cell holds Halden. Dain spent the night there with him, then an operative took Dain upstairs to question him beside the wyrmling.
 
 The operatives and kobolds mistrust one another. The kobold spy sent word through forest watchers last night and now watches for Vyrathis from outside the enclosure.
 
@@ -295,10 +269,10 @@ Let the party scout the perimeter before committing.
 |:---------|:-----:|:--:|:---------|
 | Guild Operative | 2 | 1/8 | One in Area 1, one in Area 4 |
 | Kobold Attendant | 4 | 1/8 | Two in Area 3, one in Area 4, spy outside the yard |
-| Injured Green Dragon Wyrmling | 1 | 2* | Area 4 (Upper Ruin) |
+| Injured Green Dragon Wyrmling | 1 | — | Area 4 (Upper Ruin) |
 | Vyrathis | 1 | — | Arrival scene (after the party finds the wyrmling) |
 
-*\*Modified for injury; see **Appendix B** for full stat blocks and **Appendix C** for sightlines and layout.*
+The injured variant has no assigned CR. See **Appendix B** for its combat profile and **Appendix C** for the keyed plans.
 
 
 
@@ -346,14 +320,14 @@ The spy's report brings Vyrathis to Larkesh. Once the party first finds the inju
 
 {{descriptive
 ##### Read Aloud — Stage 3: Vyrathis Arrives
-Wings thrash above the ruin. A vast green dragon grips the northwest wall and pins the wyrmling with one foreclaw. His gaze finds the bound man. “The scout from Bramble Hollow.”
+Wings thrash above the ruin. A vast green dragon grips the northwest wall and pins the wyrmling with one foreclaw. His gaze finds the bound man. “The scout from Bramble Hollow. You let him see you taking silver?”
 }}
 
-The spy's description lets Vyrathis recognise Dain. In the default scene, the dragon pays the party no attention. As he draws breath, show the players its likely path along the west side and the cover at the east stairhead. Give them a beat to intervene or take cover.
+The spy described Dain’s face and torn green-grey coat. If the characters disguise him or move him, let that change whom Vyrathis can identify. In the default scene, the dragon pays the party no attention. As he draws breath, show the players its likely path along the west side and the cover at the east stairhead. Give them a beat to intervene or take cover.
 
-If Dain remains in its path, Vyrathis's poison breath kills him and kills the operative beside him as well. The kobold attendant ducks behind masonry. The wyrmling is immune to poison, and the pin does it no damage. Vyrathis tells his offspring, **“Finish this.”** He releases it and flies away.
+Resolve the two targets separately. By default the poison kills Dain and the operative beside him. Anyone pulled clear or behind total cover survives. If Dain is already out of reach, use the alternative in *Climax and Aftermath*. The kobold attendant ducks behind masonry if it can still reach cover. The wyrmling is immune to poison, and the pin does it no damage. Vyrathis tells his offspring, **“Finish this.”** He releases it and flies away.
 
-**Final opposition.** Run the wounded wyrmling and its one attendant. If the party has dealt with the attendant, run the wyrmling alone. The wyrmling starts with its weakened breath unavailable (Appendix B). Foreshadow any later use with its ragged cough. Characters can still bargain or retreat.
+**Final opposition.** Run the wounded wyrmling and its one attendant. If the attendant is gone, run the wyrmling alone. A surviving interrogator tries to escape through the yard with the tally if it is still there. The wyrmling starts with its weakened breath unavailable (Appendix B). Foreshadow any later use with its ragged cough. Characters can still bargain or retreat.
 
 ### Aftermath & Returning Home
 
@@ -383,7 +357,7 @@ Dain can introduce the party to his trusted Church contact in **Rookroost**. Hal
 | Act II: The Old Road | 45–60 min | Displaced bandits, abandoned camp, optional recovery |
 | Act III: Tower of Larkesh | 90–120 min | Scouting, rescue, dragon arrival, final encounter or escape |
 | Aftermath | 15–30 min | Return home, Dain's warning, level 2 |
-| **Total** | **3½–4½ hr** | **5–6 hr** including orientation and breaks |
+| **Total** | **3¼–4½ hr** | **5–6 hr** including orientation and breaks |
 
 ### Running in One or Two Sessions
 
@@ -436,7 +410,7 @@ Award **level 2** after the rescue adventure concludes, regardless of which adve
 
 Vyrathis believes Dain is the witness who can connect the operation to the Church. He assumes he can contain the leak at the tower by killing Dain and leaving the intruders to the wyrmling. He is unaware that Dain told Halden what he saw and whom to contact. If Halden is already on his way home, the warning has escaped with him.
 
-Aim the breath at Dain's actual position. Use the adult green dragon's Poison Breath if a character ends up in its path. Pulling Dain or the operative clear can save them. If Dain is already safe, Vyrathis can confront his offspring or investigate the escape.
+Trace the breath from the northwest wall toward Dain’s actual position. Show every threatened character a way clear before resolving it. If someone deliberately holds an exposed position, use the adult green dragon’s Poison Breath from the rules listed in the overview. Pulling Dain or the operative clear can save them. If Dain is already safe, Vyrathis can confront his offspring or investigate the escape.
 
 ### Preserve Player Agency
 
@@ -466,12 +440,12 @@ If the adult kills Dain, the loss must follow the actual situation in play. Do n
 
 ### Appendices at a Glance
 
-Everything needed to run this adventure with the 2024 rules is included at the back of this booklet:
+The appendices collect the material specific to this adventure.
 
 - **Appendix A (page 13):** Full NPC profiles with appearance, personality, and voice cues.
 - **Appendix B (pages 14–15):** 2024-formatted stat blocks for all foes, faction notes, and Vyrathis arrival guidance.
-- **Appendix C (page 16):** Tower spatial layout, sightlines, printable handouts, and village rewards.
-- **Appendix D (page 17):** Rules attribution and fan-content notice.
+- **Appendix C (pages 16–18):** Tower spatial layout, sightlines, printable handouts, and village rewards.
+- **Appendix D (page 19):** Rules attribution and fan-content notice.
 
 {{pageNumber,auto}}
 {{footnote THE OLD ROAD TO LARKESH | CLIMAX AND AFTERMATH}}
@@ -637,7 +611,7 @@ Summarize what the party knows, the immediate problem, and the surroundings. The
 ## The Green Dragon Wyrmling
 *Injured Commander of Larkesh*
 
-**Appearance:** Roughly the size of a warhorse, with sleek emerald scales and a torn wing bandaged where the bandit captain's spear pierced it. Thin green fumes curl from its nostrils when it coughs.
+**Appearance:** About the size of a saddle pony, with sleek emerald scales and a torn wing bandaged where the bandit captain's spear pierced it. Thin green fumes curl from its nostrils when it coughs.
 
 **Personality:** Ambitious, vain and calculating. Conceals its independent enterprise from Vyrathis; now fears the operational consequences of discovery. Its pride and desire for autonomy drive its choices.
 
@@ -719,6 +693,8 @@ ___
 *Uses the 2024 **Commoner**. Seeks cover or retreats when blades are drawn; not an enemy in the road encounter.*
 
 
+\column
+
 {{monster,frame
 ## Kobold Attendant
 *Small Dragon, Neutral*
@@ -762,15 +738,7 @@ The guild operatives and the kobolds do not trust one another.
 
 \page
 
-## Injured Green Dragon Wyrmling
-
-Use the 2024 **Green Dragon Wyrmling** stat block with the following modifications for the injuries it took during the camp raid:
-
-- **Hit Points:** 19 (reduced from 38; provisional balance)
-- **Rend:** One attack per action while injured (no Multiattack)
-- **Breath:** Starts unavailable; after the first turn it can attempt to recharge
-- **Torn Wing:** Loses its Fly speed while injured
-- **Ragged Breath:** Poison Breath deals half damage (10 [3d6] Poison) and requires one full round of coughing before the dragon can roll to recharge it
+The captain’s spear grounded this wyrmling during yesterday’s raid. Use the profile below for the terrace encounter. Its challenge rating has yet to be playtested.
 
 {{monster,frame
 ## Injured Green Dragon Wyrmling
@@ -790,11 +758,11 @@ ___
 **Immunities** :: Poison; Poisoned
 **Senses** :: Blindsight 10 ft., Darkvision 60 ft., Passive Perception 14
 **Languages** :: Draconic
-**CR** :: 2 (XP 450; PB +2) *(injured variant; encounter balance provisional)*
+**Proficiency Bonus** :: +2
 ___
 ***Torn Wing.*** The wyrmling cannot fly. It prioritizes appearing strong from its perch over pursuing fleeing intruders into the forest.
 
-***Ragged Breath.*** Poison Breath starts unavailable. After the first turn, it can attempt to recharge normally. After using it, the wyrmling coughs on its next turn and cannot roll to recharge until the turn after that.
+***Ragged Breath.*** Poison Breath starts unavailable. First roll to recharge at the start of its second turn. After it uses Poison Breath, skip the recharge roll on its next turn. Its cough warns the party, and it can still use Rend.
 
 ### Actions
 ***Rend.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 7 (1d10 + 2) Slashing damage plus 3 (1d6) Poison damage.
@@ -810,7 +778,7 @@ The wyrmling is proud, hurt, and desperate to retain the independent influence i
 
 **What works:**
 - **False reports or urgency** (Deception DC 12): Claiming scouts or watchmen are on the road can draw the guild's attention to the yard.
-- **Playing on Vyrathis's arrival** (Persuasion or Intimidation DC 13): Hinting that a loud fight will bring Vyrathis down on a messy site may convince it to let intruders withdraw rather than risk exposure.
+- **Playing on Vyrathis's arrival** (Persuasion or Intimidation DC 13): Before the adult lands, offer to leave before he sees the prisoners. After he goes, offer the wyrmling a way to save face, such as blaming the escape on the guild.
 - **Flattery:** Treating it like a grand lord buys a beat of gloating while allies slip out below.
 
 **What doesn't work:**
@@ -856,9 +824,27 @@ A **25 ft. × 25 ft. tower** sits inside a mossy, 6-foot-high perimeter wall enc
 | Abandoned camp | One Potion of Healing, spare rope, 5 sp; optional second potion as described in Act II |
 | Tower salvage | Up to 35 gp in guild silver and usable camping gear; optional Church reward of 50 gp for the warning |
 
+![The road from Bramble Hollow to Larkesh, with a side trail to the abandoned camp](https://raw.githubusercontent.com/jsvd/dnd_adventures/7a892038fc71c8bad068363f78c2631d1cb366be/images/larkesh-road.jpg){width:100%}
 
+*The Old Road and the camp trail. Distances are schematic.*
 
-## Printable Handouts
+{{pageNumber,auto}}
+{{footnote APPENDIX C | LAYOUT & REWARDS}}
+
+\page
+
+{{wide
+![The tower enclosure, showing the gate, lean-to, north breach and west wall of the cell](https://raw.githubusercontent.com/jsvd/dnd_adventures/7a892038fc71c8bad068363f78c2631d1cb366be/images/larkesh-tower-yard.png){width:80%,display:block,margin:auto}
+
+![Ground floor and terrace plans, with Halden downstairs and Dain on the surviving west strip upstairs](https://raw.githubusercontent.com/jsvd/dnd_adventures/7a892038fc71c8bad068363f78c2631d1cb366be/images/larkesh-tower-floors.png){width:80%,display:block,margin:auto}
+}}
+
+{{pageNumber,auto}}
+{{footnote APPENDIX C | TOWER PLANS}}
+
+\page
+
+# Printable Handouts
 
 Use or read aloud these short pieces of evidence as the party discovers them.
 
@@ -889,7 +875,7 @@ Keep this receipt for the next escort.
 *Margin note:* "Rookroost account: keep the extra receipts off the Perch tally."
 }}
 
-:
+\column
 
 {{descriptive
 ##### Handout 3: Dain's Sealed Dispatch (Act III)
@@ -907,7 +893,7 @@ For wealthier campaigns, double the coin totals or tuck a *Potion of Healing* in
 }}
 
 {{pageNumber,auto}}
-{{footnote APPENDIX C | LAYOUT, HANDOUTS & REWARDS}}
+{{footnote APPENDIX C | HANDOUTS}}
 
 \page
 
@@ -915,9 +901,9 @@ For wealthier campaigns, double the coin totals or tuck a *Potion of Healing* in
 
 ## Rules & System Reference Document
 
-This adventure is designed for use with the 2024 rules of the world's greatest roleplaying game. Core mechanics and baseline creature stat blocks (**Bandit**, **Commoner**, **Kobold Warrior**, and **Green Dragon Wyrmling**) are adapted from the **System Reference Document 5.2.1 ("SRD 5.2.1")** by Wizards of the Coast LLC, available at `https://dnd.wizards.com/resources/systems-reference-document`.
+This adventure is designed for use with the 2024 rules of the world's greatest roleplaying game. Core mechanics and baseline creature stat blocks (**Bandit**, **Commoner**, **Kobold Warrior**, and **Green Dragon Wyrmling**) are adapted from the **System Reference Document 5.2.1 ("SRD 5.2.1")** by Wizards of the Coast LLC, available on the [SRD resources page](https://dnd.wizards.com/resources/systems-reference-document).
 
-SRD 5.2.1 material is licensed under the **Creative Commons Attribution 4.0 International License (CC-BY-4.0)**, available at `https://creativecommons.org/licenses/by/4.0/legalcode`.
+SRD 5.2.1 material is licensed under the **Creative Commons Attribution 4.0 International License (CC-BY-4.0)**, available in the [license text](https://creativecommons.org/licenses/by/4.0/legalcode).
 
 \column
 
@@ -950,7 +936,7 @@ ___
 
 **A Greyhawk adventure for levels 1–2**
 :
-**1–2 sessions (4–6 hours total)**
+**1–2 sessions (5–6 hours with breaks)**
 :
 **Designed for new players and new DMs**
 

@@ -47,7 +47,7 @@
 # The Old Road to Larkesh
 
 ## A Greyhawk Introductory Adventure
-## For Levels 1–2
+## For Level 1 Characters
 ___
 
 {{banner HOMEBREW}}
@@ -63,9 +63,9 @@ For the world's greatest roleplaying game
 # The Old Road to Larkesh
 
 {{wide
-**4–5 first-time players • Levels 1–2 • 2024 rules • 1–2 sessions • 5–6 hours with breaks**
+**4–5 first-time players • Level 1 • 2024 rules • Four-hour one-shot**
 
-The forge in Bramble Hollow is cold. A scout sent to investigate the failing protection rackets has followed a carter’s lead to a ruined tower. Neither has returned. The adventurers are passing through on their way to Rookroost.
+At breakfast in Bramble Hollow, a smith’s apprentice asks to borrow a sword. The smith is missing, and the scout who followed his trail hasn’t come back. The innkeeper knows where the scout was headed.
 
 ![Old Road route](https://raw.githubusercontent.com/jsvd/dnd_adventures/main/images/old_road_route.png)
 }}
@@ -74,7 +74,7 @@ The forge in Bramble Hollow is cold. A scout sent to investigate the failing pro
 
 **Two missing men.** Halden refused to stop supplying his old customers. The new collectors took him to Larkesh. Dain went looking for answers and saw a guild collector paying a dragon.
 
-**One road, two tolls.** The new collectors drove the old bandits out. Both still demand payment. On the road, let the characters decide what to do when the second bill comes due.
+**One road, two tolls.** The new collectors drove the old bandits out. Now the bandits are robbing a merchant who already paid for protection. They mistake the party for the new collectors’ guards.
 
 **Two rescues.** The west wall offers a way to get Halden out without entering the tower. He already knows what Dain saw. The party can bring him home, continue upstairs or try another plan.
 
@@ -101,12 +101,14 @@ Bringing Halden home matters even if Dain dies. Breaking the operation also help
 
 | Scene | Page | Time |
 |:---|:---:|:---:|
-| Bramble Hollow | 4 | 45–60 min |
-| The Old Road | 5 | 45–60 min |
-| Tower of Larkesh | 6–9 | 90–120 min |
-| Return and rewards | 10 | 15–30 min |
+| Introductions | 13 | 10 min |
+| Bramble Hollow | 4 | 20 min |
+| Road and recovery | 5 | 50 min |
+| Yard and rescue | 6–7 | 50 min |
+| Terrace | 8–9 | 65 min |
+| Return and rewards | 10 | 15 min |
 
-For two sessions, pause at the camp or tower. See p. 12 for pacing and party sizes. Use the 2024 *Player’s Handbook* and *Monster Manual* or SRD equivalents.
+Bring prepared characters. Allow 30 minutes for breaks and rules questions. If you have extra time, add the forge or the abandoned camp (p. 12). Use the 2024 *Player’s Handbook* and *Monster Manual* or SRD equivalents.
 
 {{pageNumber,auto}}
 {{footnote THE OLD ROAD TO LARKESH | QUICK START}}
@@ -167,59 +169,61 @@ The partners use Larkesh as a depot and prison. Displaced gangs and reprisals ac
 # Act I: Bramble Hollow
 
 {{wide
-**45–60 minutes.** Give the destination freely. The investigation helps the players decide whom to trust and what they’re willing to promise.
+**20 minutes.** By the time the party leaves the inn, they should know who’s missing, how to reach Larkesh and why someone needs to meet tomorrow’s iron cart.
 }}
 
-### Opening Scene
+### A Sword for Breakfast
 
-The characters are travelling toward Rookroost seeking opportunity. Bramble Hollow is a natural stop; they have no Church commission. Offer the innkeeper's account and the apprentice's concern as invitations to act.
+The characters are travelling together to Rookroost. They’ve stopped at the inn for breakfast. No one has hired them yet.
 
 {{descriptive
-##### Read Aloud
-Rain beads on the eaves of Bramble Hollow. At the inn, traders argue about which stretches of road are safe. Outside, the village forge stands cold. The innkeeper lowers their voice: “That scout who was asking about the road went toward Larkesh. He should have been back by now.”
+Rain rattles the shutters. At the bar, a young apprentice is trying to borrow a sword.
+
+“If nobody else is going after him, I will.”
+
+The innkeeper looks past him to your table. “You’re taking the Old Road, aren’t you?”
 }}
 
-### The Inn · Dain's Last Report
+Ask who answers. Let the apprentice pull up a chair. Give the following details freely as the party asks questions.
 
-Dain Harrow, an independent scout working with Fharlanghn’s Church, stayed here while investigating the changing tolls and Halden’s disappearance. A carter had seen the new collectors unloading supplies at Larkesh. Dain told the innkeeper he would follow that lead to the ruined watchtower and gave an expected return time. He’s overdue. The innkeeper gives directions freely.
+***The missing smith.*** Halden’s apprentice saw armed collectors from Rookroost offer the smith steady work if he stopped supplying his old customers. Halden refused. A few days ago he vanished. Nobody saw him taken.
 
-### Why the Road Matters
+***The overdue scout.*** Dain Harrow was investigating the tolls and Halden’s disappearance for Fharlanghn’s Church. A carter saw the new collectors unloading supplies at the ruined Tower of Larkesh. Dain went to look. He told the innkeeper when to expect him back. That time has passed.
 
-One merchant credits a Rookroost escort for getting a wagon through yesterday. Another asks, “How many guards did you need last spring?” Neither knows of a dragon, the guild connection or the lieutenant’s ambitions.
+***The way there.*** The innkeeper gives directions along the Old Road and asks the party to look for both men. The tower is on their way. No check is needed.
 
-Ask what the characters make of the two accounts. The merchant knows one wagon got through. On the road the party will see how little a receipt protects its holder.
+### Tomorrow’s Iron
 
-{{note
-##### If they leave immediately
-Give directions and ask whether they’ll look for the smith too. Let them go. They can still hear Halden’s side at the tower.
-}}
+The apprentice turns a small iron nail between his fingers.
+
+“If I tell tomorrow’s carter the forge is shut, he’ll turn back. If I tell him to come, who’s going to take the iron?”
+
+The carter needs guards for the last mile from the old milepost. Ask what the party tells the apprentice. Remember any promise for Thessik’s offer on page 8.
 
 \column
 
-### The Forge · The Apprentice
+### Optional • The Cold Forge
 
-Halden's apprentice witnessed armed men proposing an exclusive arrangement. Halden argued that he would not abandon old customers. He later vanished. Some villagers think he accepted a contract elsewhere; the apprentice suspects otherwise, but did not witness the seizure. A load of iron is due at the forge tomorrow. The carter wants guards for the last mile from the old milepost.
+*Add 15–25 minutes if the party wants to investigate.*
 
-| Information | Access | What It Reveals |
-|:------------|:------:|:----------------|
-| Dispute and disappearance | Free | Halden refused the new group's terms |
-| Details of the offer | DC 10 Persuasion or patient questioning | Regular work, protected supplies, exclusive service |
-| Connection to Rookroost | Free from the inn or merchants | Outsiders are behind the new arrangement |
+The apprentice takes the party across the square. A hammer lies beside a row of finished hinges. A dozen small orders hang from a nail, each marked with a different name.
 
-***What the apprentice fears.*** “If I tell tomorrow’s carter the forge is shut, he’ll turn back. If I tell him to come, who’s going to take the iron?”
+***Who stands to lose?*** Let a character pick an order. The apprentice knows the customer and why the work matters. A wheelwright needs iron rims for a cart. A farmer has been waiting a week for a ploughshare. Ask which of them Halden could afford to turn away.
 
-Let the characters ask about the route or offer help. Remember any promise. When Thessik offers work, remind them whose iron is on the cart.
+***The offer.*** Patient questioning or a successful DC 10 Charisma (Persuasion) check gets the apprentice to repeat the collectors’ exact terms. They’d protect every delivery if Halden worked exclusively for them. The apprentice fears that repeating the threat will put the customers in danger.
 
-***What really happened.*** Halden supplied both sides. The collectors seized him after he refused. Other reports include a missing drover and a watchman. Nobody here can connect those cases to the tower.
+***Two accounts.*** A merchant waiting for hinges credits a Rookroost escort with getting a wagon through yesterday. The wheelwright asks, “How many guards did you need last spring?”
+
+Neither knows about the dragon. Let the players decide what a successful delivery proves. On the road they’ll see what happens when someone tries to collect twice.
 
 {{note
-##### Teaching Moment: Ask, Don't Guess
-The party already has its destination. Questions and checks reveal context and earn trust; failure never conceals directions to Larkesh. Ask what the characters want to learn or whom they want to help.
+##### If They Leave Immediately
+Let them. Give directions and mention the iron cart as they shoulder their packs. Keep the apprentice in the village. Someone has to mind the forge.
 }}
 
 ### Leaving Bramble Hollow
 
-Offer directions, water and a request to look for Halden and Dain. The apprentice can promise to help with repairs if Halden returns. Ask how the party wishes to travel; proceed to Act II.
+The innkeeper fills their waterskins. The apprentice promises to help with repairs if they bring Halden home. Ask who takes the lead and who’s watching the trees. Use their answers to place them on the road map (p. 20).
 
 {{pageNumber,auto}}
 {{footnote THE OLD ROAD TO LARKESH | ACT I}}
@@ -230,51 +234,63 @@ Offer directions, water and a request to look for Halden and Dain. The apprentic
 
 ### A Contested Road (Map, p. 20)
 
-On the way to Larkesh, the party finds three displaced bandits confronting a merchant. The merchant paid the new Rookroost group for this journey. The bandits formerly collected protection money on this stretch; forced out, they now demand payment from passing travellers. They are desperate and aggressive, not servants of Larkesh.
+*40 minutes, then 10 for recovery and travel.*
 
 {{descriptive
-##### Read Aloud
-Three armed figures block the road ahead. A merchant stands beside a laden pack mule, gripping a leather purse. “I've paid already,” the merchant insists. One of the men steps closer. “Not to us, you haven't.”
+A mule screams around the bend. A merchant lies in the mud, blood on his lip. One robber cuts the straps on the mule’s packs. Another has a fist in the merchant’s coat.
+
+“I’ve paid already!” A scrap of paper flutters from his hand.
+
+A third robber sees you. “They’ve sent more guards!” He levels his crossbow.
 }}
 
+**Roll Initiative.** Place the party on the left, about 30 feet from the merchant. The bandits lost their camp yesterday and mistake the adventurers for the new collectors’ guards.
+
 | Creature | Count | CR |
-|:---------|:-----:|:--:|
-| Displaced Bandit | 3 | 1/8 |
-| Road Merchant | 1 | 0 |
+|:---|:---:|:---:|
+| Displaced bandit | 3 | 1/8 |
+| Road merchant | 1 | 0 |
 
-**Difficulty:** Low nominal XP (75); the merchant is not an enemy. Use the Guild Operative without Stealth and Road Merchant (p. 15). For new players, introduce initiative, cover, movement and actions as they arise.
+Use Guild Operative without Stealth and Road Merchant (p. 15). The bandits total **75 XP**. The merchant is a bystander.
 
-***Tactics.*** One bandit threatens the merchant while the others watch the road. They seek money, not a fight to the death. If one falls, the others may surrender or flee; the merchant seeks cover. The party can interpose, bargain, bluff, attack or bypass them. A credible compromise may avert combat (suggest DC 12 Persuasion or Intimidation if uncertain).
+***First round.*** The lookout fires at an apparent threat. The robber at the packs moves to intercept anyone closing in. The third grabs the purse and heads for the trees. The merchant crawls for cover. Leave him out of the bandits’ line of fire.
 
-***What they know.*** The merchant can show **Handout 1** (p. 18). The bandits refuse to honour it. The bandits fled a raid on their camp yesterday. One saw their captain spear a wing before the creature's breath drove them out. Let them share fragments in conversation or surrender. The merchant points out the camp trail even if the bandits flee.
+***Turning the fight.*** The bandits want their old toll. If one falls, the others flee or surrender. A character can use an action to offer terms or challenge the mistaken identity. Accept convincing proof. If uncertain, use DC 12 Charisma (Persuasion or Intimidation).
+
+***Afterward.*** The receipt (Handout 1, p. 18) shows who collected first. A surviving bandit describes the raid. “Our captain put a spear through its wing. Didn’t stop it walking.”
 
 {{note
-##### Teaching Moment: Combat Has Alternatives
-Describe intentions before initiative. Make surrender and retreat credible; don't require killing everyone for a successful encounter. If bypassed, the road and camp remain accessible.
+##### Continue Straight to Larkesh
+The merchant offers a Potion of Healing and points out a sheltered spot for a Short Rest. If he’s gone, the potion lies among the spilled packs. If no bandit spoke, the merchant recalls one shouting, “How far can it get with a torn wing?” Continue to page 6.
 }}
 
 \column
 
-### The Abandoned Camp (Map, p. 21)
+### Optional • The Abandoned Camp
 
-A short side trail leads to a former bandit camp among the trees. The wyrmling drove the occupants out yesterday after they resumed collecting along the road. Their captain tore its wing during the raid, and the wyrmling made its way back to Larkesh on foot.
+*Add 25–35 minutes. Map on page 21.*
+
+If time allows, the merchant points out the side trail. Follow it if the party investigates. Use the camp for the potion and rest instead of the roadside stop. If the party already took the potion, leave only rope and coins in the cache.
+
+Thessik drove the bandits out yesterday after they resumed collecting tolls. Their captain tore its wing. It returned to Larkesh on foot.
 
 {{descriptive
-##### Read Aloud
-A torn shelter hangs between two trees. A low barricade has been splintered, and several deep gouges score its timbers. In one patch, the ferns and grass have turned brown and brittle. Packs and a cooking pot lie abandoned beside a cold firepit.
+A torn shelter hangs between two trees. Deep gouges score a splintered barricade. A patch of ferns has turned brown and brittle. Packs and a cooking pot lie beside a cold firepit.
 }}
 
+***Old snare.*** A cord crosses the path before the bend. Anyone looking carefully or with Passive Perception 11 or higher spots the cord and bent sapling. A sensible way past needs no roll. Otherwise the first character through makes a DC 11 Dexterity saving throw. On a failure a boot is caught until someone uses an action to cut the cord. It deals no damage.
+
+### Searching the Clearing
+
 | Discovery | Access | What It Reveals |
-|:----------|:------:|:----------------|
-| Wilted patch & splintered barrier | Free | The camp was attacked and emptied in haste |
-| Gouges and discoloured leaves | DC 11 Nature or Investigation | Fresh damage and a patch of poisonous residue. A bloodied spearhead lies among the splinters. |
-| Old supply cache | DC 10 Investigation or deliberate search under shelter | One Potion of Healing, spare rope and 5 sp |
+|:---|:---|:---|
+| Wilted patch and barricade | Free | Something attacked recently. The occupants fled in haste. |
+| Gouges and dead ferns | DC 11 Nature or Investigation | Poisonous residue and a bloodied spearhead among the splinters. |
+| Supply cache | Search under the shelter or DC 10 Investigation | One Potion of Healing, spare rope and 5 sp. |
 
-***Old snare.*** A surviving bandit trap crosses the obvious entry path. Describe the thin cord and bent sapling if characters look carefully; otherwise passive Perception 11 notices it. A detected snare can be stepped over or disabled without a roll when the method is sensible. If triggered, DC 11 Dexterity save avoids it; failure leaves a boot caught until the character or an ally cuts the cord (an action). No damage. The camp is otherwise abandoned.
+***Recovery.*** Offer a one-hour Short Rest. Explain how to spend a Hit Point Die. If the group needs extra help, add a second potion. Resting here won’t cost them the rescue.
 
-***Recovery.*** The sheltered edge of the clearing can support a one-hour Short Rest. Explain Hit Dice and class resources that recover on a Short Rest. For an especially inexperienced party, you may stock a second potion. Taking this rest does not change the order of the tower scenes.
-
-If they find the spearhead, ask what they think happened to the attacker. The main road continues to Larkesh. Pause here or at the first sight of the tower if splitting sessions.
+***Back to the road.*** If they found the spearhead, ask what they think happened to the attacker. The main road continues to Larkesh.
 
 {{pageNumber,auto}}
 {{footnote THE OLD ROAD TO LARKESH | ACT II}}
@@ -284,7 +300,7 @@ If they find the spearhead, ask what they think happened to the attacker. The ma
 # Act III: Tower of Larkesh
 
 {{wide
-**90–120 minutes for the tower.** Yard map p. 22 • Cell and stairs p. 7 • Terrace p. 8 • Drazhul p. 9 • Layout p. 17
+**50 minutes below • 65 on the terrace.** Yard map p. 22 • Cell and stairs p. 7 • Terrace p. 8 • Drazhul p. 9 • Layout p. 17
 }}
 
 {{descriptive
@@ -294,10 +310,10 @@ Through the wet pines, a squat stone watchtower rises behind a crumbling perimet
 
 ### Approaching the Tower
 
-Let the party scout the perimeter before committing.
+Allow 15 minutes to scout. Ask what the party hopes to learn before committing.
 
 * **Broken Gate (South).** A guild operative watches the main gap from the supply lean-to. An alarm gives this guard time to take cover or warn the tower.
-* **Collapsed Wall (North).** A vine-choked breach leads to tall weeds behind the lean-to (DC 10 Athletics or Stealth if needed). The ruins and lean-to screen the way to the tower's west side. Look low for Halden’s loose stone (p. 7).
+* **Collapsed Wall (North).** A vine-choked breach leads to tall weeds behind the lean-to (DC 10 Athletics or Stealth if needed). The short wall beside the lean-to and the canvas screen the way to the tower's west side. Look low for Halden’s loose stone (p. 7).
 
 ### 1. Yard and Supply Lean-To
 
@@ -322,14 +338,14 @@ Thessik’s injured profile has no assigned CR. See **Appendix B** for combat de
 
 ### What Raises the Alarm?
 
-Use these responses when the occupants can see or hear trouble. Keep track of anyone who moves. A warning can travel up the open stair.
+**One encounter, two rooms.** The guard and both downstairs kobolds total 75 XP. Keep one Initiative order if fighting spreads. Add only defenders who hear or see trouble. A guard who can shout tries to warn the tower on the guard’s first turn.
 
 | Trigger | Likely response |
 |:---|:---|
 | Suspicious noise | The guard checks the gate. The north breach stays screened. |
 | A diversion at the crates | The guard and kobolds blame each other. Give the party a round or two to act. |
-| A warning reaches the tower | A kobold looks out. The interrogator keeps hold of Dain. Thessik demands to know who has come. |
-| Fighting below | Anyone upstairs who hears it watches the stair. Adjust the opening on p. 8. |
+| A warning reaches the tower | One kobold investigates. The other guards the stairs. The interrogator holds Dain. |
+| Fighting below | The terrace crew watches the stair if alerted. They stay with Dain. Adjust p. 8. |
 | The party slips away | Let the rescue stand. Drazhul can visit offstage. |
 
 An alarm doesn’t summon Drazhul. The spy sent for him last night. As the party explores, let the birds fall silent and a shadow cross the clouds (p. 9).
@@ -342,6 +358,8 @@ An alarm doesn’t summon Drazhul. The spy sent for him last night. As the party
 # Inside Larkesh
 
 ### 2. The Holding Cell
+
+*Allow 35 minutes for the infiltration and rescue.*
 
 Halden is behind a barred partition in the southwest corner under intact masonry. Ask which side the party approaches from.
 
@@ -368,11 +386,11 @@ Dain told Halden this overnight. Neither the spy nor Drazhul knows that the warn
 
 ### 3. The Ground Floor (Map, p. 23)
 
-The south doorway opens into a cluttered storeroom. Two kobolds are grinding a poultice for Thessik’s torn wing. Rubble lies beneath the collapse to the west. Stairs on the east wall climb 15 feet to the terrace.
+The south doorway opens into a cluttered storeroom. Unless drawn away or on alert (p. 6), two kobolds grind a poultice for Thessik’s torn wing. Rubble lies beneath the collapse to the west. Stairs on the east wall climb 15 feet to the terrace.
 
 ***Listening.*** Voices carry down from the terrace. Anyone who listens hears someone pressing a prisoner about who in Rookroost knows he came here. If the party has raised the alarm, describe the response from p. 6 instead.
 
-***Getting past.*** A distraction or an argument over missing supplies can give the party time to reach the stairs. For a fight use p. 15.
+***Getting past.*** A distraction or an argument over missing supplies can give the party time to reach the stairs. Use p. 15. Keep the current Initiative order if fighting continues from the yard.
 
 **Morale:** A lone operative reduced below half HP seeks cover or a way out. The kobolds scatter if two fall. The terrace attendant can also surrender or flee if the wyrmling falls.
 
@@ -382,7 +400,7 @@ Ask who stays with Halden, who carries the tally and who goes first. If the part
 
 {{note
 ##### If the party is overwhelmed
-Guild operatives may take useful intruders alive for interrogation. If they defeat the entire party before the visit, stabilize and bind captured characters in Area 2 when plausible; their gear is nearby. The wyrmling's behavior after the overseer leaves is more desperate, and capture is not guaranteed. Telegraph the stakes and retain opportunities to retreat or negotiate.
+Guild operatives may take useful intruders alive for interrogation. If they defeat the entire party before the visit, take prisoners in Area 2 if plausible. Use melee knockouts or stabilise survivors. Leave their gear nearby. The wyrmling's behavior after the overseer leaves is more desperate, and capture is not guaranteed. Telegraph the stakes and retain opportunities to retreat or negotiate.
 }}
 
 {{pageNumber,auto}}
@@ -393,6 +411,8 @@ Guild operatives may take useful intruders alive for interrogation. If they defe
 # The Broken Terrace
 
 ### 4. At the Stairhead (Maps, pp. 24–25)
+
+*Allow 20 minutes. Follow the party’s lead. Use only the exchanges their choices bring into play.*
 
 The stairs emerge on the east behind a stone return. An intact strip runs along the north side to Thessik’s northwest perch. Dain and the operative are a few steps south of it. Adjust for anyone who moved.
 
@@ -414,7 +434,7 @@ Let hidden characters listen or act. Once Thessik notices them, it asks in Commo
 
 ***Buying time.*** Flattery gets Thessik talking while friends slip away. A false warning about scouts can divert the guild (DC 12 Deception). A plausible offer to leave quietly before Drazhul lands can win a withdrawal (DC 13 Persuasion or Intimidation). Mocking the wing risks a fight.
 
-***If they attack.*** Roll Initiative. Use p. 15 for the operative and kobold and p. 16 for Thessik. Sound the roar after one round. Allow a rescue or early defeat to change what follows.
+***If they attack.*** Roll Initiative. Use p. 15 for the operative and kobold and p. 16 for Thessik. Sound the roar after one round. Keep Initiative and track Thessik’s turns across the interruption. Allow a rescue or early defeat to change what follows.
 
 \column
 
@@ -428,7 +448,7 @@ Before the roar, Thessik tries to hire independent adventurers. It needs guards 
 
 If the answer is little or nothing, let Thessik savour it. **“Then perhaps we should discuss your future.”**
 
-***The job.*** “Escort tomorrow’s iron cart from the old milepost to the forge. One mile.” Offer **20 gp for the party**, half now and half on returning with the names.
+***The job.*** “Escort tomorrow’s iron cart from the old milepost to the forge. One mile.” Remind the party of the apprentice’s dilemma. Offer **20 gp for the party**, half now and half on returning with the names.
 
 ***The catch.*** Before anyone agrees, Thessik adds, “Stay until the smith takes his orders. I want the name of every customer he agrees to supply.”
 
@@ -456,6 +476,8 @@ Let them hear the catch and answer. Resolve any action they commit to. Then soun
 
 ### The Warning
 
+*Allow 15 minutes for Drazhul and 30 for the aftermath on the terrace.*
+
 Sound the roar after the party responds to Thessik or acts on the terrace. In combat, wait one round. If they’ve left, run the visit offstage.
 
 | Stage | Omen | Effect |
@@ -464,7 +486,7 @@ Sound the roar after the party responds to Thessik or acts on the terrace. In co
 | **2. Panic** | A distant roar vibrates through the pines. | If present, the attendant cries “Drazhul!” Thessik snaps in Draconic, “Who told him?” |
 | **3. Arrival** | Wings beat above the canopy. | Drazhul lands. |
 
-***At the roar.*** If still holding Dain, the operative glances skyward and loosens their grip. Dain can break away on a signal. Ask the players what they do before Drazhul lands.
+***At the roar.*** If still holding Dain, the operative glances skyward and loosens their grip. Ask what the party does before Drazhul lands. On a signal Dain can break away and move up to 30 feet without provoking Opportunity Attacks.
 
 ***If they struck a deal.*** At the roar, Thessik hisses in Common, “You came for the smith. That’s all.” Recruitment ends here.
 
@@ -483,21 +505,21 @@ If the party exposes the deal, Drazhul turns on Thessik. “Still hiring?” Giv
 
 ***If anyone challenges him,*** warn them plainly. This dragon can kill them in a single breath. For hiding and escape, see p. 16.
 
+### Saving Dain
+
+**1. Identify.** The spy described Dain’s face and patched leathers. Honour disguises and movement. If Drazhul can’t recognise or reach him, he demands Dain’s route or the name of whoever received the warning. Skip to the threat.
+
 \column
 
-### Can He Find Dain?
+**2. Commit.** “There’s my scout.” Drazhul braces against the northwest wall. Lay out a 30-foot Cone toward Dain’s current position (example, p. 25). **Fix its direction now.** Show the sheltered side of the stairhead wall. Warn that even a successful save may be fatal.
 
-The spy described Dain’s face and patched green-grey leathers. Account for disguises and changes of position. If Dain is out of reach or unrecognisable, Drazhul demands his escape route. If the warning is out, he demands the recipient’s name.
-
-***If he can,*** Drazhul draws breath. “There’s my scout.” Indicate the 30-foot Cone from the northwest wall towards Dain’s actual position. Point out the shelter at the east stairhead. Even a successful save could be fatal.
-
-**Pause. Ask each player what they do.** Resolve any attempt to move someone clear before the blast.
+**3. Intervene.** Pause Initiative. Ask each player what they do. For this rescue only, each PC can move up to their Speed or take one action to help someone escape. An adjacent rescuer can spend that action to move together with Dain up to half the rescuer’s Speed. If he didn’t run at the roar, Dain can run up to 30 feet on a signal. These moves provoke no Opportunity Attacks. Drazhul can’t redirect the blast.
 
 {{note
-##### Poison Breath • Young green dragon
-Anyone outside the Cone or behind Total Cover is safe. For each exposed character, DC 14 Constitution save, 42 (12d6) Poison damage, half on a success.
+##### Poison Breath
+Outside the Cone or behind Total Cover, creatures are safe. Exposed PCs make a DC 14 Constitution save for 42 (12d6) Poison damage, half on a success.
 
-Dain and the operative each die if still exposed. The attendant ducks behind masonry if able. Thessik is immune and the pin does it no harm.
+Dain and the operative die if still exposed. The attendant dives for shelter if able. Thessik is immune.
 }}
 
 ### The Threat
@@ -508,11 +530,11 @@ Drazhul replies in Common, “Then prove I was right to spare you.”
 
 Drazhul releases Thessik and flies off. Omit any part that no longer fits.
 
-***Why he leaves.*** Drazhul assumes only Dain can warn the Church. He wants to be gone and takes Thessik at its word.
+***Why he leaves.*** Drazhul wants his visit kept quiet. If Dain escaped, he leaves the pursuit to Thessik or any surviving agents.
 
-**After the threat.** Thessik lets discreet recruits go. A chance to blame the guild can buy safe passage. Otherwise it may bargain, retreat or fight. A surviving interrogator flees through the yard, taking the tally if it’s still there.
+**After the threat.** If present, Thessik attacks witnesses unless discreet recruits honour their deal or someone offers a credible cover story. Let it bargain if cornered. A surviving interrogator flees with the tally if available. The attendant may flee or yield if Thessik falls.
 
-Use those actually present. Thessik starts with breath unavailable (p. 16). The attendant can flee or surrender if Thessik falls. Record who escaped and what Drazhul witnessed.
+Resume Initiative where it stopped or roll if a fight begins. Keep Thessik’s wounds and breath state (p. 16). Record who escaped and what Drazhul saw.
 
 {{pageNumber,auto}}
 {{footnote THE OLD ROAD TO LARKESH | ACT III | DRAZHUL}}
@@ -522,6 +544,8 @@ Use those actually present. Thessik starts with breath unavailable (p. 16). The 
 # Back to Bramble Hollow
 
 ### Who Comes Home?
+
+*Leave 15 minutes for the return and level 2.*
 
 Resolve each rescue independently. Give the party a moment with the people who were waiting.
 
@@ -563,7 +587,7 @@ If the characters took the job, ask what they promised and whether Halden can re
 |:-------|:-------|
 | Bramble Hollow | Warm lodging and travel rations; grateful locals may pool up to 30 gp if the party helps |
 | Halden, if rescued | Free weapon/armor repair and a future contact |
-| Abandoned camp | One Potion of Healing, spare rope, 5 sp; optional second potion as described in Act II |
+| Old Road | One Potion of Healing on the road or at camp. The cache also holds rope and 5 sp. See p. 5. |
 | Tower salvage | Up to 35 gp in guild silver (less wages paid) and usable camping gear; optional Church reward of 50 gp for the warning |
 
 Count the 10 gp advance and any 10 gp balance against the same 35 gp. See p. 17 for optional adjustments.
@@ -644,68 +668,61 @@ The 2024 Dungeon Master's Guide uses Greyhawk's 576 CY starting point. Earlier G
 
 \page
 
-# Session Plans
+# Running the Adventure
 
 {{wide
-| Format | Session Plan | Natural Stopping Point |
-|:-------|:-------------|:-----------------------|
-| One long session | Village → road → tower → rescue → aftermath | Take a substantial break before the tower |
-| Two shorter sessions | 1: village, road and camp; 2: tower, rescue, aftermath | At the camp or tower approach |
+**Four hours with prepared level 1 characters.** The core takes about 3½ hours. Keep 30 minutes free for a break, rules questions and unexpected plans. Add either extension if you have time.
+
+| Scene | Page | Minutes | What to bring into play |
+|:---|:---:|:---:|:---|
+| Introductions | 13 | 10 | Why are you travelling together? |
+| Breakfast at the inn | 4 | 20 | Two missing men and tomorrow’s iron cart |
+| A Contested Road | 5 | 40 | Roll Initiative, protect the merchant, find the receipt |
+| Recovery and travel | 5 | 10 | Offer a potion and a Short Rest |
+| Scout the yard | 6 | 15 | Compare the gate and north breach |
+| Infiltration and rescue | 6–7 | 35 | Find Halden and decide whether to go upstairs |
+| Thessik’s offer | 8 | 20 | Hear the price and make a choice |
+| Drazhul arrives | 9 | 15 | Fix the Cone and let everyone respond |
+| Confrontation or escape | 9 | 30 | Resolve Thessik’s response |
+| Homecoming | 10 | 15 | Return to the forge and award level 2 |
 }}
 
-### Pacing Notes
+### If You Have More Time
 
-| Act | Minutes | Notes |
-|:----|:-----------:|:------|
-| Village | 45–60 | Establish stakes, witnesses, and trail |
-| Road | 45–60 | Displaced bandits, abandoned camp, optional recovery |
-| Tower | 90–120 | Scouting, rescue, dragon arrival, final encounter or escape |
-| Aftermath | 15–30 | Return home, Dain's warning, level 2 |
-| **Total** | **195–270** | **5–6 hr** including orientation and breaks |
+***The Cold Forge (+15–25 minutes).*** If the party wants to know who would suffer under the collectors’ deal, let the apprentice show them the orders. Bring one customer’s name back when Thessik asks for the list.
 
-### Running in One or Two Sessions
+***The Abandoned Camp (+25–35 minutes).*** If the party likes exploring, have the merchant point out the trail. Move the roadside recovery to the camp. If the players find the trail on their own, follow their lead.
 
-**One long session.** Allow 5–6 hours including breaks, with character creation handled separately. Compress redundant travel and conversations, but preserve earned information, captive interactions, and rescue decisions.
+### Watch the Clock
 
-**Two shorter sessions.** Plan 2–3 hours each. Session one establishes the stakes and resolves the road encounter and camp; session two focuses on Larkesh, rescue and confrontation or escape. Pause after the road encounter or at the camp if time runs short.
+**Just over two hours left.** Aim to have the tower in sight. If running late, reveal both entrances at once and let the party choose. Have Halden whisper as they pass his wall.
 
-### Between Sessions
+**Eighty minutes left.** Aim to reach the stairhead. Give the party time to answer Thessik, act on the warning and deal with the consequences.
 
-Record only what you need to resume: the party's location, what it knows versus suspects, promises made, current resources/conditions, and the players' plan. A scheduling pause grants no rest, restored resources, or level. Ask each player for one remembered detail before resuming.
+**Fifteen minutes left.** Ask who’s going home and what the party will tell the apprentice.
 
 \column
 
+### Running the Fights
+
+For four or five beginners, use the printed numbers. The road robbery and the combined yard and storeroom each total 75 XP. When the alarm sounds, add defenders as they arrive.
+
+The terrace is the dangerous encounter. Check who is still there. The operative and attendant are worth 25 XP each. Injured Thessik has no assigned CR. Run Drazhul as a brief hazard (p. 9). He leaves after the threat.
+
 ### Scaling the Adventure
 
-| Party Size | Adjustments |
-|:-----------|:------------|
-| **3 players** | Use two displaced bandits and start the injured wyrmling at 15 HP. The attendant can flee when the overseer lands. |
-| **6+ players** | Use up to four displaced bandits and start the injured wyrmling at 24 HP. |
+| Party | Adjustments |
+|:---|:---|
+| 3 players | Two bandits. Start Thessik at 18 HP. The attendant flees when Drazhul lands. |
+| 6+ players | Up to four bandits. Start Thessik at 30 HP. |
 
-### Where to Pause
-
-Stop between scenes or after immediate consequences. Keep committed player interventions and the immediate response to the young dragon’s arrival uninterrupted if he appears.
-
-At the tower approach, this optional image can mark a break:
-
-{{descriptive
-##### Read Aloud
-Beyond the trees, a broken tower rises against the sky. The Old Road leads toward its darkened walls.
-
-Somewhere inside are the people you came to find.
+{{note
+##### If You Need to Stop
+Pause at the camp or at the first sight of the tower. Record the party’s promises, injuries and resources. A break at the table grants no in-game rest.
 }}
 
-### Notes for Next Time
-
-- Who left the tower with the party? Who saw them leave?
-- Who has the tally, Dain’s dispatch and the receipt?
-- Did the party accept the job or take an advance?
-- What did Drazhul see? What happened after he left?
-
-Keep player knowledge separate from the DM background on p. 3.
-
 {{pageNumber,auto}}
-{{footnote THE OLD ROAD TO LARKESH | SESSION PLANS}}
+{{footnote THE OLD ROAD TO LARKESH | RUNNING THE ADVENTURE}}
 
 \page
 
@@ -721,7 +738,8 @@ Before play, discuss coercion, frightened captives, dragon intimidation and poss
 
 ### Prepare the Characters
 
-Have characters ready before the main session if possible. Explain that talking, exploring, helping, hiding, and withdrawing can all be useful. Introduce rules when a choice calls for them.
+Bring prepared level 1 characters. Explain that talking, exploring, helping, hiding, and withdrawing can all be useful. Introduce rules when a choice calls for them.
+
 ### When to Ask for a Roll
 
 At the inn, give directions. At the camp, a player who searches under the shelter finds the cache. Use the printed DC when the party searches more generally. Say what’s at stake before rolling.
@@ -751,7 +769,7 @@ Summarize what the party knows, the immediate problem, and the surroundings. The
 
 ### Introducing Danger
 
-Point out the loose stone, the guard’s line of sight or the available cover as soon as the characters can see it. Before the breath on p. 9, ask each player to show where they’re standing. Let them change that position through play.
+Point out the loose stone, the guard’s line of sight or the available cover as soon as the characters can see it. When Drazhul commits to his breath (p. 9), show the danger on the map. Give each player the promised chance to move or help.
 
 {{pageNumber,auto}}
 {{footnote THE OLD ROAD TO LARKESH | FIRST SESSION}}
@@ -861,7 +879,7 @@ ___
 ***Light Crossbow.*** *Ranged Attack Roll:* +3, range 80/320 ft. *Hit:* 5 (1d8 + 1) Piercing damage.
 }}
 
-*For displaced bandits, omit Stealth proficiency. They want payment. Guild operatives prefer cover and take useful witnesses alive.*
+*For displaced bandits, omit Stealth proficiency. They want their old toll and mistake the party for rival guards. Guild operatives prefer cover and take useful witnesses alive.*
 
 {{monster,frame
 ## Road Merchant
@@ -938,7 +956,7 @@ The captain’s spear grounded Thessik yesterday. Use the profile below while th
 *Medium Dragon (Chromatic), Lawful Evil*
 ___
 **Armor Class** :: 17
-**Hit Points** :: 19 (injured; max 38)
+**Hit Points** :: 24 (injured, max 38)
 **Speed** :: 30 ft., Swim 30 ft. *(cannot fly)*
 **Initiative** :: +3 (13)
 ___
@@ -958,7 +976,7 @@ ___
 ***Ragged Breath.*** Poison Breath starts unavailable. Thessik coughs on its first turn. First roll to recharge at the start of its second turn. After using Poison Breath, Thessik coughs on its next turn and skips that turn’s recharge roll. It can still use Rend while coughing.
 
 ### Actions
-***Rend.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 7 (1d10 + 2) Slashing damage plus 3 (1d6) Poison damage.
+***Rend.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 5 (1d6 + 2) Slashing damage plus 2 (1d4) Poison damage.
 
 ***Poison Breath (Recharge 5–6, Modified).*** *Constitution Saving Throw:* DC 11, each creature in a 15-foot Cone. *Failure:* 10 (3d6) Poison damage. *Success:* Half damage.
 }}
@@ -983,7 +1001,7 @@ The wyrmling is proud and hurt. After the overseer leaves, it wants to preserve 
 
 ## Drazhul (Young Green Dragon)
 
-Avoid combat. The pin causes no injury. **Poison Breath** (Recharge 5–6) fills a 30-foot Cone. DC 14 Constitution save, 42 (12d6) Poison damage on a failure or half on a success. Show the danger before anyone commits.
+Avoid combat. The pin causes no injury. **Poison Breath** (Recharge 5–6) fills a 30-foot Cone. DC 14 Constitution save, 42 (12d6) Poison damage on a failure or half on a success. Fix the Cone before anyone moves to escape it (p. 9).
 
 | Action | Suggested Check | Notes |
 |:--------------|:---------------:|:------|
@@ -1108,13 +1126,13 @@ Original adventure text, characters (Halden, Dain Harrow, Thessik, Drazhul, and 
 
 ### Setting the Scene
 
-The party approaches from the left. Place the merchant and mule near the middle of the road. One bandit confronts the merchant while the other two watch opposite approaches.
+Start the party at the left bend, about 30 feet from the merchant and mule in the middle of the road. One bandit holds the merchant, one cuts the straps and the lookout aims a crossbow at the party. Roll Initiative.
 
 \column
 
 ### Around the Road
 
-The rocks and fallen log offer cover. Characters can skirt the confrontation through the trees. The narrow trail at the lower right leads to the abandoned camp.
+The rocks and fallen log offer cover. The merchant can crawl behind a rock. Characters can circle through the trees to intercept a fleeing robber. The narrow trail at the lower right leads to the abandoned camp.
 
 {{pageNumber,auto}}
 {{footnote APPENDIX E | ENCOUNTER MAPS}}
@@ -1126,7 +1144,7 @@ The rocks and fallen log offer cover. Characters can skirt the confrontation thr
 {{wide
 ![The Abandoned Camp](https://raw.githubusercontent.com/jsvd/dnd_adventures/main/images/abandoned_camp.png){width:100%}
 
-*1 square = 5 feet • 80 × 60 feet • Act II, page 5*
+*1 square = 5 feet • 80 × 60 feet • Optional encounter • Act II, page 5*
 }}
 
 ### Entering the Clearing
@@ -1137,7 +1155,7 @@ The trail enters from the northwest. The snare crosses it where the path narrows
 
 ### Searching the Camp
 
-The bloodied spearhead lies among the splinters west of the firepit. The supply cache is under the torn shelter on the east side. See page 5 for discoveries and checks.
+The bloodied spearhead lies among the splinters west of the firepit. The cache is under the torn shelter to the east. Omit the potion if the party received it on the road. See page 5 for discoveries and checks.
 
 {{pageNumber,auto}}
 {{footnote APPENDIX E | ENCOUNTER MAPS}}
@@ -1202,7 +1220,7 @@ The eastern stairs descend 15 feet to the storeroom. The opening drops the same 
 {{wide
 ![The Broken Terrace DM diagram](https://raw.githubusercontent.com/jsvd/dnd_adventures/main/images/terrace_dm.png){width:88%,display:block,margin:auto}
 
-**For the DM.** The arrow shows one escape from the illustrated Cone. If Dain moves before Drazhul takes aim, use Dain’s actual position and check whether Drazhul can still identify him. Show the Cone and pause for the players to respond before resolving the breath (p. 9).
+**For the DM.** If Dain moves at the roar, aim at his new position only if Drazhul can still identify and reach him. Once you show the Cone, its aim is fixed. The arrow shows a 20-foot escape after commitment if Dain is still at B3 and can move. Resolve each player’s intervention before the blast (p. 9).
 }}
 
 {{pageNumber,auto}}
@@ -1220,17 +1238,17 @@ People have been disappearing along the edges of the eastern Fellreev. The old a
 
 In Bramble Hollow, a blacksmith has vanished after refusing a troubling offer. A seasoned scout investigating the changes has failed to return from the forest. His last destination was the ruined Tower of Larkesh.
 
-Beyond the village, desperate bandits and the remains of an abandoned camp hint at something more dangerous than ordinary robbery.
+Beyond the village, a merchant is being robbed on a road he’s already paid to travel safely.
 
-**The Old Road to Larkesh** is a one- or two-session Greyhawk introductory adventure for 4–5 level 1 characters using the 2024 D&D rules. Built for new players and Dungeon Masters, it rewards investigation, exploration, ingenuity and compassion—and opens the road to a wider Fellreev campaign.
+**The Old Road to Larkesh** is a four-hour Greyhawk adventure for four to five level 1 characters using the 2024 D&D rules. Investigate the forge or explore an abandoned camp to extend play. Characters reach level 2 at the end, ready to take the road to Rookroost.
 
 What has changed along the Old Road, and what will you find at Larkesh?
 
 ___
 
-**A Greyhawk adventure for levels 1–2**
+**A Greyhawk adventure for level 1**
 :
-**1–2 sessions (5–6 hours with breaks)**
+**Four hours with prepared characters**
 :
 **Designed for new players and new DMs**
 

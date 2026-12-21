@@ -8,6 +8,30 @@
   box-shadow: none;
   filter: drop-shadow(2px 4px 6px #888);
 }
+.page:not(:has(.frontCover)) .footnote {
+  width: 70%;
+  color: #806334;
+}
+
+.page:has(.backCover) img[alt="The Old Road"] {
+  right: 0;
+  width: 62%;
+  object-fit: cover;
+  object-position: 55% center;
+}
+
+.page:has(.backCover) p {
+  line-height: 1.24;
+  margin-bottom: .6em;
+}
+
+.page .handout {
+  width: 87%;
+  margin: 0 auto 2em;
+  padding: 1em 1.5em;
+  font-size: 1.12em;
+  line-height: 1.35;
+}
 </style>
 
 {{frontCover}}
@@ -194,7 +218,7 @@ Offer directions, water and a request to look for Halden and Dain. The apprentic
 
 # Act II: The Old Road
 
-### A Contested Road · Social or Combat
+### A Contested Road
 
 On the way to Larkesh, the party finds three displaced bandits confronting a merchant. The merchant paid the new Rookroost group for this journey. The bandits formerly collected protection money on this stretch; forced out, they now demand payment from passing travellers. They are desperate and aggressive, not servants of Larkesh.
 
@@ -221,7 +245,7 @@ Describe intentions before initiative. Make surrender and retreat credible; don'
 
 \column
 
-### The Abandoned Camp · Exploration & Recovery
+### The Abandoned Camp
 
 A short side trail leads to a former bandit camp among the trees. The wyrmling drove the occupants out yesterday after they resumed collecting along the road. Their captain tore its wing during the raid, and the wyrmling made its way back to Larkesh on foot.
 
@@ -258,7 +282,7 @@ If they find the spearhead, ask what they think happened to the attacker. The ma
 Through the wet pines, a squat stone watchtower rises behind a crumbling perimeter wall. A canvas lean-to shelters stacked crates in the yard, where a hooded guard tends a low brazier. From the tower's jagged upper window drifts a thin ribbon of acrid green smoke, followed by a harsh, rasping cough and the frantic chittering of small voices.
 }}
 
-### Approaches & Entry · Exploration
+### Approaching the Tower
 
 Let the party scout the perimeter before committing.
 
@@ -621,13 +645,13 @@ The 2024 Dungeon Master's Guide uses Greyhawk's 576 CY starting point. Earlier G
 
 ### Pacing Notes
 
-| Act | Target Time | Notes |
+| Act | Minutes | Notes |
 |:----|:-----------:|:------|
-| Act I: Bramble Hollow | 45–60 min | Establish stakes, witnesses, and trail |
-| Act II: The Old Road | 45–60 min | Displaced bandits, abandoned camp, optional recovery |
-| Act III: Tower of Larkesh | 90–120 min | Scouting, rescue, dragon arrival, final encounter or escape |
-| Aftermath | 15–30 min | Return home, Dain's warning, level 2 |
-| **Total** | **3¼–4½ hr** | **5–6 hr** including orientation and breaks |
+| Village | 45–60 | Establish stakes, witnesses, and trail |
+| Road | 45–60 | Displaced bandits, abandoned camp, optional recovery |
+| Tower | 90–120 | Scouting, rescue, dragon arrival, final encounter or escape |
+| Aftermath | 15–30 | Return home, Dain's warning, level 2 |
+| **Total** | **195–270** | **5–6 hr** including orientation and breaks |
 
 ### Running in One or Two Sessions
 
@@ -803,8 +827,6 @@ Point out the loose stone, the guard’s line of sight or the available cover as
 
 # Appendix B: Monsters
 
-Use these 2024-formatted stat blocks for encounters on the Old Road and at the Tower of Larkesh.
-
 {{monster,frame
 ## Guild Operative
 *Medium or Small Humanoid, Lawful Evil*
@@ -829,9 +851,7 @@ ___
 ***Light Crossbow.*** *Ranged Attack Roll:* +3, range 80/320 ft. *Hit:* 5 (1d8 + 1) Piercing damage.
 }}
 
-*Adapted from the 2024 **Bandit** with Stealth proficiency. Operatives prefer cover and taking useful witnesses alive. For the displaced bandits on the road, use this same combat profile (omit Stealth proficiency); they are rivals, not guild agents, and fight for payment rather than the cell.*
-
-:
+*For displaced bandits, omit Stealth proficiency. They want payment. Guild operatives prefer cover and take useful witnesses alive.*
 
 {{monster,frame
 ## Road Merchant
@@ -854,7 +874,7 @@ ___
 ***Club.*** *Melee Attack Roll:* +2, reach 5 ft. *Hit:* 2 (1d4) Bludgeoning damage.
 }}
 
-*Uses the 2024 **Commoner**. Seeks cover or retreats when blades are drawn; not an enemy in the road encounter.*
+*The merchant seeks cover or flees when blades are drawn.*
 
 \column
 
@@ -969,7 +989,7 @@ Avoid combat. The pin causes no injury. **Poison Breath** (Recharge 5–6) fills
 
 # Appendix C: Layout & Evidence
 
-## Tower of Larkesh Layout
+## Tower Layout
 
 A **25 ft. × 25 ft. tower** sits inside a mossy, 6-foot-high perimeter wall enclosing a muddy yard roughly **60 feet wide by 50 feet deep**. The ground floor opens onto the yard to the south. The east stairs rise 15 feet to the roofless terrace.
 
@@ -1009,17 +1029,17 @@ For wealthier campaigns, double the coin totals or tuck a *Potion of Healing* in
 
 # Printable Handouts
 
-{{descriptive
+{{wide,descriptive,handout
 ##### Handout 1: A Merchant's Protection Receipt (Act II)
 **Road account — Rookroost**
+
 Payment received for passage on the Old Road.
 No payment to competing collectors will be recognised.
 Keep this receipt for the next escort.
 }}
 
-:
 
-{{descriptive
+{{wide,descriptive,handout
 ##### Handout 2: Coded Tally Sheet (Act III)
 
 | Item | Reported to Perch | Actual Stock |
@@ -1031,12 +1051,13 @@ Keep this receipt for the next escort.
 *Margin note:* "Rookroost account: keep the extra receipts off the Perch tally."
 }}
 
-\column
-
-{{descriptive
+{{wide,descriptive,handout
 ##### Handout 3: Dain's Sealed Dispatch (Act III)
 “To our friend at the Wayfarer’s Shrine in Rookroost—
-Old protection agreements are failing. Some caravans pass safely while others vanish. A smith has disappeared after refusing exclusive service. A new group is expanding along the Old Road; I am following its trail toward Larkesh. —D.H.”
+
+Old protection agreements are failing. Some caravans pass safely while others vanish. A smith has disappeared after refusing exclusive service. A new group is expanding along the Old Road; I am following its trail toward Larkesh.
+
+—D.H.”
 }}
 
 {{pageNumber,auto}}
@@ -1066,6 +1087,8 @@ Original adventure text, characters (Halden, Dain Harrow, Thessik, Drazhul, and 
 \page
 
 {{backCover}}
+
+![The Old Road](https://raw.githubusercontent.com/jsvd/dnd_adventures/main/images/old_road_to_larkesh_cover.png)
 
 # The Old Road to Larkesh
 

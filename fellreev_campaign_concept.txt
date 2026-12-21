@@ -84,7 +84,8 @@ scout of roughly level 2–3 ranger/rogue competence, to assess the situation
 and report, not to fight the local antagonists.
 
 Dain uses Bramble Hollow as a base for his investigation of the roads and
-Halden's disappearance. Before his last departure, he tells the innkeeper
+Halden's disappearance. A carter saw the new collectors unloading supplies
+at Larkesh. Before following that lead, Dain tells the innkeeper
 he is heading toward Larkesh and gives an expected return time. The
 innkeeper gives the party the lead freely.
 
@@ -93,7 +94,9 @@ wyrmling attacked a bandit camp after the rival gang resumed collecting
 payments. This was one of several times the wyrmling acted as muscle for
 the lieutenant. A veteran bandit captain tore its wing with a spear, and
 the grounded wyrmling made its way back to Larkesh. Yesterday evening Dain
-saw the cell sheltering it and was captured. The kobold spy sent word to
+recognised a collector he had seen working for Rookroost’s Thieves’ Guild.
+He saw the collector pay Thessik a share of the tolls and heard him cite
+the lieutenant’s promise. The crew caught Dain on his way out. The spy sent word to
 the young dragon that night. Dain is overdue when the party arrives today.
 
 The adventurers are travelling toward Rookroost seeking opportunity. They
@@ -142,7 +145,8 @@ encounters are superseded, not constraints on the new adventure.
 The kobold spy reports through forest watchers to the young green dragon.
 Earlier patrols could pass for reconnaissance. Now a wounded wyrmling is
 sheltering with armed collectors and holding a Church scout who saw them
-together. The spy describes Dain and reports the raid and the injury.
+together. The kobold spy describes Dain’s face and patched green-grey
+leathers and reports the raid and the injury.
 The overseer acts on its own authority. It wants to silence the scout,
 discipline the wyrmling and get back to its own affairs. Vyrathis stays
 offstage. No orders or prior knowledge from him are required.
@@ -186,10 +190,12 @@ Default climax, subject to player actions:
   started a war over it. You will explain this to Vyrathis yourself.”
   Mention Vyrathis only here. Give no title, species or relationship.
   If nobody hears the exchange, let the clue go.
-- The overseer recognises Dain from the spy's description. Show the path
-  of the young dragon's breath and give the players time to act. Dain
-  and the operative die if still exposed. The attendant takes cover.
-  The wyrmling is immune to poison.
+- Use the spy's description to decide whether Drazhul recognises Dain.
+  Respect a disguise or escape. Show the Cone towards Dain's current
+  position and allow intervention. Resolve each target separately.
+  Dain and the operative each die if still exposed. The attendant takes
+  cover if able. Thessik is immune to poison. A surviving interrogator
+  flees through the yard with the tally if it is still there.
 - Recruitment ends at the roar. If the party agreed, Thessik urges them
   to conceal the bargain. Drazhul would see hiring more guards as further
   disobedience. If the party exposes the offer, give them a chance to
@@ -230,8 +236,9 @@ witnessed before leaving, separately from what happened afterwards.
 - Exact local distances and the spy's relay logistics. Check the keyed
   two-floor layout against the next map and preview Homebrewery page fit.
 - Final encounter tuning. The grounded wyrmling starts with 19 HP, one
-  Rend per action and weakened breath that begins unavailable. One
-  terrace attendant is the default ally. Playtest with the actual party.
+  Rend per action and weakened breath that begins unavailable. First roll
+  to recharge on turn two. Skip the roll on the turn after each use.
+  CR remains unassigned. One attendant is the default ally. Playtest with the actual party.
 
 8. POSSIBLE CAMPAIGN DEVELOPMENT (NOT A SCRIPT)
 

@@ -109,15 +109,15 @@ Begin with a community facing an uncertain future. Reveal the wider operation th
 
 Vyrathis, an adult green dragon, has lived deep in the Fellreev for centuries. News of Iuz's release in 570 CY reached him gradually. Around 574–575 CY, he began cultivating discreet regional influence to protect his independence. The political fragmentation of the Bandit Kingdoms conceals his activities.
 
-In 575 CY he sent a wyrmling to the eastern forest edge to observe routes and factions, cultivate contacts and establish a concealed foothold. It was to avoid exposing him, disrupting trade unnecessarily or making promises in his name.
+In 575 CY he sent Thessik, a green dragon wyrmling, to the eastern forest edge to observe routes and factions, cultivate contacts and establish a concealed foothold. It was to avoid exposing him, disrupting trade unnecessarily or making promises in his name.
 
 Instead, it secretly allied with an ambitious lieutenant of Rookroost's Thieves' Guild. The lieutenant seeks a commercial monopoly and eventual territorial power; the wyrmling wants its own domain, tribute and servants. Both exploit resources entrusted to them while concealing the extent of their enterprise. Their expansion has displaced rival bandits and upset protection agreements. The deaths and disappearances are consequences of this upheaval, not a single organized abduction program. Larkesh is simply their useful secluded base.
 
 ### The Dragons
 
-**The wyrmling.** It uses Vyrathis's assignment to build an independent power base. It has enforced the guild cell's protection racket several times. Yesterday a bandit captain tore its wing with a spear when it attacked a rival camp. The grounded wyrmling keeps Dain alive to learn who sent him and what he has reported.
+**Thessik, the wyrmling.** It uses Vyrathis's assignment to build an independent power base. It has enforced the guild cell's protection racket several times. Yesterday a bandit captain tore its wing with a spear when it attacked a rival camp. The grounded wyrmling keeps Dain alive to learn who sent him and what he has reported.
 
-**The overseer.** A young green dragon has standing authority to discipline the wyrmling. Its kobold spy reported the raid, the injury and the capture of a Church scout. The overseer comes on its own initiative to silence Dain and put the wyrmling back in line.
+**Drazhul, the overseer.** This young green dragon has standing authority to discipline the wyrmling. Its kobold spy reported the raid, the injury and the capture of a Church scout. The overseer comes on its own initiative to silence Dain and put the wyrmling back in line.
 
 ### The Warning
 
@@ -135,9 +135,9 @@ These characters drive the local investigation and rescue.
 | Smith's Apprentice | Witnessed the dispute; fears Halden was coerced |
 | Innkeeper | Knows Dain's investigation and last destination |
 | Dain Harrow | Independent scout who uncovered the alliance and was taken captive |
-| Green Dragon Wyrmling | Wounded agent secretly allied with the guild cell |
+| Thessik (wyrmling) | Wounded agent secretly allied with the guild cell |
 | Kobold Attendants | Four attending the wyrmling, one spying for the overseer |
-| Young Green Dragon | Impatient overseer acting on the spy’s report |
+| Drazhul (young green dragon) | Impatient overseer acting on the spy’s report |
 | Guild Cell | Local operatives running the supply depot and detention site |
 
 ### Portraying the Captives
@@ -295,8 +295,8 @@ Let the party scout the perimeter before committing.
 |:---------|:-----:|:--:|:---------|
 | Guild Operative | 2 | 1/8 | One in Area 1, one in Area 4 |
 | Kobold Attendant | 4 | 1/8 | Two in Area 3, one in Area 4, spy outside the yard |
-| Injured Green Dragon Wyrmling | 1 | 2* | Area 4 (Upper Ruin) |
-| Young Green Dragon | 1 | 8 | Overseer arriving during the terrace scene. Avoid combat. |
+| Thessik (Injured Wyrmling) | 1 | 2* | Area 4 (Upper Ruin) |
+| Drazhul (Young Green Dragon) | 1 | 8 | Overseer arriving during the terrace scene. Avoid combat. |
 
 *\*Modified for injury; see **Appendix B** for full stat blocks and **Appendix C** for sightlines and layout.*
 
@@ -337,18 +337,18 @@ Use the first two omens as the party explores. When they find the wyrmling, let 
 | Stage | Omen | Effect |
 |:------|:-----|:-------|
 | **1. Silence** | Birds fall silent. A winged shadow crosses the clouds. | The spy looks expectant. |
-| **2. Panic** | A distant roar vibrates through the pines. | The wyrmling orders its servants to conceal the mess. |
+| **2. Panic** | A distant roar vibrates through the pines. | The attendant cries “Drazhul!” Thessik snaps in Draconic, “Who told him?” |
 | **3. Arrival** | Wings beat above the canopy. | The young dragon grips the northwest wall. |
 
 \column
 
-### The Overseer's Rebuke
+### Drazhul's Rebuke
 
 {{descriptive
 ##### Read Aloud — Stage 3: The Young Dragon
 Green wings sweep the rain sideways. A dragon several times the wyrmling’s size seizes the wall and pins the smaller creature under one claw. It speaks in Common.
 
-“You were sent to watch a road. You started a war over it. You will explain this to Vyrathis yourself.”
+“Thessik. You were sent to watch a road. You started a war over it. You will explain this to Vyrathis yourself.”
 }}
 
 The overseer recognises Dain from the spy’s description. “There’s my scout.” It draws breath. Show the danger along the west edge and the shelter behind the east stairhead. Pause for the party to act (page 9).
@@ -436,7 +436,7 @@ Award **level 2** after the rescue adventure concludes, regardless of which adve
 
 # Climax and Aftermath
 
-### The Overseer's Mistake
+### Drazhul's Mistake
 
 The young dragon thinks only Dain can warn the Church. It knows nothing of his conversation with Halden. Eager to leave, it accepts the wyrmling’s boast despite the torn wing. If Halden is already on his way home, the warning has escaped.
 
@@ -490,7 +490,7 @@ The Old Road to Larkesh opens a potential level 1–12 Greyhawk campaign in 576 
 
 ### What the Antagonists Want
 
-Vyrathis seeks covert influence to protect his independence from Iuz. The young green dragon oversees the wyrmling on his behalf and can intervene without consulting him. Leave the dragons’ kinship and reasons for serving open.
+Vyrathis seeks covert influence to protect his independence from Iuz. Drazhul oversees Thessik on his behalf and can intervene without consulting him. Leave the dragons’ kinship and reasons for serving open.
 
 The ambitious Rookroost guild lieutenant and the wyrmling each seek independent power through their shared enterprise. The lieutenant wants control of commerce and eventually territory; the wyrmling wants a domain, tribute and servants. Neither has permission for the full extent of the arrangement.
 
@@ -531,7 +531,7 @@ These phases are possibilities, not required chapters. The party may expose the 
 
 ### Open Design Decisions
 
-Name the overseer and wyrmling, the lieutenant and the Church contact. Decide whether the overseer returns. Guild leadership, Greenkeep and Vyrathis’s next moves remain open. See **fellreev_campaign_concept.txt**.
+Name the lieutenant and the Church contact. Decide whether the overseer returns. Guild leadership, Greenkeep and Vyrathis’s next moves remain open. See **fellreev_campaign_concept.txt**.
 
 {{note
 ##### Source and Scope
@@ -638,8 +638,8 @@ Summarize what the party knows, the immediate problem, and the surroundings. The
 
 :
 
-## The Green Dragon Wyrmling
-*Injured Commander of Larkesh*
+## Thessik
+*Green Dragon Wyrmling, Injured Commander of Larkesh*
 
 **Appearance:** Roughly the size of a warhorse, with sleek emerald scales and a torn wing bandaged where the bandit captain's spear pierced it. Thin green fumes curl from its nostrils when it coughs.
 
@@ -651,8 +651,8 @@ Summarize what the party knows, the immediate problem, and the surroundings. The
 
 :
 
-## The Overseer
-*Young Green Dragon*
+## Drazhul
+*Young Green Dragon, Overseer*
 
 **Appearance:** Rain streams from a swept-back crest. Its claws grind grit from the parapet as it leans down to inspect the terrace.
 
@@ -823,7 +823,7 @@ The wyrmling is proud and hurt. After the overseer leaves, it wants to preserve 
 
 :
 
-## Young Green Dragon (Overseer)
+## Drazhul (Young Green Dragon)
 
 Avoid combat. The pin causes no injury. **Poison Breath** (Recharge 5–6) fills a 30-foot Cone. DC 14 Constitution save, 42 (12d6) Poison damage on a failure or half on a success. Show the danger before anyone commits.
 
@@ -929,7 +929,7 @@ SRD 5.2.1 material is licensed under the **Creative Commons Attribution 4.0 Inte
 
 *The Old Road to Larkesh* is **unofficial Fan Content** permitted under the Wizards of the Coast Fan Content Policy. It is not approved or endorsed by Wizards of the Coast. Portions of the materials used—including references to Greyhawk, the Fellreev Forest, Rookroost, Greenkeep, Tenh, Iuz, Fharlanghn, Tiamat, and Rookroost’s Thieves’ Guild—are property of Wizards of the Coast. ©Wizards of the Coast LLC.
 
-Original adventure text, characters (Halden, Dain Harrow, and Vyrathis), locations (Bramble Hollow and the Tower of Larkesh), and encounter design are homebrew creations for personal and community table play.
+Original adventure text, characters (Halden, Dain Harrow, Thessik, Drazhul, and Vyrathis), locations (Bramble Hollow and the Tower of Larkesh), and encounter design are homebrew creations for personal and community table play.
 
 {{pageNumber,auto}}
 {{footnote APPENDIX D | LEGAL}}

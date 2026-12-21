@@ -33,12 +33,13 @@ Vyrathis is the potential principal regional antagonist.
 
 3. SETTLED: THE WYRMLING'S ASSIGNMENT AND THE GUILD CELL
 
-Vyrathis sets regional strategy. A young green dragon has standing
-authority to oversee the wyrmling, enforce orders and respond to threats
-without first consulting Vyrathis. The wyrmling answers to both dragons.
+Vyrathis sets regional strategy. Drazhul, a young green dragon, has
+standing authority to oversee Thessik, the green dragon wyrmling, enforce
+orders and respond to threats without first consulting Vyrathis. Thessik
+answers to both dragons.
 Leave kinship and the reasons for their service open.
 
-In 575 CY Vyrathis assigns the wyrmling to:
+In 575 CY Vyrathis assigns Thessik to:
 - Observe local factions, routes, allegiances and movements.
 - Cultivate contacts and identify organizations that may serve his interests.
 - Establish a concealed lair and limited foothold near the eastern forest edge.
@@ -134,7 +135,7 @@ The local victory does not depend on saving Dain or fighting every foe.
 The former central abduction storyline and its associated characters and
 encounters are superseded, not constraints on the new adventure.
 
-6. SETTLED: THE OVERSEER'S INTERVENTION AT LARKESH
+6. SETTLED: DRAZHUL'S INTERVENTION AT LARKESH
 
 The kobold spy reports through forest watchers to the young green dragon.
 Earlier patrols could pass for reconnaissance. Now a wounded wyrmling is
@@ -159,11 +160,13 @@ Default tower layout and staffing:
   stairhead. Give the party a chance to listen, speak or act.
 
 Default climax, subject to player actions:
-- The young dragon grips the northwest wall and pins the wyrmling
-  without harming it. It rebukes the wyrmling for turning reconnaissance
-  into a turf war. In Common it adds, “You will explain this to Vyrathis
-  yourself.” This is the only spoken mention. Give no title, species or
-  relationship. If nobody hears the exchange, let the clue go.
+- At the approaching roar, the attendant cries “Drazhul!” Thessik asks
+  in Draconic, “Who told him?” Skip this if the speakers are absent.
+- Drazhul grips the northwest wall and pins Thessik without injury.
+  He speaks in Common. “Thessik. You were sent to watch a road. You
+  started a war over it. You will explain this to Vyrathis yourself.”
+  Mention Vyrathis only here. Give no title, species or relationship.
+  If nobody hears the exchange, let the clue go.
 - The overseer recognises Dain from the spy's description. Show the path
   of the young dragon's breath and give the players time to act. Dain
   and the operative die if still exposed. The attendant takes cover.
@@ -184,7 +187,7 @@ witnessed before leaving, separately from what happened afterwards.
 
 7. OPEN / PROVISIONAL IMPLEMENTATION DECISIONS
 
-- Names of the young dragon, wyrmling, guild lieutenant and Church contact.
+- Names of the guild lieutenant and Church contact.
   Operatives represent the lieutenant at Larkesh.
 - The overseer's territory, loyalties and possible return. Did Vyrathis
   suspect misconduct? Does he ever hear of Larkesh, when, from whom and
@@ -209,7 +212,7 @@ witnessed before leaving, separately from what happened afterwards.
 8. POSSIBLE CAMPAIGN DEVELOPMENT (NOT A SCRIPT)
 
 Levels 1–2: Disturbed roads, Halden/Dain and the wyrmling. The party may
-meet the overseer and hear a name whose significance remains unknown.
+meet Drazhul and hear Vyrathis’s name without learning who he is.
 Levels 3–5: Follow the warning to Rookroost and explore guild interests,
 commerce, rival groups and contacts.
 Levels 6–8: Regional powers and settlements respond. Greenkeep can act

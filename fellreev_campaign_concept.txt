@@ -11,10 +11,10 @@ to confront a god or demigod. The world moves independently of the party.
 
 2. SETTLED: VYRATHIS AND THE REGIONAL SITUATION
 
-Vyrathis is an adult green dragon (the existing manuscript makes him about
-350 years old). He has long inhabited the deep Fellreev, rarely showing
-himself. Stories of a dragon need not be unknown; his political activities
-are the secret. He is territorial, patient, manipulative, and distrustful.
+Vyrathis is an adult green dragon about 350 years old. He has long
+inhabited the deep Fellreev, rarely showing himself. Locals may know tales
+of a dragon. His political activities are the secret. He is territorial,
+patient, manipulative and distrustful.
 
 Iuz's release in 570 CY and subsequent growing regional influence threaten
 Vyrathis's independence. News reaches the reclusive dragon gradually; he
@@ -33,9 +33,12 @@ Vyrathis is the potential principal regional antagonist.
 
 3. SETTLED: THE WYRMLING'S ASSIGNMENT AND THE GUILD CELL
 
-The wyrmling is Vyrathis's offspring and subordinate, not a child seeking
-approval. Their disagreement concerns authority, ambition and competence.
-In 575 CY Vyrathis assigns it to:
+Vyrathis sets regional strategy. A young green dragon has standing
+authority to oversee the wyrmling, enforce orders and respond to threats
+without first consulting Vyrathis. The wyrmling answers to both dragons.
+Leave kinship and the reasons for their service open.
+
+In 575 CY Vyrathis assigns the wyrmling to:
 - Observe local factions, routes, allegiances and movements.
 - Cultivate contacts and identify organizations that may serve his interests.
 - Establish a concealed lair and limited foothold near the eastern forest edge.
@@ -43,7 +46,7 @@ It must avoid exposing Vyrathis, unnecessarily disrupting commerce, or
 making commitments on his behalf. It has discretion within those limits.
 
 The wyrmling discovers an ambitious lieutenant of Rookroost's Thieves' Guild
-and conceals the opportunity from Vyrathis. It forms an independent alliance
+and conceals the opportunity from both superiors. It forms an independent alliance
 with the lieutenant's cell. The lieutenant wants commercial dominance and
 eventual territorial influence; the wyrmling wants its own power base,
 tribute, intelligence, servants and domain. Each considers the other an
@@ -87,8 +90,8 @@ wyrmling attacked a bandit camp after the rival gang resumed collecting
 payments. This was one of several times the wyrmling acted as muscle for
 the lieutenant. A veteran bandit captain tore its wing with a spear, and
 the grounded wyrmling made its way back to Larkesh. Yesterday evening Dain
-saw the cell sheltering it and was captured. The kobold spy sent word that
-night. When the party reaches Bramble Hollow today, Dain is overdue.
+saw the cell sheltering it and was captured. The kobold spy sent word to
+the young dragon that night. Dain is overdue when the party arrives today.
 
 The adventurers are travelling toward Rookroost seeking opportunity. They
 are not initially commissioned by the Church. They stop in Bramble Hollow,
@@ -126,21 +129,24 @@ saw their captain spear a wing and can share that detail. The bloodied
 spearhead and the fresh damage corroborate the account. The route to Larkesh is not dependent on these encounters.
 Act III: Larkesh. Reveal the draconic alliance, recover the blacksmith and
 scout if possible, discover the link to Rookroost's guild, experience the
-adult's visit if present, and confront or otherwise disrupt the operation.
+young dragon's visit if present, and confront or disrupt the operation.
 The local victory does not depend on saving Dain or fighting every foe.
 The former central abduction storyline and its associated characters and
 encounters are superseded, not constraints on the new adventure.
 
-6. SETTLED: VYRATHIS'S TRIGGER AND INTENDED CLIMAX
+6. SETTLED: THE OVERSEER'S INTERVENTION AT LARKESH
 
-The kobold spy relays word of the camp raid, the injury and the scout's
-capture through Vyrathis's forest watchers. The raid exposed the wyrmling's
-unauthorized enterprise, and Dain can report the alliance to the Church.
-Vyrathis comes to contain the exposure and reassert his authority.
+The kobold spy reports through forest watchers to the young green dragon.
+Earlier patrols could pass for reconnaissance. Now a wounded wyrmling is
+sheltering with armed collectors and holding a Church scout who saw them
+together. The spy describes Dain and reports the raid and the injury.
+The overseer acts on its own authority. It wants to silence the scout,
+discipline the wyrmling and get back to its own affairs. Vyrathis stays
+offstage. No orders or prior knowledge from him are required.
 
-Vyrathis arrives shortly after the party first finds the injured wyrmling,
+The overseer arrives shortly after the party finds the injured wyrmling,
 whether or not they took a Short Rest. If they bypass the terrace and
-leave, his visit can happen offstage.
+leave, the visit can happen offstage.
 
 Default tower layout and staffing:
 - Halden is in the southwest ground-floor cell. From the screened west
@@ -153,30 +159,36 @@ Default tower layout and staffing:
   stairhead. Give the party a chance to listen, speak or act.
 
 Default climax, subject to player actions:
-- Vyrathis braces on the northwest outer wall and pins the wyrmling
-  without harming it. He identifies Dain from the spy's description and
-  gives the adventurers little attention.
-- Signal the direction of his breath and give the players time to act.
-  If they stay in its path, Dain and the nearby operative die. The
-  attendant takes cover. The wyrmling is immune to poison.
-- Vyrathis orders his offspring to finish the intruders, releases it and
-  flies away. The intended fight is the wounded wyrmling and the one
-  terrace attendant. Use the foes that are actually left.
-- Vyrathis believes eliminating Dain and leaving the other intruders to
-  his offspring contains the leak. He is unaware Dain told Halden what
-  he learned. If Halden made it back to Bramble Hollow, the information
-  has already escaped. Halden can brief the party in the village.
+- The young dragon grips the northwest wall and pins the wyrmling
+  without harming it. It rebukes the wyrmling for turning reconnaissance
+  into a turf war. In Common it adds, “You will explain this to Vyrathis
+  yourself.” This is the only spoken mention. Give no title, species or
+  relationship. If nobody hears the exchange, let the clue go.
+- The overseer recognises Dain from the spy's description. Show the path
+  of the young dragon's breath and give the players time to act. Dain
+  and the operative die if still exposed. The attendant takes cover.
+  The wyrmling is immune to poison.
+- If the overseer notices intruders, the wyrmling claims it can handle
+  them. Impatient and dismissive, the overseer takes it at its word,
+  releases it and leaves. The wounded wyrmling has its pride to defend.
+  Use the foes actually left, normally the wyrmling and one attendant.
+- The overseer assumes Dain is the only witness who can alert the Church.
+  It missed Dain's conversation with Halden. If Halden made it home,
+  the warning has already escaped.
 
-Let an early rescue, an interruption, a retreat or the wyrmling's defeat
-change the scene. The adult can inspect the site or confront his offspring
-if Dain is out of reach. If the party reveals how much has got out,
-adapt his reaction. The intended deaths and fight follow from the
-positions and choices in play.
+Preserve a rescue or retreat. If Dain is gone, the overseer demands his
+route. If the warning is already out, it wants to know who received it.
+If the wyrmling is absent or dead, the overseer seeks the spy's account.
+Skip any exchange that no longer fits. Record what the overseer actually
+witnessed before leaving, separately from what happened afterwards.
 
 7. OPEN / PROVISIONAL IMPLEMENTATION DECISIONS
 
-- Names of the wyrmling, guild lieutenant, and Dain's Rookroost contact.
+- Names of the young dragon, wyrmling, guild lieutenant and Church contact.
   Operatives represent the lieutenant at Larkesh.
+- The overseer's territory, loyalties and possible return. Did Vyrathis
+  suspect misconduct? Does he ever hear of Larkesh, when, from whom and
+  how accurately? The overseer may have its own failure to conceal.
 - Exact terms of the guild cell's protection arrangement and tribute, and
   any documentary proof that ties the lieutenant to it. Halden supplies
   testimony. The tally supplies a Rookroost connection and shows what
@@ -196,8 +208,8 @@ positions and choices in play.
 
 8. POSSIBLE CAMPAIGN DEVELOPMENT (NOT A SCRIPT)
 
-Levels 1–2: Disturbed roads, Halden/Dain and the younger dragon; the first
-encounter with an overwhelming regional antagonist.
+Levels 1–2: Disturbed roads, Halden/Dain and the wyrmling. The party may
+meet the overseer and hear a name whose significance remains unknown.
 Levels 3–5: Follow the warning to Rookroost and explore guild interests,
 commerce, rival groups and contacts.
 Levels 6–8: Regional powers and settlements respond. Greenkeep can act
@@ -217,5 +229,5 @@ leader or building is attested at that earlier date. Older material such as
 Iuz the Evil (585 CY setting) informs forest geography but its post-war
 political situation must not be imported wholesale into 576 CY.
 
-The specific dragon family, guild lieutenant/cell, Church scout and local
+The specific dragons, guild lieutenant/cell, Church scout and local
 enterprise, Bramble Hollow and Tower of Larkesh are original campaign lore.

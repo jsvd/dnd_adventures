@@ -151,7 +151,7 @@ The partners use Larkesh as a depot and prison. Displaced gangs and reprisals ac
 
 ### What Happened
 
-**A few days ago.** The collectors seized Halden. Reports from travellers, innkeepers and guides led Fharlanghn’s Church in Rookroost to send Dain to assess the roads. A carter’s tip led him to Larkesh.
+**A few days ago.** The collectors seized Halden. Reports from travellers, innkeepers and guides led Fharlanghn’s Church in Rookroost to send Dain to assess the roads. A wagon driver’s tip led him to Larkesh.
 
 **Yesterday afternoon.** Thessik raided a rival camp. A spear tore its wing. It returned to Larkesh on foot.
 
@@ -169,7 +169,7 @@ The partners use Larkesh as a depot and prison. Displaced gangs and reprisals ac
 # Act I: Bramble Hollow
 
 {{wide
-**20 minutes.** By the time the party leaves the inn, they should know who’s missing, how to reach Larkesh and why someone needs to meet tomorrow’s iron cart.
+**20 minutes.** By the time the party leaves the inn, they should know who’s missing, why Dain went to Larkesh and how to get there.
 }}
 
 ### A Sword for Breakfast
@@ -179,26 +179,20 @@ The characters are travelling together to Rookroost. They’ve stopped at the in
 {{descriptive
 Rain rattles the shutters. At the bar, a young apprentice is trying to borrow a sword.
 
-“If nobody else is going after him, I will.”
+“If nobody else is going after Halden, I will.”
 
 The innkeeper looks past him to your table. “You’re taking the Old Road, aren’t you?”
 }}
 
-Ask who answers. Let the apprentice pull up a chair. Give the following details freely as the party asks questions.
+Ask who answers. If anyone asks whether he knows how to use a sword, the apprentice looks down at his hands. “He taught me how to make a sword. Never got around to teaching me how to use one.”
+
+Let the apprentice pull up a chair. Give the following details freely as the party asks questions.
 
 ***The missing smith.*** Halden’s apprentice saw armed collectors from Rookroost offer the smith steady work if he stopped supplying his old customers. Halden refused. A few days ago he vanished. Nobody saw him taken.
 
-***The overdue scout.*** Dain Harrow was investigating the tolls and Halden’s disappearance for Fharlanghn’s Church. A carter saw the new collectors unloading supplies at the ruined Tower of Larkesh. Dain went to look. He told the innkeeper when to expect him back. That time has passed.
+***The overdue scout.*** Dain Harrow was investigating the tolls and Halden’s disappearance for Fharlanghn’s Church. A wagon driver saw the new collectors unloading supplies at the ruined Tower of Larkesh. Dain went to look. He told the innkeeper when to expect him back. That time has passed.
 
 ***The way there.*** The innkeeper gives directions along the Old Road and asks the party to look for both men. The tower is on their way. No check is needed.
-
-### Tomorrow’s Iron
-
-The apprentice turns a small iron nail between his fingers.
-
-“If I tell tomorrow’s carter the forge is shut, he’ll turn back. If I tell him to come, who’s going to take the iron?”
-
-The carter needs guards for the last mile from the old milepost. Ask what the party tells the apprentice. Remember any promise for Thessik’s offer on page 8.
 
 \column
 
@@ -218,7 +212,7 @@ Neither knows about the dragon. Let the players decide what a successful deliver
 
 {{note
 ##### If They Leave Immediately
-Let them. Give directions and mention the iron cart as they shoulder their packs. Keep the apprentice in the village. Someone has to mind the forge.
+Give directions. Once the party agrees to look for Halden, the apprentice agrees to stay behind in case Halden returns.
 }}
 
 ### Leaving Bramble Hollow
@@ -448,7 +442,7 @@ Before the roar, Thessik tries to hire independent adventurers. It needs guards 
 
 If the answer is little or nothing, let Thessik savour it. **“Then perhaps we should discuss your future.”**
 
-***The job.*** “Escort tomorrow’s iron cart from the old milepost to the forge. One mile.” Remind the party of the apprentice’s dilemma. Offer **20 gp for the party**, half now and half on returning with the names.
+***The job.*** “A cartload of iron is due in Bramble Hollow tomorrow. Meet it at the old milepost and guard it as far as Halden’s forge. One mile.” Offer **20 gp for the party**, half now and half on returning with the names.
 
 ***The catch.*** Before anyone agrees, Thessik adds, “Stay until the smith takes his orders. I want the name of every customer he agrees to supply.”
 
@@ -573,7 +567,7 @@ If nobody can deliver the warning, leave that thread open.
 
 ### Tomorrow’s Iron Cart
 
-If the characters took the job, ask what they promised and whether Halden can receive the iron. They can still protect the carter and refuse to name a single customer.
+If the characters took the job, ask what they’ll do when the cart reaches the milepost. They can guard the driver and refuse to name a single customer.
 
 | Decision | Consequence |
 |:---|:---|
@@ -676,7 +670,7 @@ The 2024 Dungeon Master's Guide uses Greyhawk's 576 CY starting point. Earlier G
 | Scene | Page | Minutes | What to bring into play |
 |:---|:---:|:---:|:---|
 | Introductions | 13 | 10 | Why are you travelling together? |
-| Breakfast at the inn | 4 | 20 | Two missing men and tomorrow’s iron cart |
+| Breakfast at the inn | 4 | 20 | Halden’s disappearance and Dain’s lead |
 | A Contested Road | 5 | 40 | Roll Initiative, protect the merchant, find the receipt |
 | Recovery and travel | 5 | 10 | Offer a potion and a Short Rest |
 | Scout the yard | 6 | 15 | Compare the gate and north breach |
@@ -1031,7 +1025,7 @@ A **35 ft. × 35 ft. tower** sits inside a mossy, 6-foot-high perimeter wall enc
 
 | Discovery | Opportunity |
 |:---|:---|
-| Tomorrow’s iron shipment | Ask Thessik why it wants the customers’ names (p. 8). |
+| Thessik’s escort job | Ask Thessik why it wants the customers’ names (p. 8). |
 | Second demand for payment | Challenge Thessik’s claim about safe passage. |
 | Bloodied spearhead | Recognise the wound. Mocking it risks a fight. |
 | The tally | Draw the interrogator away from Dain (p. 8). |

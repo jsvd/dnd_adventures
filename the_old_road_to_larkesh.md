@@ -366,7 +366,7 @@ Dain told Halden this overnight. Neither the spy nor Drazhul knows that the warn
 
 \column
 
-### 3. The Ground Floor
+### 3. The Ground Floor (Map, p. 24)
 
 The south doorway opens into a cluttered storeroom. Two kobolds are grinding a poultice for Thessik’s torn wing. Rubble lies beneath the collapse to the west. Stairs on the east wall climb 15 feet to the terrace.
 
@@ -1004,7 +1004,7 @@ Avoid combat. The pin causes no injury. **Poison Breath** (Recharge 5–6) fills
 A **35 ft. × 35 ft. tower** sits inside a mossy, 6-foot-high perimeter wall enclosing a muddy yard roughly **70 feet wide by 60 feet deep**. The ground floor opens onto the yard to the south. The east stairs rise 15 feet to the roofless terrace.
 
 - **Area 1 — Yard & Supply Lean-To.** The brazier looks toward the south wagon gate. The north breach opens into weeds behind the lean-to. Follow the screened route around the west of the tower to the cell's patched breach.
-- **Area 2 — Holding Cell.** A barred partition encloses the southwest corner of the ground floor under surviving masonry. The door faces into the room. The loose stone opens toward the screened west side of the yard.
+- **Area 2 — Holding Cell.** A barred partition encloses a 10-by-15-foot cell in the southwest corner of the ground floor under surviving masonry. The door faces into the room. The loose stone opens toward the screened west side of the yard.
 - **Area 3 — Ground Floor.** Rubble from the collapse lies west of the storeroom and stairs.
 - **Area 4 — Terrace.** A 10-by-15-foot hole opens above the rubble in Area 3 (maps, pp. 22–23). An intact approach from the east stairhead runs along the north side. The wyrmling rests in the northwest corner. Dain and the operative stand on surviving floor along that side. The overseer braces on the outer wall and aims at Dain, normally along the west edge. A surviving stone return at the east stairhead provides Total Cover for those fully behind it.
 
@@ -1167,6 +1167,23 @@ The eastern stairs descend 15 feet to the storeroom. The opening drops the same 
 
 {{pageNumber,auto}}
 {{footnote APPENDIX E | TERRACE • DM ONLY}}
+
+\page
+
+# Larkesh Ground Floor
+
+{{wide
+![Larkesh Ground Floor](https://raw.githubusercontent.com/jsvd/dnd_adventures/main/images/larkesh_ground_floor.png){width:92%,display:block,margin:auto}
+
+*1 square = 5 feet • 35 × 35 feet • North is up • Act III, page 7*
+
+**Area 2.** The barred cell opens east. The loose stone is low in the west wall, beside Halden’s bed.
+
+**Area 3.** The rubble lies beneath the terrace opening. The east stairs rise 15 feet to the stairhead on page 22.
+}}
+
+{{pageNumber,auto}}
+{{footnote APPENDIX E | ENCOUNTER MAPS}}
 
 \page
 

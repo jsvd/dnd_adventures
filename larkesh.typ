@@ -3,10 +3,10 @@
 #let art = image("images/old_road_to_larkesh_cover.png", width: 100%, height: 100%, fit: "cover")
 #show: adventure.with(title: "The Old Road to Larkesh")
 
-#cover(art, title, [A Greyhawk Introductory Adventure • For Level 1 Characters],
-  [HOMEBREW  ◆  For the world's greatest roleplaying game])
+#cover(art, title, [A Greyhawk Introductory Adventure #linebreak() For Level 1 Characters],
+  [For the world's greatest roleplaying game])
 
-#chapter("THE OLD ROAD TO LARKESH  •  QUICK START")[
+#chapter("THE OLD ROAD TO LARKESH | QUICK START")[
 = The Old Road to Larkesh <start>
 
 *4–5 first-time players • Level 1 • 2024 rules • Four-hour one-shot*
@@ -59,7 +59,7 @@ Bring prepared characters. Allow 30 minutes for breaks and rules questions. If y
 ]
 ]
 
-#chapter("THE OLD ROAD TO LARKESH  •  DM BACKGROUND")[
+#chapter("THE OLD ROAD TO LARKESH | DM BACKGROUND")[
 = Behind the Old Road <background>
 
 === Who’s Where
@@ -108,7 +108,7 @@ The partners use Larkesh as a depot and prison. Displaced gangs and reprisals ac
 ]
 ]
 
-#chapter("THE OLD ROAD TO LARKESH  •  ACT I")[
+#chapter("THE OLD ROAD TO LARKESH | ACT I")[
 = Act I: Bramble Hollow <village>
 
 *20 minutes.* By the time the party leaves the inn, they should know who’s missing, why Dain went to Larkesh and how to get there.
@@ -163,7 +163,7 @@ The innkeeper fills their waterskins. The apprentice promises to help with repai
 ]
 ]
 
-#chapter("THE OLD ROAD TO LARKESH  •  ACT II")[
+#chapter("THE OLD ROAD TO LARKESH | ACT II")[
 = Act II: The Old Road <road>
 
 #spread[
@@ -231,7 +231,7 @@ A torn shelter hangs between two trees. Deep gouges score a splintered barricade
 ]
 ]
 
-#chapter("THE OLD ROAD TO LARKESH  •  ACT III  •  APPROACH")[
+#chapter("THE OLD ROAD TO LARKESH | ACT III | APPROACH")[
 = Act III: Tower of Larkesh <tower>
 
 *50 minutes below • 65 on the terrace.* Yard map p. #folio(<yard>) • Cell and stairs p. #folio(<rescue>) • Terrace p. #folio(<terrace>) • Drazhul p. #folio(<arrival>) • Layout p. #folio(<layout>)
@@ -289,7 +289,7 @@ An alarm doesn’t summon Drazhul. The spy sent for him last night. During explo
 ]
 ]
 
-#chapter("THE OLD ROAD TO LARKESH  •  ACT III  •  RESCUE")[
+#chapter("THE OLD ROAD TO LARKESH | ACT III | RESCUE")[
 = Inside Larkesh <rescue>
 
 #spread[
@@ -340,7 +340,7 @@ Guild operatives may take useful intruders alive for interrogation. If they defe
 ]
 ]
 
-#chapter("THE OLD ROAD TO LARKESH  •  ACT III  •  THESSIK")[
+#chapter("THE OLD ROAD TO LARKESH | ACT III | THESSIK")[
 = The Broken Terrace <terrace>
 
 #spread[
@@ -407,7 +407,7 @@ If nobody attacks Thessik, sound the roar (p. #folio(<arrival>)) after the first
 ]
 ]
 
-#chapter("THE OLD ROAD TO LARKESH  •  ACT III  •  DRAZHUL")[
+#chapter("THE OLD ROAD TO LARKESH | ACT III | DRAZHUL")[
 = Drazhul’s Arrival <arrival>
 
 #spread[
@@ -471,7 +471,7 @@ Resume the interrupted turn or roll Initiative if combat begins. Use pp. #folio(
 ]
 ]
 
-#chapter("THE OLD ROAD TO LARKESH  •  CONCLUSION")[
+#chapter("THE OLD ROAD TO LARKESH | CONCLUSION")[
 = Back to Bramble Hollow <return>
 
 #spread[
@@ -538,7 +538,7 @@ To continue, record any bargain, who knows about the escape and what the party i
 ]
 ]
 
-#chapter("THE OLD ROAD TO LARKESH  •  CAMPAIGN FRAMEWORK")[
+#chapter("THE OLD ROAD TO LARKESH | CAMPAIGN FRAMEWORK")[
 = Campaign Framework <campaign>
 
 #spread[
@@ -599,7 +599,7 @@ The 2024 Dungeon Master's Guide uses Greyhawk's 576 CY starting point. Earlier G
 ]
 ]
 
-#chapter("THE OLD ROAD TO LARKESH  •  RUNNING THE ADVENTURE")[
+#chapter("THE OLD ROAD TO LARKESH | RUNNING THE ADVENTURE")[
 = Running the Adventure <running>
 
 *Four hours with prepared level 1 characters.* The core takes about 3½ hours. Keep 30 minutes free for a break, rules questions and unexpected plans. Add either extension if you have time.
@@ -656,7 +656,7 @@ Pause at camp or just before the tower description (p. #folio(<tower>)). Note pr
 ]
 ]
 
-#chapter("THE OLD ROAD TO LARKESH  •  FIRST SESSION")[
+#chapter("THE OLD ROAD TO LARKESH | FIRST SESSION")[
 = Running a First Session <session>
 
 #spread[
@@ -705,7 +705,7 @@ Point out the loose stone, the guard’s line of sight or the available cover as
 ]
 ]
 
-#chapter("APPENDIX A  •  NPCS")[
+#chapter("APPENDIX A | NPCS")[
 = Appendix A: NPCs <cast>
 
 #spread[
@@ -773,7 +773,7 @@ _Young Green Dragon, Overseer_
 ]
 ]
 
-#chapter("APPENDIX B  •  MONSTERS")[
+#chapter("APPENDIX B | MONSTERS")[
 = Appendix B: Monsters <monsters>
 
 #spread[
@@ -869,7 +869,7 @@ The guild operatives and the kobolds do not trust one another.
 ]
 ]
 
-#chapter("APPENDIX B  •  MONSTERS")[
+#chapter("APPENDIX B | MONSTERS")[
 = Dragons of Larkesh <dragons>
 
 #spread[
@@ -936,7 +936,7 @@ Avoid combat. The pin causes no injury. *Poison Breath* (Recharge 5–6) fills a
 ]
 ]
 
-#chapter("APPENDIX C  •  LAYOUT & EVIDENCE")[
+#chapter("APPENDIX C | LAYOUT & EVIDENCE")[
 = Appendix C: Layout & Evidence <layout>
 
 #spread[
@@ -976,7 +976,7 @@ For wealthier campaigns, double the coin totals or tuck a _Potion of Healing_ in
 ]
 ]
 
-#chapter("APPENDIX C  •  HANDOUTS")[
+#chapter("APPENDIX C | HANDOUTS")[
 = Printable Handouts <clues>
 
 #handout[
@@ -1011,7 +1011,7 @@ Old protection agreements are failing. Some caravans pass safely while others va
 ]
 ]
 
-#chapter("APPENDIX D  •  LEGAL")[
+#chapter("APPENDIX D | LEGAL")[
 = Appendix D: Legal & Attribution <legal>
 
 #spread[
@@ -1020,6 +1020,12 @@ Old protection agreements are failing. Some caravans pass safely while others va
 This adventure is designed for use with the 2024 rules of the world's greatest roleplaying game. Core mechanics and baseline creature stat blocks (*Bandit*, *Commoner*, *Kobold Warrior*, *Green Dragon Wyrmling*, and *Young Green Dragon*) are adapted from the *System Reference Document 5.2.1 ("SRD 5.2.1")* by Wizards of the Coast LLC, available on the #link("https://dnd.wizards.com/resources/systems-reference-document")[SRD resources page].
 
 SRD 5.2.1 material is licensed under the *Creative Commons Attribution 4.0 International License (CC-BY-4.0)*, available in the #link("https://creativecommons.org/licenses/by/4.0/legalcode")[license text].
+
+== Typography & Design
+
+The layout adapts the #link("https://github.com/naturalcrit/homebrewery")[Homebrewery V3 5e PHB theme] by NaturalCrit. The original software is © 2016 Scott Tolksdorf, #link("https://github.com/naturalcrit/homebrewery/blob/master/license")[MIT license].
+
+Bookinsanity, Mr Eaves Small Caps, Scaly Sans and Nodesto Caps Condensed by Solbera and Ners, converted from WOFF2 for this edition, are available under #link("https://creativecommons.org/licenses/by-sa/4.0/")[CC BY-SA 4.0].
 
 #colbreak()
 
@@ -1031,7 +1037,7 @@ Original adventure text, characters (Halden, Dain Harrow, Thessik, Drazhul, and 
 ]
 ]
 
-#chapter("APPENDIX E  •  ENCOUNTER MAPS")[
+#chapter("APPENDIX E | ENCOUNTER MAPS")[
 = Appendix E: Encounter Maps <robbery>
 
 == A Contested Road
@@ -1053,7 +1059,7 @@ The rocks and fallen log offer cover. The merchant can crawl behind a rock. Char
 ]
 ]
 
-#chapter("APPENDIX E  •  ENCOUNTER MAPS")[
+#chapter("APPENDIX E | ENCOUNTER MAPS")[
 = The Abandoned Camp <camp>
 
 #image("images/abandoned_camp.png", width: 100%, fit: "contain")
@@ -1073,7 +1079,7 @@ The bloodied spearhead lies among the splinters west of the firepit. The cache i
 ]
 ]
 
-#chapter("APPENDIX E  •  ENCOUNTER MAPS")[
+#chapter("APPENDIX E | ENCOUNTER MAPS")[
 = Tower of Larkesh Yard <yard>
 
 #image("images/larkesh_yard.png", width: 100%, fit: "contain")
@@ -1093,7 +1099,7 @@ The weeds, lean-to and short stone wall screen the approach to Halden’s cell. 
 ]
 ]
 
-#chapter("APPENDIX E  •  ENCOUNTER MAPS")[
+#chapter("APPENDIX E | ENCOUNTER MAPS")[
 = Larkesh Ground Floor <floor>
 
 #image("images/larkesh_ground_floor.png", width: 100%, fit: "contain")
@@ -1105,7 +1111,7 @@ _1 square = 5 feet • 35 × 35 feet • North is up • Act III, page #folio(<r
 *Area 3.* The rubble lies beneath the terrace opening. The east stairs rise 15 feet to the stairhead on page #folio(<broken>).
 ]
 
-#chapter("APPENDIX E  •  ENCOUNTER MAPS")[
+#chapter("APPENDIX E | ENCOUNTER MAPS")[
 = The Broken Terrace <broken>
 
 #image("images/broken_terrace.png", width: 100%, fit: "contain")
@@ -1115,7 +1121,7 @@ _1 square = 5 feet • 35 × 35 feet • North is up • Act III, pages #folio(<
 The eastern stairs descend 15 feet to the storeroom. The opening drops the same distance to the rubble below.
 ]
 
-#chapter("APPENDIX E  •  TERRACE • DM ONLY")[
+#chapter("APPENDIX E | TERRACE • DM ONLY")[
 = The Broken Terrace — DM Only <diagram>
 
 #image("images/terrace_dm.png", width: 100%, height: 198mm, fit: "contain")

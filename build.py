@@ -8,7 +8,8 @@ import typst
 
 def render(edition):
     compiler = typst.Compiler(
-        "larkesh.typ", ignore_system_fonts=True, sys_inputs={"edition": edition}
+        "larkesh.typ", font_paths=["theme/fonts"],
+        ignore_system_fonts=True, sys_inputs={"edition": edition}
     )
     try:
         pdf, warnings = compiler.compile_with_warnings()

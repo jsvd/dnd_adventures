@@ -784,15 +784,6 @@ Point out the loose stone, the guard’s line of sight or the available cover as
 
 :
 
-## Innkeeper
-*Bramble Hollow Contact*
-
-**Personality:** Observant and accustomed to road gossip, concerned about the overdue scout.
-
-**Role:** Gives Dain's last destination and expected return freely. No check gates the road to Larkesh.
-
-\column
-
 ## Dain Harrow
 *Independent Scout & Church Collaborator (roughly level 2–3 competence)*
 
@@ -803,6 +794,15 @@ Point out the loose stone, the guard’s line of sight or the available cover as
 **Voice:** Raspy, tactical. “I know that collector. He works for the Guild. Yesterday I watched him pay a dragon.”
 
 **Role:** Captive under interrogation in Area 4. Dain told Halden about the payment. If rescued, he can guide the party into the treeline and introduce them to his Church contact.
+
+\column
+
+## Innkeeper
+*Bramble Hollow Contact*
+
+**Personality:** Observant and accustomed to road gossip, concerned about the overdue scout.
+
+**Role:** Gives Dain's last destination and expected return freely. No check gates the road to Larkesh.
 
 :
 

@@ -255,7 +255,7 @@ Describe intentions before initiative. Make surrender and retreat credible; don'
 
 \column
 
-### The Abandoned Camp
+### The Abandoned Camp (Map, p. 21)
 
 A short side trail leads to a former bandit camp among the trees. The wyrmling drove the occupants out yesterday after they resumed collecting along the road. Their captain tore its wing during the raid, and the wyrmling made its way back to Larkesh on foot.
 
@@ -1115,6 +1115,29 @@ The party approaches from the left. Place the merchant and mule near the middle 
 ### Around the Road
 
 The rocks and fallen log offer cover. Characters can skirt the confrontation through the trees. The narrow trail at the lower right leads to the abandoned camp.
+
+{{pageNumber,auto}}
+{{footnote APPENDIX E | ENCOUNTER MAPS}}
+
+\page
+
+# The Abandoned Camp
+
+{{wide
+![The Abandoned Camp](https://raw.githubusercontent.com/jsvd/dnd_adventures/main/images/abandoned_camp.png){width:100%}
+
+*1 square = 5 feet • 80 × 60 feet • Act II, page 5*
+}}
+
+### Entering the Clearing
+
+The trail enters from the northwest. The snare crosses it where the path narrows between the trees, before the bend. Use the detection and escape rules on page 5.
+
+\column
+
+### Searching the Camp
+
+The bloodied spearhead lies among the splinters west of the firepit. The supply cache is under the torn shelter on the east side. See page 5 for discoveries and checks.
 
 {{pageNumber,auto}}
 {{footnote APPENDIX E | ENCOUNTER MAPS}}

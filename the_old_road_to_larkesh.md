@@ -297,12 +297,13 @@ A torn shelter hangs between two trees. Deep gouges score a splintered barricade
 **50 minutes below • 65 on the terrace.** Yard map p. 22 • Cell and stairs p. 7 • Terrace p. 8 • Drazhul p. 9 • Layout p. 17
 }}
 
-{{descriptive
-##### Read Aloud
-Through the wet pines, a squat stone watchtower rises behind a crumbling perimeter wall. A canvas lean-to shelters stacked crates in the yard, where a hooded guard tends a low brazier. From the tower's jagged upper window drifts a thin ribbon of acrid green smoke, followed by a harsh, rasping cough and the frantic chittering of small voices.
-}}
-
 ### Approaching the Tower
+
+{{descriptive
+Beyond the wet pines, a squat watchtower rises behind a crumbling wall. In the yard, a hooded guard warms his hands over a brazier beside a canvas lean-to stacked with crates.
+
+A rasping cough echoes from the broken upper floor. A wisp of green smoke curls over the stones. Small voices chatter in alarm.
+}}
 
 Allow 15 minutes to scout. Ask what the party hopes to learn before committing.
 
@@ -315,7 +316,7 @@ The guard at the brazier carries the cell key. Find the coded tally under a crat
 
 If they compare the columns, point out that 45 silver coins were counted but only 12 reported to “Perch.” Let them decide whom to show. The guild silver also funds the advance on p. 8.
 
-***The spy.*** Outside the enclosure, a muddy kobold watches the sky. It sent its report last night. When Drazhul arrives it slips into the trees nearby to await orders.
+***The spy.*** Outside the enclosure, a muddy kobold watches the sky. When Drazhul arrives it slips into the trees nearby to await orders.
 
 \column
 
@@ -342,7 +343,7 @@ Thessik’s injured profile has no assigned CR. See **Appendix B** for combat de
 | Fighting below | The terrace crew watches the stair if alerted. They stay with Dain. Adjust p. 8. |
 | The party slips away | Let the rescue stand. Drazhul can visit offstage. |
 
-An alarm doesn’t summon Drazhul. The spy sent for him last night. As the party explores, let the birds fall silent and a shadow cross the clouds (p. 9).
+An alarm doesn’t summon Drazhul. The spy sent for him last night. During exploration, use Stage 1 on page 9.
 
 {{pageNumber,auto}}
 {{footnote THE OLD ROAD TO LARKESH | ACT III | APPROACH}}
@@ -362,7 +363,6 @@ Halden is behind a barred partition in the southwest corner under intact masonry
 ***Through the tower.*** The cell door faces the room. Use the guard’s key or make a DC 12 Dexterity check with Thieves’ Tools to pick the lock. The two kobolds in Area 3 may notice.
 
 {{descriptive
-##### Read Aloud — The Holding Cell
 A broad-shouldered man with soot-stained hands looks up from the straw. “Dain was here last night. They took him upstairs. He's the one they want answers from.”
 }}
 
@@ -382,11 +382,11 @@ Dain told Halden this overnight. Neither the spy nor Drazhul knows that the warn
 
 The south doorway opens into a cluttered storeroom. Unless drawn away or on alert (p. 6), two kobolds grind a poultice for Thessik’s torn wing. Rubble lies beneath the collapse to the west. Stairs on the east wall climb 15 feet to the terrace.
 
-***Listening.*** Voices carry down from the terrace. Anyone who listens hears someone pressing a prisoner about who in Rookroost knows he came here. If the party has raised the alarm, describe the response from p. 6 instead.
+***Listening.*** Voices carry down from the terrace. Anyone who listens hears a man say, “I came from Rookroost alone.” If the party has raised the alarm, describe the response from p. 6 instead.
 
 ***Getting past.*** A distraction or an argument over missing supplies can give the party time to reach the stairs. Use p. 15. Keep the current Initiative order if fighting continues from the yard.
 
-**Morale:** A lone operative reduced below half HP seeks cover or a way out. The kobolds scatter if two fall. The terrace attendant can also surrender or flee if the wyrmling falls.
+***Morale.*** See Running the Tower Factions (p. 15).
 
 ### Before Anyone Goes Up
 
@@ -472,7 +472,7 @@ Let them hear the catch and answer. Resolve any action they commit to. Then soun
 
 *Allow 15 minutes for Drazhul and 30 for the aftermath on the terrace.*
 
-Sound the roar after the party responds to Thessik or acts on the terrace. In combat, wait one round. If they’ve left, run the visit offstage.
+Use Stage 1 during exploration below. On the terrace, pick up at Stage 2 when prompted on page 8. If the party has left, run the visit offstage.
 
 | Stage | Omen | Effect |
 |:------|:-----|:-------|
@@ -484,10 +484,9 @@ Sound the roar after the party responds to Thessik or acts on the terrace. In co
 
 ***If they struck a deal.*** At the roar, Thessik hisses in Common, “You came for the smith. That’s all.” Recruitment ends here.
 
-### The Landing
+### Stage 3. The Landing
 
 {{descriptive
-##### Read Aloud — Stage 3: The Young Dragon
 Green wings sweep the rain sideways. A dragon several times the wyrmling’s size seizes the wall and pins the smaller creature under one claw. It speaks in Common.
 
 “Thessik. You were sent to watch a road. You started a war over it. You will explain this to Vyrathis yourself.”
@@ -712,7 +711,7 @@ The terrace is the dangerous encounter. Check who is still there. The operative 
 
 {{note
 ##### If You Need to Stop
-Pause at the camp or at the first sight of the tower. Record the party’s promises, injuries and resources. A break at the table grants no in-game rest.
+Pause at camp or just before the tower description (p. 6). Note promises, injuries and resources. A break grants no in-game rest.
 }}
 
 {{pageNumber,auto}}

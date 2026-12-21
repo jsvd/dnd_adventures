@@ -88,13 +88,13 @@ Scenes and expected challenges appear on pages 4–7. Session planning and clima
 
 **Act II: Old Road.** Displaced bandits confront a merchant under new protection. An abandoned camp offers traps, unsettling clues, supplies and optional recovery.
 
-**Act III: Tower of Larkesh.** Free Halden on the ground floor or climb to the terrace, where a guild operative is questioning Dain beside the wounded wyrmling. Vyrathis arrives shortly after the party discovers the wyrmling. Rescuing Halden and leaving downstairs is a local victory.
+**Act III: Tower of Larkesh.** Free Halden downstairs or climb to the terrace, where an operative questions Dain beside the wounded wyrmling. Its overseer, a young green dragon, arrives shortly after the party finds it. Leaving with Halden is a local victory.
 
 Dain, Halden, or the scout's dispatch can point the survivors toward a Church contact in Rookroost. Delivering the warning opens a path into the larger campaign.
 
 ### Tone
 
-Begin with a community facing an uncertain future, then reveal a wider operation through the characters’ discoveries. Let ingenuity and compassion matter. Vyrathis is far beyond the characters’ power; his visit reveals the greater danger without requiring the party to fight him.
+Begin with a community facing an uncertain future. Reveal the wider operation through the characters’ discoveries. Let ingenuity and compassion matter. The young dragon is far beyond the party’s power. Its visit shows how much the wyrmling has to fear.
 
 </div>
 
@@ -107,9 +107,9 @@ Begin with a community facing an uncertain future, then reveal a wider operation
 
 ### The Hidden Agreement
 
-For centuries Vyrathis has lived deep within the Fellreev, seldom revealing himself. News of Iuz's release in 570 CY reached him gradually. Around 574–575 CY, he began cultivating discreet regional influence to protect his independence. The political fragmentation of the Bandit Kingdoms conceals his activities.
+Vyrathis, an adult green dragon, has lived deep in the Fellreev for centuries. News of Iuz's release in 570 CY reached him gradually. Around 574–575 CY, he began cultivating discreet regional influence to protect his independence. The political fragmentation of the Bandit Kingdoms conceals his activities.
 
-In 575 CY he sent his offspring toward the eastern forest edge to observe routes and factions, cultivate useful contacts, and establish a concealed foothold. The wyrmling was to avoid exposing its patron, disrupting commerce unnecessarily, or making commitments in his name.
+In 575 CY he sent a wyrmling to the eastern forest edge to observe routes and factions, cultivate contacts and establish a concealed foothold. It was to avoid exposing him, disrupting trade unnecessarily or making promises in his name.
 
 Instead, it secretly allied with an ambitious lieutenant of Rookroost's Thieves' Guild. The lieutenant seeks a commercial monopoly and eventual territorial power; the wyrmling wants its own domain, tribute and servants. Both exploit resources entrusted to them while concealing the extent of their enterprise. Their expansion has displaced rival bandits and upset protection agreements. The deaths and disappearances are consequences of this upheaval, not a single organized abduction program. Larkesh is simply their useful secluded base.
 
@@ -117,7 +117,7 @@ Instead, it secretly allied with an ambitious lieutenant of Rookroost's Thieves'
 
 **The wyrmling.** It uses Vyrathis's assignment to build an independent power base. It has enforced the guild cell's protection racket several times. Yesterday a bandit captain tore its wing with a spear when it attacked a rival camp. The grounded wyrmling keeps Dain alive to learn who sent him and what he has reported.
 
-**Vyrathis.** The adult green dragon monitors his offspring through a kobold spy. The spy reported the camp raid, the injury, and the capture of a scout who saw the alliance at work. Vyrathis comes to contain the exposure and reassert his authority.
+**The overseer.** A young green dragon has standing authority to discipline the wyrmling. Its kobold spy reported the raid, the injury and the capture of a Church scout. The overseer comes on its own initiative to silence Dain and put the wyrmling back in line.
 
 ### The Warning
 
@@ -135,9 +135,9 @@ These characters drive the local investigation and rescue.
 | Smith's Apprentice | Witnessed the dispute; fears Halden was coerced |
 | Innkeeper | Knows Dain's investigation and last destination |
 | Dain Harrow | Independent scout who uncovered the alliance and was taken captive |
-| Green Dragon Wyrmling | Vyrathis's wounded, ambitious offspring; independent ally of the guild cell |
-| Kobold Attendants | Four kobolds tending the wyrmling; one secretly reports to Vyrathis |
-| Vyrathis | Adult green dragon; responding to the spy’s report of operational failure |
+| Green Dragon Wyrmling | Wounded agent secretly allied with the guild cell |
+| Kobold Attendants | Four attending the wyrmling, one spying for the overseer |
+| Young Green Dragon | Impatient overseer acting on the spy’s report |
 | Guild Cell | Local operatives running the supply depot and detention site |
 
 ### Portraying the Captives
@@ -146,7 +146,7 @@ Halden wants to return to his forge and retain his independence. He is valuable 
 
 ### The Scout's Safety
 
-Vyrathis targets Dain if he can reach him. The players can intervene or get him out early. Halden already knows what Dain saw and whom the party can contact in Rookroost.
+The overseer targets Dain if it can reach him. The party can intervene or get him out early. Halden already knows what Dain saw and whom to contact in Rookroost.
 
 ### The Church’s Network
 
@@ -274,7 +274,7 @@ The main road continues to Larkesh. Pause here or at the first sight of the towe
 
 The tower stands inside a low moss-slicked wall in a muddy clearing. The cell stores goods, collects tribute and holds prisoners here. The ground-floor cell holds Halden. Dain spent the night there with him, then an operative took Dain upstairs to question him beside the wyrmling.
 
-The operatives and kobolds mistrust one another. The kobold spy sent word through forest watchers last night and now watches for Vyrathis from outside the enclosure.
+The operatives and kobolds mistrust one another. Last night the kobold spy sent word to the young dragon through forest watchers. It now watches the sky outside the enclosure.
 
 {{descriptive
 ##### Read Aloud
@@ -296,7 +296,7 @@ Let the party scout the perimeter before committing.
 | Guild Operative | 2 | 1/8 | One in Area 1, one in Area 4 |
 | Kobold Attendant | 4 | 1/8 | Two in Area 3, one in Area 4, spy outside the yard |
 | Injured Green Dragon Wyrmling | 1 | 2* | Area 4 (Upper Ruin) |
-| Vyrathis | 1 | — | Arrival scene (after the party finds the wyrmling) |
+| Young Green Dragon | 1 | 8 | Overseer arriving during the terrace scene. Avoid combat. |
 
 *\*Modified for injury; see **Appendix B** for full stat blocks and **Appendix C** for sightlines and layout.*
 
@@ -330,30 +330,34 @@ Once safe, Halden freely shares what Dain told him. A lieutenant in Rookroost's 
 
 The party hears the operative ask who in Rookroost knows Dain came here. Let the characters listen or talk. The wyrmling wants to know what Dain saw, and the operative wants to protect the lieutenant. The attendant can relay between Common and Draconic if needed.
 
-### Vyrathis Approaches · Escalating Tension
+### The Overseer Approaches
 
-The spy's report brings Vyrathis to Larkesh. Once the party first finds the injured wyrmling, give the characters a brief moment to react, then bring Vyrathis down before the intended final fight. Use the first two omens as the party approaches or explores the ruin. The arrival coincides with the discovery whether the characters took a Short Rest or pressed on. If they bypass the wyrmling and leave, Vyrathis can inspect the tower offstage.
+Use the first two omens as the party explores. When they find the wyrmling, let them act before the young dragon lands, even if they took a Short Rest. If they leave without finding it, the visit can happen offstage.
 
 | Stage | Omen | Effect |
 |:------|:-----|:-------|
-| **1. Silence** | Forest birds fall silent; a vast shadow crosses distant clouds. | The spy looks expectant. |
+| **1. Silence** | Birds fall silent. A winged shadow crosses the clouds. | The spy looks expectant. |
 | **2. Panic** | A distant roar vibrates through the pines. | The wyrmling orders its servants to conceal the mess. |
-| **3. Arrival** | Heavy wings beat above the canopy. | Vyrathis braces on the northwest outer wall. |
+| **3. Arrival** | Wings beat above the canopy. | The young dragon grips the northwest wall. |
 
 \column
 
-### The Adult's Ultimatum
+### The Overseer's Rebuke
 
 {{descriptive
-##### Read Aloud — Stage 3: Vyrathis Arrives
-Wings thrash above the ruin. A vast green dragon grips the northwest wall and pins the wyrmling with one foreclaw. His gaze finds the bound man. “The scout from Bramble Hollow.”
+##### Read Aloud — Stage 3: The Young Dragon
+Green wings sweep the rain sideways. A dragon several times the wyrmling’s size seizes the wall and pins the smaller creature under one claw. It speaks in Common.
+
+“You were sent to watch a road. You started a war over it. You will explain this to Vyrathis yourself.”
 }}
 
-The spy's description lets Vyrathis recognise Dain. In the default scene, the dragon pays the party no attention. As he draws breath, show the players its likely path along the west side and the cover at the east stairhead. Give them a beat to intervene or take cover.
+The overseer recognises Dain from the spy’s description. “There’s my scout.” It draws breath. Show the danger along the west edge and the shelter behind the east stairhead. Pause for the party to act (page 9).
 
-If Dain remains in its path, Vyrathis's poison breath kills him and kills the operative beside him as well. The kobold attendant ducks behind masonry. The wyrmling is immune to poison, and the pin does it no damage. Vyrathis tells his offspring, **“Finish this.”** He releases it and flies away.
+Dain and the operative die if still in the blast. The attendant ducks behind masonry. The wyrmling is immune to poison and unharmed by the claw.
 
-**Final opposition.** Run the wounded wyrmling and its one attendant. If the party has dealt with the attendant, run the wyrmling alone. The wyrmling starts with its weakened breath unavailable (Appendix B). Foreshadow any later use with its ragged cough. Characters can still bargain or retreat.
+If the overseer spots the party, it asks in Common, “And these?” The wyrmling answers in Draconic, “I can deal with them.” “Then do it.” Either way, the overseer releases the wyrmling and flies off.
+
+**Final opposition.** If fighting breaks out, use those still present, usually the wyrmling and one attendant. The wyrmling’s weakened breath starts unavailable (Appendix B). Signal it with a ragged cough. The party can still bargain or retreat.
 
 ### Aftermath & Returning Home
 
@@ -401,12 +405,12 @@ Record only what you need to resume: the party's location, what it knows versus 
 
 | Party Size | Adjustments |
 |:-----------|:------------|
-| **3 players** | Use two displaced bandits and start the injured wyrmling at 15 HP. The attendant can flee when Vyrathis lands. |
+| **3 players** | Use two displaced bandits and start the injured wyrmling at 15 HP. The attendant can flee when the overseer lands. |
 | **6+ players** | Use up to four displaced bandits and start the injured wyrmling at 24 HP. |
 
 ### Where to Pause
 
-Stop between scenes or after immediate consequences. Keep committed player interventions and the immediate response to Vyrathis's arrival uninterrupted if he appears.
+Stop between scenes or after immediate consequences. Keep committed player interventions and the immediate response to the young dragon’s arrival uninterrupted if he appears.
 
 At the tower approach, this optional image can mark a break:
 
@@ -432,19 +436,19 @@ Award **level 2** after the rescue adventure concludes, regardless of which adve
 
 # Climax and Aftermath
 
-### Vyrathis’s Visit
+### The Overseer's Mistake
 
-Vyrathis believes Dain is the witness who can connect the operation to the Church. He assumes he can contain the leak at the tower by killing Dain and leaving the intruders to the wyrmling. He is unaware that Dain told Halden what he saw and whom to contact. If Halden is already on his way home, the warning has escaped with him.
+The young dragon thinks only Dain can warn the Church. It knows nothing of his conversation with Halden. Eager to leave, it accepts the wyrmling’s boast despite the torn wing. If Halden is already on his way home, the warning has escaped.
 
-Aim the breath at Dain's actual position. Use the adult green dragon's Poison Breath if a character ends up in its path. Pulling Dain or the operative clear can save them. If Dain is already safe, Vyrathis can confront his offspring or investigate the escape.
+Aim at Dain’s actual position. Mark the 30-foot Cone and warn that even a successful save could be fatal. Characters behind solid stone with Total Cover are safe. Allow a rescue before resolving the breath (Appendix B). If Dain is gone, the overseer demands his escape route. If it learns the warning is out, it wants the recipient’s name.
 
 ### Preserve Player Agency
 
-Alternate short descriptions with opportunities to act. A successful rescue stands. Give a clear warning before an attack on Vyrathis: he is vastly beyond the party's power. Do not present him as a balanced combat encounter or require the players to stand still. If the wyrmling is dead or absent, the adult assesses the failure and may leave, question or dismiss the party rather than resurrecting the intended battle.
+Pause between threats. Honour rescues and warn anyone considering an attack how badly outmatched they are. If the party stays hidden, skip the exchange about them. If the wyrmling is gone, the overseer seeks the spy’s account. Omit any dialogue that no longer fits.
 
 ### Defeat & Capture Behavior
 
-Guild operatives may take useful intruders alive for interrogation. If they defeat the entire party before the ultimatum, stabilize and bind captured characters in Area 2 when plausible; their gear is nearby. The wyrmling's behavior after the ultimatum is more desperate, and capture is not guaranteed. Telegraph the stakes and retain opportunities to retreat or negotiate.
+Guild operatives may take useful intruders alive for interrogation. If they defeat the entire party before the visit, stabilize and bind captured characters in Area 2 when plausible; their gear is nearby. The wyrmling's behavior after the overseer leaves is more desperate, and capture is not guaranteed. Telegraph the stakes and retain opportunities to retreat or negotiate.
 
 \column
 
@@ -452,16 +456,16 @@ Guild operatives may take useful intruders alive for interrogation. If they defe
 
 Dain witnessed the local alliance and passed that knowledge to Halden. His sealed dispatch was written before reaching the tower, so it establishes his investigation and identifies the shrine. Halden's account supplies the findings from Larkesh.
 
-If the adult kills Dain, the loss must follow the actual situation in play. Do not undo a successful rescue to stage his death.
+If the overseer kills Dain, let the loss follow from events in play. Record who heard the rebuke and what the overseer saw before leaving.
 
 ### Outcome Table
 
 | Outcome | What Happens |
 |:--------|:-------------|
-| **Clean rescue** | The captives leave before Vyrathis arrives. Dain can brief the Church. |
+| **Clean rescue** | Both captives escape. Dain can brief the Church. |
 | **Costly victory** | Dain dies. Rescuing Halden or disrupting the operation still helps Bramble Hollow. Halden or Dain's dispatch gives the party a way to reach the Church. |
 | **Negotiated escape** | The party bargains, hides or withdraws with survivors. The wyrmling must deal with its failure. |
-| **Wyrmling absent or dead** | Vyrathis inspects the failed operation; adapt his response to what happened. |
+| **Wyrmling absent or dead** | The overseer questions the spy about the raid and the intruders, if detected. |
 | **Retreat or capture** | The cell reacts to the breach; regrouping remains possible where the situation permits. |
 
 ### Appendices at a Glance
@@ -469,7 +473,7 @@ If the adult kills Dain, the loss must follow the actual situation in play. Do n
 Everything needed to run this adventure with the 2024 rules is included at the back of this booklet:
 
 - **Appendix A (page 13):** Full NPC profiles with appearance, personality, and voice cues.
-- **Appendix B (pages 14–15):** 2024-formatted stat blocks for all foes, faction notes, and Vyrathis arrival guidance.
+- **Appendix B (pages 14–15):** Combat profiles, faction notes and guidance for the young dragon’s visit.
 - **Appendix C (page 16):** Tower spatial layout, sightlines, printable handouts, and village rewards.
 - **Appendix D (page 17):** Rules attribution and fan-content notice.
 
@@ -486,7 +490,7 @@ The Old Road to Larkesh opens a potential level 1–12 Greyhawk campaign in 576 
 
 ### What the Antagonists Want
 
-Vyrathis seeks concealed regional influence, protecting his independence against Iuz's growing power. He has acted for roughly two years after centuries of relative isolation. His offspring is an agent, not an heir; obedience and competence matter more than affection.
+Vyrathis seeks covert influence to protect his independence from Iuz. The young green dragon oversees the wyrmling on his behalf and can intervene without consulting him. Leave the dragons’ kinship and reasons for serving open.
 
 The ambitious Rookroost guild lieutenant and the wyrmling each seek independent power through their shared enterprise. The lieutenant wants control of commerce and eventually territory; the wyrmling wants a domain, tribute and servants. Neither has permission for the full extent of the arrangement.
 
@@ -500,7 +504,7 @@ The ambitious Rookroost guild lieutenant and the wyrmling each seek independent 
 
 ### If No One Intervenes
 
-The lieutenant and wyrmling can expand their own enterprise if the operation survives. After Larkesh, Vyrathis can contain the fallout, exploit an opportunity he has discovered, or pursue his regional goals separately.
+The lieutenant and wyrmling may expand if their enterprise survives. The overseer may have a failure of its own to hide. Leave open whether Vyrathis suspects anything, what reaches him, when and through whom.
 
 \column
 
@@ -519,15 +523,15 @@ These phases are possibilities, not required chapters. The party may expose the 
 
 **Reveal.** Changing protection agreements and rival bandit activity are driving the disturbances; Larkesh is one local source of that instability.
 
-**Make discoverable.** The guild cell has allied with a green dragon wyrmling; Dain has a trusted Rookroost contact; the younger dragon answers to an adult.
+**Make discoverable.** The cell works with the wyrmling. Dain has a trusted contact. The wyrmling answers to a larger dragon.
 
-**Hint.** The lieutenant's Rookroost connections and the adult's concern with secrecy.
+**Hint.** The overseer also answers to someone. Speak the name in the rebuke only once. If the party misses it, let the clue go.
 
-**Keep behind the situation.** Vyrathis's wider political ambitions, Iuz's role as background pressure, and any possible influence of Tiamat.
+**Keep hidden.** Vyrathis’s identity, nature and ambitions, Iuz’s role and any influence of Tiamat.
 
 ### Open Design Decisions
 
-Name the lieutenant, wyrmling and Church contact. Decide what the guild leadership knew, what draws Greenkeep in, and what Vyrathis builds after Larkesh. Refine local distances and test the final encounter. See **fellreev_campaign_concept.txt**.
+Name the overseer and wyrmling, the lieutenant and the Church contact. Decide whether the overseer returns. Guild leadership, Greenkeep and Vyrathis’s next moves remain open. See **fellreev_campaign_concept.txt**.
 
 {{note
 ##### Source and Scope
@@ -639,24 +643,24 @@ Summarize what the party knows, the immediate problem, and the surroundings. The
 
 **Appearance:** Roughly the size of a warhorse, with sleek emerald scales and a torn wing bandaged where the bandit captain's spear pierced it. Thin green fumes curl from its nostrils when it coughs.
 
-**Personality:** Ambitious, vain and calculating. Conceals its independent enterprise from Vyrathis; now fears the operational consequences of discovery. Its pride and desire for autonomy drive its choices.
+**Personality:** Ambitious, vain and calculating. It has hidden the deal from both superiors. It would rather risk a fight on a torn wing than admit it needs help.
 
 **Voice:** Sibilant, brittle, punctuated by harsh coughs. "Obey, worms! You do not speak of my wing—not to the watch, not to anyone!"
 
-**Role:** Act III draconic partner in Area 4. Can be bypassed, distracted or bargained with. If Vyrathis issues his ultimatum, it fights to resolve its failure, but clever alternatives remain possible.
+**Role:** The cell’s partner in Area 4. It can be bypassed, distracted or bargained with. Once the overseer leaves, it wants to prove it can still command the tower.
 
 :
 
-## Vyrathis
-*Adult Green Dragon (Age ~350)*
+## The Overseer
+*Young Green Dragon*
 
-**Appearance:** Vast forest-green silhouette blotching out the grey sky; horned crest slick with rain, wings sweeping acrid emerald mist down the Old Road.
+**Appearance:** Rain streams from a swept-back crest. Its claws grind grit from the parapet as it leans down to inspect the terrace.
 
-**Personality:** Cold, paranoid, and utterly distrustful—even of his own blood. Values secrecy and control over brute spectacle.
+**Personality:** Impatient and accustomed to obedience. It takes the Church seriously and dismisses the adventurers at a glance.
 
-**Voice:** Deep, resonant, dripping quiet malice. "Sloppy work draws eyes. And you know what I do with eyes that linger."
+**Voice:** Clipped and incredulous. “I leave my hunting grounds for this?”
 
-**Role:** Arrives in Act III shortly after the party first finds the injured wyrmling. Reasserts authority over the wyrmling and treats the novice party with contempt; never a balanced level 1 combat encounter.
+**Role:** Acts on the spy’s report. Speaks Common to the whole terrace and understands the wyrmling’s Draconic. It intends to silence the scout and leave the rest to the wyrmling.
 
 {{pageNumber,auto}}
 {{footnote APPENDIX A | NPCS}}
@@ -744,7 +748,7 @@ ___
 ***Dagger.*** *Melee or Ranged Attack Roll:* +4, reach 5 ft. or range 20/60 ft. *Hit:* 4 (1d4 + 2) Piercing damage.
 }}
 
-*Uses the 2024 **Kobold Warrior**. Four kobolds serve the wyrmling; one is the muddy spy who reported its injury and exposure to Vyrathis’s watchers.*
+*Uses the 2024 **Kobold Warrior**. Four kobolds serve the wyrmling; one is the muddy spy who reported its injury and exposure to the overseer through forest watchers.*
 
 :
 
@@ -754,7 +758,7 @@ The guild operatives and the kobolds do not trust one another.
 
 - **Morale:** A lone operative reduced below half HP seeks cover or a way out. The kobolds scatter if two fall. The terrace attendant can also surrender or flee if the wyrmling falls.
 - **Exploiting Friction:** A commotion at the lean-to or an accusation about the tally can buy a round or two while the two factions argue.
-- **The Muddy Spy:** Watches from outside the enclosure and slips away after Vyrathis arrives. Its loyalty is to the adult.
+- **The Muddy Spy:** Watches outside the enclosure. When the young dragon arrives, the spy withdraws into the trees nearby to await orders.
 }}
 
 {{pageNumber,auto}}
@@ -806,11 +810,11 @@ ___
 
 {{note
 ##### Roleplaying the Wyrmling
-The wyrmling is proud, hurt, and desperate to retain the independent influence it has built. After Vyrathis’s ultimatum it faces the consequences of its own choices.
+The wyrmling is proud and hurt. After the overseer leaves, it wants to preserve its authority and hide its failure.
 
 **What works:**
 - **False reports or urgency** (Deception DC 12): Claiming scouts or watchmen are on the road can draw the guild's attention to the yard.
-- **Playing on Vyrathis's arrival** (Persuasion or Intimidation DC 13): Hinting that a loud fight will bring Vyrathis down on a messy site may convince it to let intruders withdraw rather than risk exposure.
+- **Before the landing** (Persuasion or Intimidation DC 13): Suggest that a quiet withdrawal would leave less for the approaching dragon to see.
 - **Flattery:** Treating it like a grand lord buys a beat of gloating while allies slip out below.
 
 **What doesn't work:**
@@ -819,15 +823,15 @@ The wyrmling is proud, hurt, and desperate to retain the independent influence i
 
 :
 
-## Vyrathis (Overwhelming Presence)
+## Young Green Dragon (Overseer)
 
-Do not treat Vyrathis as a balanced level 1 opponent. Use the Act III arrival scene and the checks below for characters who choose to hide, retreat or listen. His pin does not mechanically injure the wyrmling.
+Avoid combat. The pin causes no injury. **Poison Breath** (Recharge 5–6) fills a 30-foot Cone. DC 14 Constitution save, 42 (12d6) Poison damage on a failure or half on a success. Show the danger before anyone commits.
 
 | Action | Suggested Check | Notes |
 |:--------------|:---------------:|:------|
 | Slip through the treeline or north breach | Group Stealth DC 12 | Advantage if a freed captive can credibly assist |
 | Sprint across open mud | Athletics or Acrobatics DC 11 | Failure slows or exposes a character |
-| Linger hidden to overhear | Stealth DC 14 | Hear his rebuke about unwanted attention |
+| Linger hidden to overhear | Stealth DC 14 | Stay unseen during the rebuke |
 | Cover tracks beyond the wall | Survival DC 11 (auto with Dain) | Avoid pursuit if the cell has available operatives |
 
 {{pageNumber,auto}}
@@ -844,7 +848,7 @@ A **25 ft. × 25 ft. tower** sits inside a mossy, 6-foot-high perimeter wall enc
 - **Area 1 — Yard & Supply Lean-To.** The brazier looks toward the south wagon gate. The north breach opens into weeds behind the lean-to. Follow the screened route around the west of the tower to the cell's patched breach.
 - **Area 2 — Holding Cell.** A barred partition encloses the southwest corner of the ground floor under surviving masonry. The door faces into the room. The loose stone opens toward the screened west side of the yard.
 - **Area 3 — Ground Floor.** Rubble from the collapse lies west of the storeroom and stairs.
-- **Area 4 — Terrace.** A central-west collapse opens onto Area 3. An intact approach from the east stairhead runs along the north side. The wyrmling rests in the northwest corner. Dain and the operative stand on surviving floor along that side. The adult braces on the outer wall and aims his breath along the west edge. A surviving stone return at the east stairhead gives the party cover.
+- **Area 4 — Terrace.** A central-west collapse opens onto Area 3. An intact approach from the east stairhead runs along the north side. The wyrmling rests in the northwest corner. Dain and the operative stand on surviving floor along that side. The overseer braces on the outer wall and aims his breath along the west edge. A surviving stone return at the east stairhead provides Total Cover for those fully behind it.
 
 \column
 ## Rewards & Treasure
@@ -915,7 +919,7 @@ For wealthier campaigns, double the coin totals or tuck a *Potion of Healing* in
 
 ## Rules & System Reference Document
 
-This adventure is designed for use with the 2024 rules of the world's greatest roleplaying game. Core mechanics and baseline creature stat blocks (**Bandit**, **Commoner**, **Kobold Warrior**, and **Green Dragon Wyrmling**) are adapted from the **System Reference Document 5.2.1 ("SRD 5.2.1")** by Wizards of the Coast LLC, available at `https://dnd.wizards.com/resources/systems-reference-document`.
+This adventure is designed for use with the 2024 rules of the world's greatest roleplaying game. Core mechanics and baseline creature stat blocks (**Bandit**, **Commoner**, **Kobold Warrior**, **Green Dragon Wyrmling**, and **Young Green Dragon**) are adapted from the **System Reference Document 5.2.1 ("SRD 5.2.1")** by Wizards of the Coast LLC, available at `https://dnd.wizards.com/resources/systems-reference-document`.
 
 SRD 5.2.1 material is licensed under the **Creative Commons Attribution 4.0 International License (CC-BY-4.0)**, available at `https://creativecommons.org/licenses/by/4.0/legalcode`.
 

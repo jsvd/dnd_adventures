@@ -78,7 +78,7 @@ The roads around the eastern Fellreev have become unpredictable. Old protection 
 **Goal:** Investigate the disturbances, find the missing scout and blacksmith, and disrupt the operation at Larkesh.
 }}
 
-Scenes and expected challenges appear on pages 4–7. Session planning and climax adjudication appear on pages 8–9, with full appendices starting on page 13.
+Scenes and challenges appear on pages 4–8. Session planning and climax guidance follow on pages 9–10. Appendices start on page 14.
 
 \column
 
@@ -88,7 +88,7 @@ Scenes and expected challenges appear on pages 4–7. Session planning and clima
 
 **Act II: Old Road.** Displaced bandits confront a merchant under new protection. An abandoned camp offers traps, unsettling clues, supplies and optional recovery.
 
-**Act III: Tower of Larkesh.** Free Halden downstairs or climb to the terrace, where an operative questions Dain beside the wounded wyrmling. Its overseer, a young green dragon, arrives shortly after the party finds it. Leaving with Halden is a local victory.
+**Act III: Tower of Larkesh.** Free Halden downstairs or climb to the terrace. The wounded wyrmling Thessik may offer the party work before its overseer Drazhul arrives. Leaving with Halden is a local victory.
 
 Dain, Halden, or the scout's dispatch can point the survivors toward a Church contact in Rookroost. Delivering the warning opens a path into the larger campaign.
 
@@ -166,7 +166,7 @@ The adventure begins in 576 CY in the eastern Fellreev. Rookroost and Greenkeep 
 
 ### What Happened
 
-Bramble Hollow is not itself under a new protection racket. Disrupted trade and uncertain roads are making deliveries scarce and travellers anxious. Some merchants report safer passage under a new group from Rookroost; others face new demands and attacks by displaced bandits. A missing drover and a missing outpost watchman are among the reports; their fates need not share one cause.
+Bramble Hollow is not itself under a new protection racket. Disrupted trade and uncertain roads are making deliveries scarce and travellers anxious. Displaced bandits now stop even merchants who have paid the new group from Rookroost. A missing drover and a missing outpost watchman are among the reports; their fates need not share one cause.
 
 Halden, the village blacksmith, served customers on both sides of the old territorial arrangements. The new group offered regular paid work and protection for his iron and charcoal deliveries, in exchange for prioritising its orders and refusing rival customers. He refused. Its men took him to Larkesh to compel his cooperation. The villagers do not know exactly what happened.
 
@@ -187,7 +187,7 @@ Dain Harrow, an independent scout working with Fharlanghn's Church, stayed here 
 
 ### The Forge · The Apprentice
 
-Halden's apprentice witnessed armed men proposing an exclusive arrangement. Halden argued that he would not abandon old customers. He later vanished. Some villagers think he accepted a contract elsewhere; the apprentice suspects otherwise, but did not witness the seizure.
+Halden's apprentice witnessed armed men proposing an exclusive arrangement. Halden argued that he would not abandon old customers. He later vanished. Some villagers think he accepted a contract elsewhere; the apprentice suspects otherwise, but did not witness the seizure. A load of iron is due at the forge tomorrow. The carter wants guards for the last mile from the old milepost.
 
 | Information | Access | What It Reveals |
 |:------------|:------:|:----------------|
@@ -197,7 +197,7 @@ Halden's apprentice witnessed armed men proposing an exclusive arrangement. Hald
 
 ### Travellers · Contradictory Accounts
 
-A merchant praises the new group's escorts; another traveller complains that an old payment no longer buys safe passage. No witness knows that the group is a Thieves' Guild cell or that its leader has an independent agenda. None knows of a dragon.
+One merchant credits a Rookroost escort for getting a wagon through yesterday. Another asks, “How many guards did you need last spring?” Neither knows of a dragon, the guild connection or the lieutenant’s ambitions.
 
 {{note
 ##### Teaching Moment: Ask, Don't Guess
@@ -326,19 +326,72 @@ A broad-shouldered man with soot-stained hands looks up from the straw. “Dain 
 
 Once safe, Halden freely shares what Dain told him. A lieutenant in Rookroost's Thieves' Guild is working with the wyrmling to enforce the racket. Ask for Dain's Church contact at the Wayfarer's Shrine. The party can escort Halden back or send him on once he has a clear route to Bramble Hollow.
 
-### At the Stairhead
+### 4. The Broken Terrace
 
-The party hears the operative ask who in Rookroost knows Dain came here. Let the characters listen or talk. The wyrmling wants to know what Dain saw, and the operative wants to protect the lieutenant. The attendant can relay between Common and Draconic if needed.
+{{descriptive
+Rain patters on the floor below through a ragged hole in the terrace. Beyond it, a kobold winds strips of cloth around a green dragon’s torn wing. A hooded man grips a kneeling prisoner by the shoulder.
+
+“Who in Rookroost knows you came here?”
+
+The prisoner keeps his eyes on the stairs.
+}}
+
+Let hidden characters listen or act. Once Thessik notices them, it asks in Common, **“How many more of you are there?”** Wait for an answer.
+
+***Thessik.*** The wyrmling suspects the Church sent them. It wants to learn who knows about the tower. If challenged about the road, it asks, “How many wagons have I lost under escort?” It counts only the wagons it guards. If the party mentions the second demand for payment, it replies, “Precisely why I need more guards.”
+
+***Dain.*** If anyone mentions Bramble Hollow, he interrupts. “The smith. Did you find him?” Good news earns a relieved nod. He keeps Halden’s knowledge secret. His wrists are bound in front, his feet free. If the operative lets go, he looks to the party for a signal to run.
+
+***The operative.*** If the party shows the tally, Thessik turns on its partner. “You told me twelve. Where are the other thirty-three?” The operative releases Dain to snatch the sheet. Ask what the characters do.
+
+\column
+
+### An Offer of Employment
+
+Before the roar, Thessik tries to hire independent adventurers. It needs guards while its wing heals and wants eyes on the forge that answer directly to it.
+
+{{descriptive
+“You’ve come further than most. What are they paying you?”
+}}
+
+If the answer is little or nothing, let Thessik savour it. **“Then perhaps we should discuss your future.”**
+
+***The job.*** “Escort tomorrow’s iron cart from the old milepost to the forge. One mile.” Offer **20 gp for the party**, half now and half on returning with the names.
+
+***The catch.*** Before anyone agrees, Thessik adds, “Stay until the smith takes his orders. I want the name of every customer he agrees to supply.”
+
+Dain watches the characters. “And when you’ve got those names?”
+
+Thessik smiles. “I’ll know whom to offer my protection.”
+
+***A counteroffer.*** The party can insist that Halden go free and keep his customers. Thessik will concede both in return for the list. If they demand Dain too, ask how they’ll keep the Church away. A convincing plan earns his release. If a bluff is doubtful, use DC 12 Charisma (Deception). On a failure, Thessik demands proof. Dain refuses to promise a false report.
+
+***Accepting.*** Thessik sends the operative to fetch the advance from the guild silver, leaving Dain unguarded. If the money is gone, invite a counteroffer.
+
+***Refusing.*** Thessik still wants answers. Let the party bargain, withdraw or act. Skip the pitch entirely if fighting breaks out.
+
+{{pageNumber,auto}}
+{{footnote THE OLD ROAD TO LARKESH | THE BROKEN TERRACE}}
+
+\page
+
+# Drazhul’s Arrival
 
 ### The Overseer Approaches
 
-Use the first two omens as the party explores. When they find the wyrmling, let them act before the young dragon lands, even if they took a Short Rest. If they leave without finding it, the visit can happen offstage.
+Use the silence as the party explores. Save the roar until the characters have had a chance to change the situation. If Thessik offers work, let them hear the catch and respond first. If fighting starts first, sound the roar after one round. A Short Rest at the camp changes none of this. If the party leaves, the visit can happen offstage.
 
 | Stage | Omen | Effect |
 |:------|:-----|:-------|
 | **1. Silence** | Birds fall silent. A winged shadow crosses the clouds. | The spy looks expectant. |
 | **2. Panic** | A distant roar vibrates through the pines. | The attendant cries “Drazhul!” Thessik snaps in Draconic, “Who told him?” |
 | **3. Arrival** | Wings beat above the canopy. | The young dragon grips the northwest wall. |
+
+***At the roar.*** If still holding Dain, the operative glances skyward and loosens their grip. Dain can break away on a signal. Ask the players what they do before Drazhul lands. Keep any escape they have already secured.
+
+***If they struck a deal.*** At the roar, Thessik hisses in Common, “You came for the smith. That’s all.” Recruiting guards is further proof of disobedience. Thessik makes no new offer once Drazhul approaches.
+
+If the characters expose the bargain, Drazhul turns on Thessik. “Still hiring?” Give the party a chance to move while he demands an explanation. He still wants Dain silenced.
 
 \column
 
@@ -351,9 +404,9 @@ Green wings sweep the rain sideways. A dragon several times the wyrmling’s siz
 “Thessik. You were sent to watch a road. You started a war over it. You will explain this to Vyrathis yourself.”
 }}
 
-The overseer recognises Dain from the spy’s description. “There’s my scout.” It draws breath. Show the danger along the west edge and the shelter behind the east stairhead. Pause for the party to act (page 9).
+If Dain is out of sight, use page 10. Otherwise Drazhul recognises him. “There’s my scout.” It draws breath. Show the danger along the west edge and the shelter behind the east stairhead. Pause for the party to act (page 10).
 
-Dain and the operative die if still in the blast. The attendant ducks behind masonry. The wyrmling is immune to poison and unharmed by the claw.
+If he breathes, Dain and the operative die only if caught in the blast. The attendant ducks behind masonry. The wyrmling is immune to poison and unharmed by the claw.
 
 If Drazhul spots the party, he asks in Common, “And these?” Thessik answers in Draconic, “I can deal with them.”
 
@@ -361,7 +414,7 @@ Drazhul replies in Common, “Then prove I was right to spare you.”
 
 Whether or not he spots the party, Drazhul releases Thessik and flies off.
 
-**Final opposition.** If fighting breaks out, use those still present, usually the wyrmling and one attendant. The wyrmling’s weakened breath starts unavailable (Appendix B). Signal it with a ragged cough. The party can still bargain or retreat.
+**Final opposition.** If the party kept the bargain secret, Thessik lets them leave in return for their silence. Otherwise it may fight alongside its attendant, bargain or retreat. Signal its weakened breath with a cough (Appendix B).
 
 ### Aftermath & Returning Home
 
@@ -469,6 +522,7 @@ If the overseer kills Dain, let the loss follow from events in play. Record who 
 | **Clean rescue** | Both captives escape. Dain can brief the Church. |
 | **Costly victory** | Dain dies. Rescuing Halden or disrupting the operation still helps Bramble Hollow. Halden or Dain's dispatch gives the party a way to reach the Church. |
 | **Negotiated escape** | The party bargains, hides or withdraws with survivors. The wyrmling must deal with its failure. |
+| **Hired guards** | If the party withholds the names, it forfeits the balance. If it hands them over, the cell targets Halden’s customers next. |
 | **Wyrmling absent or dead** | The overseer questions the spy about the raid and the intruders, if detected. |
 | **Retreat or capture** | The cell reacts to the breach; regrouping remains possible where the situation permits. |
 
@@ -476,10 +530,10 @@ If the overseer kills Dain, let the loss follow from events in play. Record who 
 
 Everything needed to run this adventure with the 2024 rules is included at the back of this booklet:
 
-- **Appendix A (page 13):** Full NPC profiles with appearance, personality, and voice cues.
-- **Appendix B (pages 14–15):** Combat profiles, faction notes and guidance for the young dragon’s visit.
-- **Appendix C (page 16):** Tower spatial layout, sightlines, printable handouts, and village rewards.
-- **Appendix D (page 17):** Rules attribution and fan-content notice.
+- **Appendix A (page 14):** Full NPC profiles with appearance, personality, and voice cues.
+- **Appendix B (pages 15–16):** Combat profiles, faction notes and guidance for the young dragon’s visit.
+- **Appendix C (page 17):** Tower spatial layout, sightlines, printable handouts, and village rewards.
+- **Appendix D (page 18):** Rules attribution and fan-content notice.
 
 {{pageNumber,auto}}
 {{footnote THE OLD ROAD TO LARKESH | CLIMAX AND AFTERMATH}}
@@ -649,7 +703,7 @@ Summarize what the party knows, the immediate problem, and the surroundings. The
 
 **Personality:** Ambitious, vain and calculating. It has hidden the deal from both superiors. It would rather risk a fight on a torn wing than admit it needs help.
 
-**Voice:** Sibilant, brittle, punctuated by harsh coughs. "Obey, worms! You do not speak of my wing—not to the watch, not to anyone!"
+**Voice:** Soft and precise when bargaining. “What are they paying you?” Thessik switches to Draconic when rattled.
 
 **Role:** The cell’s partner in Area 4. It can be bypassed, distracted or bargained with. If Drazhul threatened Thessik, it fears what he’ll do if it fails.
 
@@ -797,7 +851,7 @@ ___
 **Skills** :: Perception +4, Stealth +3
 **Immunities** :: Poison; Poisoned
 **Senses** :: Blindsight 10 ft., Darkvision 60 ft., Passive Perception 14
-**Languages** :: Draconic
+**Languages** :: Common, Draconic
 **CR** :: 2 (XP 450; PB +2) *(injured variant; encounter balance provisional)*
 ___
 ***Torn Wing.*** The wyrmling cannot fly. It prioritizes appearing strong from its perch over pursuing fleeing intruders into the forest.
@@ -862,7 +916,7 @@ A **25 ft. × 25 ft. tower** sits inside a mossy, 6-foot-high perimeter wall enc
 | Bramble Hollow | Warm lodging and travel rations; grateful locals may pool up to 30 gp if the party helps |
 | Halden, if rescued | Free weapon/armor repair and a future contact |
 | Abandoned camp | One Potion of Healing, spare rope, 5 sp; optional second potion as described in Act II |
-| Tower salvage | Up to 35 gp in guild silver and usable camping gear; optional Church reward of 50 gp for the warning |
+| Tower salvage | Up to 35 gp in guild silver (less wages paid) and usable camping gear; optional Church reward of 50 gp for the warning |
 
 
 

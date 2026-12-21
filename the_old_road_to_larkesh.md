@@ -428,13 +428,13 @@ Let hidden characters listen or act. Once Thessik notices them, it asks in Commo
 
 ***Buying time.*** Flattery gets Thessik talking while friends slip away. A false warning about scouts can divert the guild (DC 12 Deception). A plausible offer to leave quietly before Drazhul lands can win a withdrawal (DC 13 Persuasion or Intimidation). Mocking the wing risks a fight.
 
-***If they attack.*** Roll Initiative. Use p. 15 for the operative and kobold and p. 16 for Thessik. Sound the roar after one round. Keep Initiative and track Thessik’s turns across the interruption. Allow a rescue or early defeat to change what follows.
+***If they attack Thessik.*** Go straight to Stage 2 (p. 9) before resolving the attack or spending resources. Pause Initiative if underway. The attacker keeps their action and can choose again after Drazhul leaves.
 
 \column
 
 ### An Offer of Employment
 
-Before the roar, Thessik tries to hire independent adventurers. It needs guards while its wing heals and wants eyes on the forge that answer directly to it.
+Thessik needs guards while its wing heals and wants its own eyes on the forge. Skip the pitch if fighting starts.
 
 {{descriptive
 “You’ve come further than most. What are they paying you?”
@@ -454,11 +454,15 @@ Thessik smiles. “I’ll know whom to offer my protection.”
 
 ***Accepting.*** Thessik sends the operative to fetch the advance from the guild silver, leaving Dain unguarded. If the money is gone, invite a counteroffer.
 
-***Refusing.*** Thessik still wants answers. Let the party bargain, withdraw or act. Skip the pitch entirely if fighting breaks out.
+***Refusing.*** Thessik presses for the name of whoever sent them.
 
 {{note
 ##### When to interrupt
-Let them hear the catch and answer. Resolve any action they commit to. Then sound the roar (p. 9). If they stay hidden, let them act on what they see. The offer ends at the roar.
+If nobody attacks Thessik, sound the roar (p. 9) after the first of these events.
+
+* The party answers the offer, catch included.
+* The first rescue attempt or attack on a guard resolves.
+* Hidden listeners hear Dain bluff, “The Church knows I’m here.”
 }}
 
 {{pageNumber,auto}}
@@ -472,15 +476,15 @@ Let them hear the catch and answer. Resolve any action they commit to. Then soun
 
 *Allow 15 minutes for Drazhul and 30 for the aftermath on the terrace.*
 
-Use Stage 1 during exploration below. On the terrace, pick up at Stage 2 when prompted on page 8. If the party has left, run the visit offstage.
+Drazhul is already approaching. Use Stage 1 below the terrace. At the first trigger on page 8, pause combat and run Stages 2 and 3. If the party has left, run the visit offstage.
 
 | Stage | Omen | Effect |
 |:------|:-----|:-------|
 | **1. Silence** | Birds fall silent. A winged shadow crosses the clouds. | The spy looks expectant. |
-| **2. Panic** | A distant roar vibrates through the pines. | If present, the attendant cries “Drazhul!” Thessik snaps in Draconic, “Who told him?” |
+| **2. Panic** | A roar shakes the pines. Thessik recoils. | If present, the attendant cries “Drazhul!” Thessik snaps in Draconic, “Who told him?” |
 | **3. Arrival** | Wings beat above the canopy. | Drazhul lands. |
 
-***At the roar.*** If still holding Dain, the operative glances skyward and loosens their grip. Ask what the party does before Drazhul lands. On a signal Dain can break away and move up to 30 feet without provoking Opportunity Attacks.
+***At the roar.*** If still holding Dain, the operative glances skyward and loosens their grip. Ask if anyone signals Dain. On a signal he can break away and move up to 30 feet without provoking Opportunity Attacks.
 
 ***If they struck a deal.*** At the roar, Thessik hisses in Common, “You came for the smith. That’s all.” Recruitment ends here.
 
@@ -494,8 +498,6 @@ Green wings sweep the rain sideways. A dragon several times the wyrmling’s siz
 
 If the party exposes the deal, Drazhul turns on Thessik. “Still hiring?” Give the party a chance to move while he demands an explanation. He still wants Dain silenced.
 
-***If Thessik is gone,*** skip the pin and rebuke. Drazhul seeks the spy’s account. Let a missed clue go.
-
 ***If anyone challenges him,*** warn them plainly. This dragon can kill them in a single breath. For hiding and escape, see p. 16.
 
 ### Saving Dain
@@ -506,7 +508,7 @@ If the party exposes the deal, Drazhul turns on Thessik. “Still hiring?” Giv
 
 **2. Commit.** “There’s my scout.” Drazhul braces against the northwest wall. Lay out a 30-foot Cone toward Dain’s current position (example, p. 25). **Fix its direction now.** Show the sheltered side of the stairhead wall. Warn that even a successful save may be fatal.
 
-**3. Intervene.** Pause Initiative. Ask each player what they do. For this rescue only, each PC can move up to their Speed or take one action to help someone escape. An adjacent rescuer can spend that action to move together with Dain up to half the rescuer’s Speed. If he didn’t run at the roar, Dain can run up to 30 feet on a signal. These moves provoke no Opportunity Attacks. Drazhul can’t redirect the blast.
+**3. Intervene.** Ask each player what they do. For this rescue only, each PC can move up to their Speed or take one action to help someone escape. An adjacent rescuer can spend that action to move together with Dain up to half the rescuer’s Speed. If he didn’t run at the roar, Dain can run up to 30 feet on a signal. These moves provoke no Opportunity Attacks. Drazhul can’t redirect the blast.
 
 {{note
 ##### Poison Breath
@@ -517,17 +519,15 @@ Dain and the operative die if still exposed. The attendant dives for shelter if 
 
 ### The Threat
 
-If both dragons are present and Drazhul spots the party, he asks in Common, “And these?” Thessik answers in Draconic, “I can deal with them.”
+If Drazhul spots the party, he asks in Common, “And these?” Thessik answers in Draconic, “I can deal with them.” Drazhul replies in Common, “Then prove I was right to spare you.”
 
-Drazhul replies in Common, “Then prove I was right to spare you.”
-
-Drazhul releases Thessik and flies off. Omit any part that no longer fits.
+If the party stays hidden, skip that exchange. Either way, Drazhul releases Thessik and flies off.
 
 ***Why he leaves.*** Drazhul wants his visit kept quiet. If Dain escaped, he leaves the pursuit to Thessik or any surviving agents.
 
-**After the threat.** If present, Thessik attacks witnesses unless discreet recruits honour their deal or someone offers a credible cover story. Let it bargain if cornered. A surviving interrogator flees with the tally if available. The attendant may flee or yield if Thessik falls.
+**After the threat.** Thessik attacks visible witnesses unless discreet recruits honour their deal or someone offers a credible cover story. Let it bargain if cornered. A surviving interrogator flees with the tally if available. The attendant may flee or yield if Thessik falls.
 
-Resume Initiative where it stopped or roll if a fight begins. Keep Thessik’s wounds and breath state (p. 16). Record who escaped and what Drazhul saw.
+Resume the interrupted turn or roll Initiative if combat begins. Use pp. 15–16. Keep Thessik’s current HP and breath state. Note who escaped and what Drazhul saw.
 
 {{pageNumber,auto}}
 {{footnote THE OLD ROAD TO LARKESH | ACT III | DRAZHUL}}

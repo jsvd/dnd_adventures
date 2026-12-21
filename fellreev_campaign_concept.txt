@@ -171,9 +171,9 @@ Default climax, subject to player actions:
   of the young dragon's breath and give the players time to act. Dain
   and the operative die if still exposed. The attendant takes cover.
   The wyrmling is immune to poison.
-- If the overseer notices intruders, the wyrmling claims it can handle
-  them. Impatient and dismissive, the overseer takes it at its word,
-  releases it and leaves. The wounded wyrmling has its pride to defend.
+- If Drazhul notices intruders, Thessik claims it can handle them.
+  Drazhul replies in Common, “Then prove I was right to spare you.”
+  He releases Thessik and leaves. Thessik now fears for its life.
   Use the foes actually left, normally the wyrmling and one attendant.
 - The overseer assumes Dain is the only witness who can alert the Church.
   It missed Dain's conversation with Halden. If Halden made it home,

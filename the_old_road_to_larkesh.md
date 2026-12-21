@@ -355,7 +355,11 @@ The overseer recognises Dain from the spy’s description. “There’s my scout
 
 Dain and the operative die if still in the blast. The attendant ducks behind masonry. The wyrmling is immune to poison and unharmed by the claw.
 
-If the overseer spots the party, it asks in Common, “And these?” The wyrmling answers in Draconic, “I can deal with them.” “Then do it.” Either way, the overseer releases the wyrmling and flies off.
+If Drazhul spots the party, he asks in Common, “And these?” Thessik answers in Draconic, “I can deal with them.”
+
+Drazhul replies in Common, “Then prove I was right to spare you.”
+
+Whether or not he spots the party, Drazhul releases Thessik and flies off.
 
 **Final opposition.** If fighting breaks out, use those still present, usually the wyrmling and one attendant. The wyrmling’s weakened breath starts unavailable (Appendix B). Signal it with a ragged cough. The party can still bargain or retreat.
 
@@ -647,7 +651,7 @@ Summarize what the party knows, the immediate problem, and the surroundings. The
 
 **Voice:** Sibilant, brittle, punctuated by harsh coughs. "Obey, worms! You do not speak of my wing—not to the watch, not to anyone!"
 
-**Role:** The cell’s partner in Area 4. It can be bypassed, distracted or bargained with. Once the overseer leaves, it wants to prove it can still command the tower.
+**Role:** The cell’s partner in Area 4. It can be bypassed, distracted or bargained with. If Drazhul threatened Thessik, it fears what he’ll do if it fails.
 
 :
 

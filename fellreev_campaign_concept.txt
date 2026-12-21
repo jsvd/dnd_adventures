@@ -64,8 +64,10 @@ moves after Larkesh remain open.
 The alliance disturbs the balance among established protection rackets.
 Previously, experienced travellers knew whom to pay and which routes to
 avoid. The lieutenant's dragon-backed enterprise expands, absorbs or
-pushes aside competitors and seeks control of commerce. Some stretches
-become safer; others become dangerous when old arrangements collapse.
+pushes aside competitors and seeks control of commerce. An escort may
+get a wagon through, but the takeover has made travel less predictable.
+Thessik counts only escorted wagons and ignores the new dangers its
+expansion has created, including the second demand for payment in Act II.
 Displaced bandits, retaliation, mistaken allegiances and opportunistic
 attacks produce deaths and disappearances. Not every victim was taken by
 the lieutenant's cell. Abduction is not the central enterprise. Larkesh is
@@ -145,9 +147,9 @@ The overseer acts on its own authority. It wants to silence the scout,
 discipline the wyrmling and get back to its own affairs. Vyrathis stays
 offstage. No orders or prior knowledge from him are required.
 
-The overseer arrives shortly after the party finds the injured wyrmling,
-whether or not they took a Short Rest. If they bypass the terrace and
-leave, the visit can happen offstage.
+Give the party time to act on the terrace, even after a Short Rest. Let
+them respond to any offer before the roar. If combat starts immediately,
+sound the roar after the first round. The visit can happen offstage.
 
 Default tower layout and staffing:
 - Halden is in the southwest ground-floor cell. From the screened west
@@ -158,6 +160,23 @@ Default tower layout and staffing:
   northwest perch. Dain and an operative are together on that side. The
   operative is already questioning him when the party reaches the east
   stairhead. Give the party a chance to listen, speak or act.
+
+Thessik's offer (optional):
+- The apprentice mentions tomorrow's iron delivery. Thessik speaks Common
+  and tries to recruit independent adventurers as personal informants.
+  Escort the cart the last mile from the old milepost to Halden's forge,
+  then report every customer he agrees to supply. Offer the party 10 gp
+  up front and 10 gp on returning with the names, from the same 35 gp
+  available as salvage. Sending the operative for silver leaves Dain free
+  to move. The party can also use the tally to distract the operative.
+- Thessik will trade Halden's freedom and choice of customers for the
+  list. To win Dain's release, address the risk of Church intervention.
+  He will not promise a false report. At the roar, a distracted guard
+  gives Dain a chance to break away on the party's signal.
+- Protecting the cart and handing over names are separate decisions.
+  Withhold the list and lose the balance. Deliver it and the cell can
+  pressure the smith's customers directly. Track which promises survive
+  the visit and whether Halden can actually return to his forge.
 
 Default climax, subject to player actions:
 - At the approaching roar, the attendant cries “Drazhul!” Thessik asks
@@ -171,10 +190,15 @@ Default climax, subject to player actions:
   of the young dragon's breath and give the players time to act. Dain
   and the operative die if still exposed. The attendant takes cover.
   The wyrmling is immune to poison.
+- Recruitment ends at the roar. If the party agreed, Thessik urges them
+  to conceal the bargain. Drazhul would see hiring more guards as further
+  disobedience. If the party exposes the offer, give them a chance to
+  move while he demands an explanation. Dain remains a target.
 - If Drazhul notices intruders, Thessik claims it can handle them.
   Drazhul replies in Common, “Then prove I was right to spare you.”
   He releases Thessik and leaves. Thessik now fears for its life.
-  Use the foes actually left, normally the wyrmling and one attendant.
+  Thessik lets discreet recruits go in exchange for silence. If fighting
+  follows, use the foes still present.
 - The overseer assumes Dain is the only witness who can alert the Church.
   It missed Dain's conversation with Halden. If Halden made it home,
   the warning has already escaped.

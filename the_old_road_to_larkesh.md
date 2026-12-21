@@ -228,7 +228,7 @@ Offer directions, water and a request to look for Halden and Dain. The apprentic
 
 # Act II: The Old Road
 
-### A Contested Road
+### A Contested Road (Map, p. 20)
 
 On the way to Larkesh, the party finds three displaced bandits confronting a merchant. The merchant paid the new Rookroost group for this journey. The bandits formerly collected protection money on this stretch; forced out, they now demand payment from passing travellers. They are desperate and aggressive, not servants of Larkesh.
 
@@ -1093,6 +1093,31 @@ Original adventure text, characters (Halden, Dain Harrow, Thessik, Drazhul, and 
 
 {{pageNumber,auto}}
 {{footnote APPENDIX D | LEGAL}}
+
+\page
+
+# Appendix E: Encounter Maps
+
+{{wide
+## A Contested Road
+
+![A Contested Road](https://raw.githubusercontent.com/jsvd/dnd_adventures/main/images/contested_road.png){width:100%}
+
+*1 square = 5 feet • 80 × 60 feet • Act II, page 5*
+}}
+
+### Setting the Scene
+
+The party approaches from the left. Place the merchant and mule near the middle of the road. One bandit confronts the merchant while the other two watch opposite approaches.
+
+\column
+
+### Around the Road
+
+The rocks and fallen log offer cover. Characters can skirt the confrontation through the trees. The narrow trail at the lower right leads to the abandoned camp.
+
+{{pageNumber,auto}}
+{{footnote APPENDIX E | ENCOUNTER MAPS}}
 
 \page
 

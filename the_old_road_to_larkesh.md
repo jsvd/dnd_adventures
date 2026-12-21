@@ -392,7 +392,7 @@ Guild operatives may take useful intruders alive for interrogation. If they defe
 
 # The Broken Terrace
 
-### 4. At the Stairhead
+### 4. At the Stairhead (Maps, pp. 22–23)
 
 The stairs emerge on the east behind a stone return. An intact strip runs along the north side to Thessik’s northwest perch. Dain and the operative are a few steps south of it. Adjust for anyone who moved.
 
@@ -1001,12 +1001,12 @@ Avoid combat. The pin causes no injury. **Poison Breath** (Recharge 5–6) fills
 
 ## Tower Layout
 
-A **25 ft. × 25 ft. tower** sits inside a mossy, 6-foot-high perimeter wall enclosing a muddy yard roughly **60 feet wide by 50 feet deep**. The ground floor opens onto the yard to the south. The east stairs rise 15 feet to the roofless terrace.
+A **35 ft. × 35 ft. tower** sits inside a mossy, 6-foot-high perimeter wall enclosing a muddy yard roughly **70 feet wide by 60 feet deep**. The ground floor opens onto the yard to the south. The east stairs rise 15 feet to the roofless terrace.
 
 - **Area 1 — Yard & Supply Lean-To.** The brazier looks toward the south wagon gate. The north breach opens into weeds behind the lean-to. Follow the screened route around the west of the tower to the cell's patched breach.
 - **Area 2 — Holding Cell.** A barred partition encloses the southwest corner of the ground floor under surviving masonry. The door faces into the room. The loose stone opens toward the screened west side of the yard.
 - **Area 3 — Ground Floor.** Rubble from the collapse lies west of the storeroom and stairs.
-- **Area 4 — Terrace.** A central-west collapse opens onto Area 3. An intact approach from the east stairhead runs along the north side. The wyrmling rests in the northwest corner. Dain and the operative stand on surviving floor along that side. The overseer braces on the outer wall and aims at Dain, normally along the west edge. A surviving stone return at the east stairhead provides Total Cover for those fully behind it.
+- **Area 4 — Terrace.** A 10-by-15-foot hole opens above the rubble in Area 3 (maps, pp. 22–23). An intact approach from the east stairhead runs along the north side. The wyrmling rests in the northwest corner. Dain and the operative stand on surviving floor along that side. The overseer braces on the outer wall and aims at Dain, normally along the west edge. A surviving stone return at the east stairhead provides Total Cover for those fully behind it.
 
 \column
 ## What the Party Can Use
@@ -1141,6 +1141,32 @@ The bloodied spearhead lies among the splinters west of the firepit. The supply 
 
 {{pageNumber,auto}}
 {{footnote APPENDIX E | ENCOUNTER MAPS}}
+
+\page
+
+# The Broken Terrace
+
+{{wide
+![The Broken Terrace](https://raw.githubusercontent.com/jsvd/dnd_adventures/main/images/broken_terrace.png){width:94%,display:block,margin:auto}
+
+*1 square = 5 feet • 35 × 35 feet • North is up • Act III, pages 8–9*
+
+The eastern stairs descend 15 feet to the storeroom. The opening drops the same distance to the rubble below.
+}}
+
+{{pageNumber,auto}}
+{{footnote APPENDIX E | ENCOUNTER MAPS}}
+
+\page
+
+{{wide
+![The Broken Terrace DM diagram](https://raw.githubusercontent.com/jsvd/dnd_adventures/main/images/terrace_dm.png){width:88%,display:block,margin:auto}
+
+**For the DM.** The arrow shows one escape from the illustrated Cone. If Dain moves before Drazhul takes aim, use Dain’s actual position and check whether Drazhul can still identify him. Show the Cone and pause for the players to respond before resolving the breath (p. 9).
+}}
+
+{{pageNumber,auto}}
+{{footnote APPENDIX E | TERRACE • DM ONLY}}
 
 \page
 

@@ -94,7 +94,7 @@ Bringing Halden home matters even if Dain dies. Breaking the operation also help
 1. **Prepare the party.** Have characters ready. Ask why they’re travelling together to Rookroost and what might persuade them to help a stranger. Agree on limits for captivity and violence (p. 13).
 2. **Meet the cast.** Read the timeline and roster opposite. Mark the profiles on p. 14. Keep the two guild operatives distinct from the three displaced bandits.
 3. **Bookmark the creatures.** On p. 15, mark Guild Operative, Road Merchant and Kobold Attendant. On p. 16, mark injured Thessik and Drazhul’s breath. Review the 2024 rules for cover, hiding and Short Rests.
-4. **Sketch the tower.** Use p. 17. Mark the west breach, the gap in the terrace and the stone shelter at the stairhead. Read p. 9 before running the rescue.
+4. **Review the maps.** Use pp. 20–25. Locate the cell’s west wall, the terrace opening and the stairhead shelter. Read p. 9 before running the rescue.
 5. **Separate the clues.** Cut out or cover the three handouts on p. 18. Reveal each when found.
 
 ### At the Table
@@ -284,7 +284,7 @@ If they find the spearhead, ask what they think happened to the attacker. The ma
 # Act III: Tower of Larkesh
 
 {{wide
-**90–120 minutes for the tower.** Yard and alarm below • Cell and stairs p. 7 • Terrace p. 8 • Drazhul p. 9 • Layout p. 17
+**90–120 minutes for the tower.** Yard map p. 22 • Cell and stairs p. 7 • Terrace p. 8 • Drazhul p. 9 • Layout p. 17
 }}
 
 {{descriptive
@@ -366,7 +366,7 @@ Dain told Halden this overnight. Neither the spy nor Drazhul knows that the warn
 
 \column
 
-### 3. The Ground Floor (Map, p. 24)
+### 3. The Ground Floor (Map, p. 23)
 
 The south doorway opens into a cluttered storeroom. Two kobolds are grinding a poultice for Thessik’s torn wing. Rubble lies beneath the collapse to the west. Stairs on the east wall climb 15 feet to the terrace.
 
@@ -392,7 +392,7 @@ Guild operatives may take useful intruders alive for interrogation. If they defe
 
 # The Broken Terrace
 
-### 4. At the Stairhead (Maps, pp. 22–23)
+### 4. At the Stairhead (Maps, pp. 24–25)
 
 The stairs emerge on the east behind a stone return. An intact strip runs along the north side to Thessik’s northwest perch. Dain and the operative are a few steps south of it. Adjust for anyone who moved.
 
@@ -999,14 +999,14 @@ Avoid combat. The pin causes no injury. **Poison Breath** (Recharge 5–6) fills
 
 # Appendix C: Layout & Evidence
 
-## Tower Layout
+## Tower Layout (Maps, pp. 22–25)
 
 A **35 ft. × 35 ft. tower** sits inside a mossy, 6-foot-high perimeter wall enclosing a muddy yard roughly **70 feet wide by 60 feet deep**. The ground floor opens onto the yard to the south. The east stairs rise 15 feet to the roofless terrace.
 
 - **Area 1 — Yard & Supply Lean-To.** The brazier looks toward the south wagon gate. The north breach opens into weeds behind the lean-to. Follow the screened route around the west of the tower to the cell's patched breach.
 - **Area 2 — Holding Cell.** A barred partition encloses a 10-by-15-foot cell in the southwest corner of the ground floor under surviving masonry. The door faces into the room. The loose stone opens toward the screened west side of the yard.
 - **Area 3 — Ground Floor.** Rubble from the collapse lies west of the storeroom and stairs.
-- **Area 4 — Terrace.** A 10-by-15-foot hole opens above the rubble in Area 3 (maps, pp. 22–23). An intact approach from the east stairhead runs along the north side. The wyrmling rests in the northwest corner. Dain and the operative stand on surviving floor along that side. The overseer braces on the outer wall and aims at Dain, normally along the west edge. A surviving stone return at the east stairhead provides Total Cover for those fully behind it.
+- **Area 4 — Terrace.** A 10-by-15-foot hole opens above the rubble in Area 3 (maps, pp. 24–25). An intact approach from the east stairhead runs along the north side. The wyrmling rests in the northwest corner. Dain and the operative stand on surviving floor along that side. The overseer braces on the outer wall and aims at Dain, normally along the west edge. A surviving stone return at the east stairhead provides Total Cover for those fully behind it.
 
 \column
 ## What the Party Can Use
@@ -1144,6 +1144,46 @@ The bloodied spearhead lies among the splinters west of the firepit. The supply 
 
 \page
 
+# Tower of Larkesh Yard
+
+{{wide
+![Tower of Larkesh Yard](https://raw.githubusercontent.com/jsvd/dnd_adventures/main/images/larkesh_yard.png){width:100%,display:block,margin:auto}
+
+*1 square = 5 feet • Enclosure 70 × 60 feet • North is up • Act III, page 6*
+}}
+
+### South Gate
+
+From the brazier, the guard can see the broken wagon gate. The tower entrance faces south. Use the alarm responses on page 6 if the guard spots trouble.
+
+\column
+
+### North Breach
+
+The weeds, lean-to and short stone wall screen the approach to Halden’s cell. If the guard moves, check the new sightline. See page 7 for the loose stone.
+
+{{pageNumber,auto}}
+{{footnote APPENDIX E | ENCOUNTER MAPS}}
+
+\page
+
+# Larkesh Ground Floor
+
+{{wide
+![Larkesh Ground Floor](https://raw.githubusercontent.com/jsvd/dnd_adventures/main/images/larkesh_ground_floor.png){width:92%,display:block,margin:auto}
+
+*1 square = 5 feet • 35 × 35 feet • North is up • Act III, page 7*
+
+**Area 2.** The barred cell opens east. The loose stone is low in the west wall, beside Halden’s bed.
+
+**Area 3.** The rubble lies beneath the terrace opening. The east stairs rise 15 feet to the stairhead on page 24.
+}}
+
+{{pageNumber,auto}}
+{{footnote APPENDIX E | ENCOUNTER MAPS}}
+
+\page
+
 # The Broken Terrace
 
 {{wide
@@ -1167,23 +1207,6 @@ The eastern stairs descend 15 feet to the storeroom. The opening drops the same 
 
 {{pageNumber,auto}}
 {{footnote APPENDIX E | TERRACE • DM ONLY}}
-
-\page
-
-# Larkesh Ground Floor
-
-{{wide
-![Larkesh Ground Floor](https://raw.githubusercontent.com/jsvd/dnd_adventures/main/images/larkesh_ground_floor.png){width:92%,display:block,margin:auto}
-
-*1 square = 5 feet • 35 × 35 feet • North is up • Act III, page 7*
-
-**Area 2.** The barred cell opens east. The loose stone is low in the west wall, beside Halden’s bed.
-
-**Area 3.** The rubble lies beneath the terrace opening. The east stairs rise 15 feet to the stairhead on page 22.
-}}
-
-{{pageNumber,auto}}
-{{footnote APPENDIX E | ENCOUNTER MAPS}}
 
 \page
 

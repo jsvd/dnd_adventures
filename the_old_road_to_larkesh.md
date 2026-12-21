@@ -32,6 +32,14 @@
   font-size: 1.12em;
   line-height: 1.35;
 }
+.page .wide img[alt="Old Road route"] {
+  display: block;
+  width: 100%;
+  height: 128px;
+  object-fit: cover;
+  object-position: 50% 62%;
+  margin: 4px auto;
+}
 </style>
 
 {{frontCover}}
@@ -58,6 +66,8 @@ For the world's greatest roleplaying game
 **4–5 first-time players • Levels 1–2 • 2024 rules • 1–2 sessions • 5–6 hours with breaks**
 
 The forge in Bramble Hollow is cold. A scout sent to investigate the failing protection rackets has followed a carter’s lead to a ruined tower. Neither has returned. The adventurers are passing through on their way to Rookroost.
+
+![Old Road route](https://raw.githubusercontent.com/jsvd/dnd_adventures/main/images/old_road_route.png)
 }}
 
 ## Key Plot Points

@@ -1015,25 +1015,31 @@ Old protection agreements are failing. Some caravans pass safely while others va
 = Appendix D: Legal & Attribution <legal>
 
 #spread[
-== Rules & System Reference Document
+== System Reference Document
 
-This adventure is designed for use with the 2024 rules of the world's greatest roleplaying game. Core mechanics and baseline creature stat blocks (*Bandit*, *Commoner*, *Kobold Warrior*, *Green Dragon Wyrmling*, and *Young Green Dragon*) are adapted from the *System Reference Document 5.2.1 ("SRD 5.2.1")* by Wizards of the Coast LLC, available on the #link("https://dnd.wizards.com/resources/systems-reference-document")[SRD resources page].
+This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at #link("https://www.dndbeyond.com/srd")[https://www.dndbeyond.com/srd]. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at #link("https://creativecommons.org/licenses/by/4.0/legalcode")[https://creativecommons.org/licenses/by/4.0/legalcode].
 
-SRD 5.2.1 material is licensed under the *Creative Commons Attribution 4.0 International License (CC-BY-4.0)*, available in the #link("https://creativecommons.org/licenses/by/4.0/legalcode")[license text].
+The adventure adapts the Bandit, Commoner, Kobold Warrior, Green Dragon Wyrmling and Young Green Dragon entries for its encounters.
 
 == Typography & Design
 
 The layout adapts the #link("https://github.com/naturalcrit/homebrewery")[Homebrewery V3 5e PHB theme] by NaturalCrit. The original software is © 2016 Scott Tolksdorf, #link("https://github.com/naturalcrit/homebrewery/blob/master/license")[MIT license].
 
-Bookinsanity, Mr Eaves Small Caps, Scaly Sans and Nodesto Caps Condensed by Solbera and Ners, converted from WOFF2 for this edition, are available under #link("https://creativecommons.org/licenses/by-sa/4.0/")[CC BY-SA 4.0].
+Bookinsanity, Mr Eaves Small Caps, Scaly Sans, Scaly Sans Caps and Nodesto Caps Condensed by Solbera and Ners, converted from WOFF2 for this edition, are available under #link("https://creativecommons.org/licenses/by-sa/4.0/")[CC BY-SA 4.0].
 
 #colbreak()
 
 == Unofficial Fan Content Notice
 
-_The Old Road to Larkesh_ is *unofficial Fan Content* permitted under the Wizards of the Coast Fan Content Policy. It is not approved or endorsed by Wizards of the Coast. Portions of the materials used—including references to Greyhawk, the Fellreev Forest, Rookroost, Greenkeep, Tenh, Iuz, Fharlanghn, Tiamat, and Rookroost’s Thieves’ Guild—are property of Wizards of the Coast. ©Wizards of the Coast LLC.
+The Old Road to Larkesh is unofficial Fan Content permitted under the #link("https://company.wizards.com/en/legal/fancontentpolicy")[Fan Content Policy]. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.
+
+Greyhawk setting material belongs to Wizards of the Coast. This includes the Fellreev Forest, Rookroost, Greenkeep, Tenh, Iuz, Fharlanghn, Tiamat and Rookroost’s Thieves’ Guild as used here.
+
+== License Scope
 
 Original adventure text, characters (Halden, Dain Harrow, Thessik, Drazhul, and Vyrathis), locations (Bramble Hollow and the Tower of Larkesh), and encounter design are homebrew creations for personal and community table play.
+
+The repository’s license excludes third-party material. Each rights holder’s terms apply separately.
 ]
 ]
 

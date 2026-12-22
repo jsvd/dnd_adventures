@@ -1307,23 +1307,25 @@ The fledgling's survival is the emotional heart of this adventure. If the party'
 
 ## System Reference Document
 
-This adventure is designed for use with the fifth edition of the world's greatest roleplaying game. It uses rules and creature stat blocks available in the System Reference Document (SRD 5.2.1) published under the Creative Commons license (CC-BY-4.0) by Wizards of the Coast.
+This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at [https://www.dndbeyond.com/srd](https://www.dndbeyond.com/srd). The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at [https://creativecommons.org/licenses/by/4.0/legalcode](https://creativecommons.org/licenses/by/4.0/legalcode).
 
-**Creatures used from the SRD:** Animated Armor, Flying Sword, Rug of Smothering, Scarecrow, Spectator. The Spectator is derived from the Beholder family but is included in the SRD and is available for use under the CC-BY-4.0 license.
+The encounters use Animated Armor and Animated Flying Sword. The weakened rug adapts the Animated Rug of Smothering. The adventure also modifies the Helm of Telepathy.
 
-## Licensing
+\column
 
-This work is published under the **Creative Commons Attribution 4.0 International License (CC-BY-4.0)**, consistent with the SRD 5.2.1 license terms. You are free to share and adapt this material for any purpose, including commercially, as long as you provide attribution.
+## Unofficial Fan Content Notice
 
-If distributing on **DMs Guild**, note that DMs Guild has its own license terms that supersede CC-BY-4.0 for content published on that platform. Review their Community Content Agreement before publishing.
+When the Sorcerer's Away is unofficial Fan Content permitted under the [Fan Content Policy](https://company.wizards.com/en/legal/fancontentpolicy). Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.
+
+The Scarecrow, Spectator, Animated Broom and Kenku are outside SRD 5.2.1. The SRD license does not cover their non-SRD material.
+
+## License Scope
+
+The authors license their original adventure text under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode). This grant and the repository’s Apache 2.0 license exclude third-party material. Each rights holder’s terms apply separately.
 
 ## Art Disclosure
 
 All artwork in this adventure is **AI-generated**. Some publishing platforms (including DMs Guild and DriveThruRPG) have specific policies regarding AI-generated art. Review the relevant platform's policies before publishing with these images, and consider commissioning original art for commercial distribution.
-
-## Attribution
-
-*When the Sorcerer's Away* uses material from the Systems Reference Document 5.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License.
 
 {{pageNumber,auto}}
 {{footnote APPENDIX F | LEGAL}}

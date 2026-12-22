@@ -34,3 +34,23 @@ The [theme credits](theme/SOURCES.md) list the Homebrewery V3 styles,
 assets and fonts used here. The build registers `theme/fonts` explicitly.
 For a local Typst CLI preview, use
 `typst watch --font-path theme/fonts --ignore-system-fonts larkesh.typ preview.pdf`.
+
+## Licensing and third-party material
+
+The [Apache 2.0 license](LICENSE) applies to original contributions unless
+a more specific notice applies. All repository license grants exclude
+third-party intellectual property, including text, artwork, trademarks,
+fonts and software. Those rights remain with their respective owners.
+These distinctions also apply to the generated PDFs.
+
+- The authors offer their original text for *When the Sorcerer's Away*
+  under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode). This grant excludes third-party content.
+- Wizards of the Coast LLC licenses the [System Reference Document 5.2.1](https://www.dndbeyond.com/srd)
+  under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode). Each adventure's legal appendix identifies adaptations.
+- The adventures and Fellreev campaign notes are unofficial fan content.
+  See [Wizards’ Fan Content Policy](https://company.wizards.com/en/legal/fancontentpolicy). The SRD license does not
+  extend to Greyhawk setting material or the non-SRD creature material
+  identified in the Sorcerer appendix.
+- For the Homebrewery theme, bundled assets and converted fonts, see the
+  [theme credits](theme/SOURCES.md) and [upstream MIT notice](theme/Homebrewery-LICENSE).
+  The fonts retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

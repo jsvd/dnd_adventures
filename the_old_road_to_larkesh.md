@@ -44,7 +44,7 @@
 
 {{frontCover}}
 
-# The Old Road to Larkesh
+# A Shadow over Larkesh
 
 ## A Greyhawk Introductory Adventure
 ## For Level 1 Characters
@@ -60,7 +60,7 @@ For the world's greatest roleplaying game
 
 \page
 
-# The Old Road to Larkesh
+# A Shadow over Larkesh
 
 {{wide
 **4–5 first-time players • Level 1 • 2024 rules • Four-hour one-shot**
@@ -111,7 +111,7 @@ Bringing Halden home matters even if Dain dies. Breaking the operation also help
 Bring prepared characters. Allow 30 minutes for breaks and rules questions. If you have extra time, add the forge or the abandoned camp (p. 12). Use the 2024 *Player’s Handbook* and *Monster Manual* or SRD equivalents.
 
 {{pageNumber,auto}}
-{{footnote THE OLD ROAD TO LARKESH | QUICK START}}
+{{footnote A SHADOW OVER LARKESH | QUICK START}}
 
 \page
 
@@ -162,7 +162,7 @@ The partners use Larkesh as a depot and prison. Displaced gangs and reprisals ac
 **Today.** Dain is upstairs for questioning. Drazhul acts on standing authority. Vyrathis stays offstage. His identity remains secret even if the party hears his name.
 
 {{pageNumber,auto}}
-{{footnote THE OLD ROAD TO LARKESH | DM BACKGROUND}}
+{{footnote A SHADOW OVER LARKESH | DM BACKGROUND}}
 
 \page
 
@@ -220,7 +220,7 @@ Give directions. Once the party agrees to look for Halden, the apprentice agrees
 The innkeeper fills their waterskins. The apprentice promises to help with repairs if they bring Halden home. Ask who takes the lead and who’s watching the trees. Use their answers to place them on the road map (p. 20).
 
 {{pageNumber,auto}}
-{{footnote THE OLD ROAD TO LARKESH | ACT I}}
+{{footnote A SHADOW OVER LARKESH | ACT I}}
 
 \page
 
@@ -287,7 +287,7 @@ A torn shelter hangs between two trees. Deep gouges score a splintered barricade
 ***Back to the road.*** If they found the spearhead, ask what they think happened to the attacker. The main road continues to Larkesh.
 
 {{pageNumber,auto}}
-{{footnote THE OLD ROAD TO LARKESH | ACT II}}
+{{footnote A SHADOW OVER LARKESH | ACT II}}
 
 \page
 
@@ -346,7 +346,7 @@ Thessik’s injured profile has no assigned CR. See **Appendix B** for combat de
 An alarm doesn’t summon Drazhul. The spy sent for him last night. During exploration, use Stage 1 on page 9.
 
 {{pageNumber,auto}}
-{{footnote THE OLD ROAD TO LARKESH | ACT III | APPROACH}}
+{{footnote A SHADOW OVER LARKESH | ACT III | APPROACH}}
 
 \page
 
@@ -398,7 +398,7 @@ Guild operatives may take useful intruders alive for interrogation. If they defe
 }}
 
 {{pageNumber,auto}}
-{{footnote THE OLD ROAD TO LARKESH | ACT III | RESCUE}}
+{{footnote A SHADOW OVER LARKESH | ACT III | RESCUE}}
 
 \page
 
@@ -466,7 +466,7 @@ If nobody attacks Thessik, sound the roar (p. 9) after the first of these events
 }}
 
 {{pageNumber,auto}}
-{{footnote THE OLD ROAD TO LARKESH | ACT III | THESSIK}}
+{{footnote A SHADOW OVER LARKESH | ACT III | THESSIK}}
 
 \page
 
@@ -530,7 +530,7 @@ If the party stays hidden, skip that exchange. Either way, Drazhul releases Thes
 Resume the interrupted turn or roll Initiative if combat begins. Use pp. 15–16. Keep Thessik’s current HP and breath state. Note who escaped and what Drazhul saw.
 
 {{pageNumber,auto}}
-{{footnote THE OLD ROAD TO LARKESH | ACT III | DRAZHUL}}
+{{footnote A SHADOW OVER LARKESH | ACT III | DRAZHUL}}
 
 \page
 
@@ -596,7 +596,7 @@ Award **level 2** after the rescue adventure concludes, regardless of which adve
 To continue, record any bargain, who knows about the escape and what the party intends to take to Rookroost. Turn to p. 11.
 
 {{pageNumber,auto}}
-{{footnote THE OLD ROAD TO LARKESH | CONCLUSION}}
+{{footnote A SHADOW OVER LARKESH | CONCLUSION}}
 
 \page
 
@@ -604,7 +604,7 @@ To continue, record any bargain, who knows about the escape and what the party i
 
 ### Campaign Compass
 
-The Old Road to Larkesh opens a potential level 1–12 Greyhawk campaign in 576 CY. Its primary region is the Bandit Kingdoms and Fellreev Forest. Sword and sorcery, mystery, and political intrigue frame questions of power, manipulation, freedom, and loyalty. Chapter I must also satisfy a group that stops after the local rescue or disruption of Larkesh.
+A Shadow over Larkesh opens a potential level 1–12 Greyhawk campaign in 576 CY. Its primary region is the Bandit Kingdoms and Fellreev Forest. Sword and sorcery, mystery, and political intrigue frame questions of power, manipulation, freedom, and loyalty. Chapter I must also satisfy a group that stops after the local rescue or disruption of Larkesh.
 
 ### What the Antagonists Want
 
@@ -657,7 +657,7 @@ The 2024 Dungeon Master's Guide uses Greyhawk's 576 CY starting point. Earlier G
 }}
 
 {{pageNumber,auto}}
-{{footnote THE OLD ROAD TO LARKESH | CAMPAIGN FRAMEWORK}}
+{{footnote A SHADOW OVER LARKESH | CAMPAIGN FRAMEWORK}}
 
 \page
 
@@ -715,7 +715,7 @@ Pause at camp or just before the tower description (p. 6). Note promises, injuri
 }}
 
 {{pageNumber,auto}}
-{{footnote THE OLD ROAD TO LARKESH | RUNNING THE ADVENTURE}}
+{{footnote A SHADOW OVER LARKESH | RUNNING THE ADVENTURE}}
 
 \page
 
@@ -765,7 +765,7 @@ Summarize what the party knows, the immediate problem, and the surroundings. The
 Point out the loose stone, the guard’s line of sight or the available cover as soon as the characters can see it. When Drazhul commits to his breath (p. 9), show the danger on the map. Give each player the promised chance to move or help.
 
 {{pageNumber,auto}}
-{{footnote THE OLD ROAD TO LARKESH | FIRST SESSION}}
+{{footnote A SHADOW OVER LARKESH | FIRST SESSION}}
 
 \page
 
@@ -1098,7 +1098,7 @@ The adventure adapts the Bandit, Commoner, Kobold Warrior, Green Dragon Wyrmling
 
 ## Unofficial Fan Content Notice
 
-The Old Road to Larkesh is unofficial Fan Content permitted under the [Fan Content Policy](https://company.wizards.com/en/legal/fancontentpolicy). Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.
+A Shadow over Larkesh is unofficial Fan Content permitted under the [Fan Content Policy](https://company.wizards.com/en/legal/fancontentpolicy). Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.
 
 Greyhawk setting material belongs to Wizards of the Coast. This includes the Fellreev Forest, Rookroost, Greenkeep, Tenh, Iuz, Fharlanghn, Tiamat and Rookroost’s Thieves’ Guild as used here.
 
@@ -1231,7 +1231,7 @@ The eastern stairs descend 15 feet to the storeroom. The opening drops the same 
 
 ![The Old Road](https://raw.githubusercontent.com/jsvd/dnd_adventures/main/images/old_road_to_larkesh_cover.png)
 
-# The Old Road to Larkesh
+# A Shadow over Larkesh
 
 People have been disappearing along the edges of the eastern Fellreev. The old arrangements that once made the roads predictable are breaking down.
 
@@ -1239,7 +1239,7 @@ In Bramble Hollow, a blacksmith has vanished after refusing a troubling offer. A
 
 Beyond the village, a merchant is being robbed on a road he’s already paid to travel safely.
 
-**The Old Road to Larkesh** is a four-hour Greyhawk adventure for four to five level 1 characters using the 2024 D&D rules. Investigate the forge or explore an abandoned camp to extend play. Characters reach level 2 at the end, ready to take the road to Rookroost.
+**A Shadow over Larkesh** is a four-hour Greyhawk adventure for four to five level 1 characters using the 2024 D&D rules. Investigate the forge or explore an abandoned camp to extend play. Characters reach level 2 at the end, ready to take the road to Rookroost.
 
 What has changed along the Old Road, and what will you find at Larkesh?
 

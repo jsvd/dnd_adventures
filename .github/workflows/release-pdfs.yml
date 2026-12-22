@@ -67,5 +67,5 @@ jobs:
             gh release create "$tag" dist/*.pdf \
               --target "$GITHUB_SHA" \
               --title "Adventure PDFs · ${GITHUB_SHA:0:12}" \
-              --notes "The Old Road to Larkesh and When the Sorcerer's Away. Choose screen for illustrated US Letter pages or print for ink-friendly A4 pages. Built from $GITHUB_SHA."
+              --notes "A Shadow over Larkesh and When the Sorcerer's Away. Choose screen for illustrated US Letter pages or print for ink-friendly A4 pages. Built from $GITHUB_SHA."
           fi

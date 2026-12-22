@@ -1,6 +1,6 @@
 # D&D adventures
 
-The shared Typst workflow builds *The Old Road to Larkesh* and *When the Sorcerer’s Away*.
+The shared Typst workflow builds *A Shadow over Larkesh* and *When the Sorcerer’s Away*.
 
 [Download the latest PDFs](https://github.com/jsvd/dnd_adventures/releases/latest)
 

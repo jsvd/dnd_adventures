@@ -1048,7 +1048,7 @@ The repository’s license excludes third-party material. Each rights holder’s
 
 == A Contested Road
 
-#image("images/contested_road.png", width: 100%, fit: "contain")
+#image("images/contested_road.svg", width: 100%, fit: "contain")
 
 _1 square = 5 feet • 80 × 60 feet • Act II, page #folio(<road>)_
 
@@ -1068,7 +1068,7 @@ The rocks and fallen log offer cover. The merchant can crawl behind a rock. Char
 #chapter("APPENDIX E | ENCOUNTER MAPS")[
 = The Abandoned Camp <camp>
 
-#image("images/abandoned_camp.png", width: 100%, fit: "contain")
+#image("images/abandoned_camp.svg", width: 100%, fit: "contain")
 
 _1 square = 5 feet • 80 × 60 feet • Optional encounter • Act II, page #folio(<road>)_
 
@@ -1088,7 +1088,7 @@ The bloodied spearhead lies among the splinters west of the firepit. The cache i
 #chapter("APPENDIX E | ENCOUNTER MAPS")[
 = Tower of Larkesh Yard <yard>
 
-#image("images/larkesh_yard.png", width: 100%, fit: "contain")
+#image("images/larkesh_yard.svg", width: 100%, fit: "contain")
 
 _1 square = 5 feet • Enclosure 70 × 60 feet • North is up • Act III, page #folio(<tower>)_
 
@@ -1108,7 +1108,7 @@ The weeds, lean-to and short stone wall screen the approach to Halden’s cell. 
 #chapter("APPENDIX E | ENCOUNTER MAPS")[
 = Larkesh Ground Floor <floor>
 
-#image("images/larkesh_ground_floor.png", width: 100%, fit: "contain")
+#image("images/larkesh_ground_floor.svg", width: 100%, fit: "contain")
 
 _1 square = 5 feet • 35 × 35 feet • North is up • Act III, page #folio(<rescue>)_
 
@@ -1120,7 +1120,7 @@ _1 square = 5 feet • 35 × 35 feet • North is up • Act III, page #folio(<r
 #chapter("APPENDIX E | ENCOUNTER MAPS")[
 = The Broken Terrace <broken>
 
-#image("images/broken_terrace.png", width: 100%, fit: "contain")
+#image("images/broken_terrace.svg", width: 100%, fit: "contain")
 
 _1 square = 5 feet • 35 × 35 feet • North is up • Act III, pages #folio(<terrace>)–#folio(<arrival>)_
 
@@ -1130,7 +1130,7 @@ The eastern stairs descend 15 feet to the storeroom. The opening drops the same 
 #chapter("APPENDIX E | TERRACE • DM ONLY")[
 = The Broken Terrace — DM Only <diagram>
 
-#image("images/terrace_dm.png", width: 100%, height: 198mm, fit: "contain")
+#image("images/terrace_dm.svg", width: 100%, height: 198mm, fit: "contain")
 
 *For the DM.* If Dain moves at the roar, aim at his new position only if Drazhul can still identify and reach him. Once you show the Cone, its aim is fixed. The arrow shows a 20-foot escape after commitment if Dain is still at B3 and can move. Resolve each player’s intervention before the blast (p. #folio(<arrival>)).
 ]

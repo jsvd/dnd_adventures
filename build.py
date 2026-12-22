@@ -6,9 +6,12 @@ from pathlib import Path
 import typst
 
 
-def render(edition):
+ADVENTURES = ("larkesh", "sorcerer")
+
+
+def render(adventure, edition):
     compiler = typst.Compiler(
-        "larkesh.typ", font_paths=["theme/fonts"],
+        f"{adventure}.typ", font_paths=["theme/fonts"],
         ignore_system_fonts=True, sys_inputs={"edition": edition}
     )
     try:
@@ -23,12 +26,18 @@ def render(edition):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="compare two builds per edition")
+    parser.add_argument("--adventure", choices=ADVENTURES, help="build only this adventure")
     args = parser.parse_args()
+    for adventure in ([args.adventure] if args.adventure else ADVENTURES):
+        build(adventure, args.check)
+
+
+def build(adventure, check):
     for edition in ("screen", "print"):
-        pdf = render(edition)
-        if args.check and pdf != render(edition):
-            raise SystemExit(f"Inconsistent PDF output for {edition}")
-        path = Path(f"larkesh-{edition}.pdf")
+        pdf = render(adventure, edition)
+        if check and pdf != render(adventure, edition):
+            raise SystemExit(f"Inconsistent PDF output for {adventure}-{edition}")
+        path = Path(f"{adventure}-{edition}.pdf")
         path.write_bytes(pdf)
         print(sha256(pdf).hexdigest(), path)
 

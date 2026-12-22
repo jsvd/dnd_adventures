@@ -2,6 +2,16 @@
 
 The shared Typst workflow builds *The Old Road to Larkesh* and *When the Sorcerer’s Away*.
 
+[Download the latest PDFs](https://github.com/jsvd/dnd_adventures/releases/latest)
+
+Every push to `main`, including a merged pull request, runs `make check`.
+After it passes, **Release adventure PDFs** publishes four individual files
+under a `pdf-<short commit SHA>` tag. The Actions run also offers all four
+as one ZIP. Run the workflow manually on `main` to retry a build.
+Rerunning a published commit leaves its release unchanged.
+
+## Local builds
+
 Run `make pdf` from the repository root with Python 3.11 or 3.12, venv and Make.
 The first run installs the pinned Typst Python wheel in a project virtual environment.
 Subsequent builds run offline using bundled fonts and the art in `images/`.

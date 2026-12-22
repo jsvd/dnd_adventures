@@ -1,0 +1,64 @@
+name: Release adventure PDFs
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: adventure-pdfs-${{ github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Build and verify both editions of each adventure
+        run: |
+          make check
+          mkdir dist
+          for pdf in {larkesh,sorcerer}-{screen,print}.pdf; do
+            test -s "$pdf"
+            cp "$pdf" dist/
+          done
+
+      - name: Archive the four PDFs together
+        uses: actions/upload-artifact@v6
+        with:
+          name: adventure-pdfs
+          path: dist/*.pdf
+          if-no-files-found: error
+          compression-level: 0
+
+      - name: Publish individual release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="pdf-${GITHUB_SHA:0:12}"
+          if draft=$(gh release view "$tag" --json isDraft --jq '.isDraft'); then
+            if [[ "$draft" == false ]]; then
+              echo "Release $tag is already published."
+              exit 0
+            fi
+            # Resume a draft left by an interrupted asset upload.
+            gh release upload "$tag" dist/*.pdf --clobber
+            gh release edit "$tag" --draft=false
+          else
+            gh release create "$tag" dist/*.pdf \
+              --target "$GITHUB_SHA" \
+              --title "Adventure PDFs · ${GITHUB_SHA:0:12}" \
+              --notes "The Old Road to Larkesh and When the Sorcerer's Away. Choose screen for illustrated US Letter pages or print for ink-friendly A4 pages. Built from $GITHUB_SHA."
+          fi

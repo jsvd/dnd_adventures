@@ -354,24 +354,24 @@ The cheerful welcome repeats as the party crosses the threshold.
 
 #read-aloud[
 
-An armchair bucks across the marble, wrapped in a rug that tightens with every creak of the wood. Black feathers drift from a split cushion.
+Black feathers lie scattered across the marble. A dark smear marks the first two stairs. In the middle of the hall, a crimson rug tightens around an armchair.
 
-At the foot of the stairs a dark smear crosses the first white step. Another marks the next.
+A wooden leg snaps. One corner of the rug lifts, turns towards you and curls like a beckoning finger.
 
 ]
 
-=== Encounter: Weakened Rug of Smothering
+=== Encounter: Animated Rug of Smothering
 
 Stat block on p. #folio(<constructs>).
 
 #chart((3fr, 1fr, 1fr),
   [Creature], [HP], [CR],
-  [Rug of Smothering (weakened)], [22], [2],
+  [Animated Rug of Smothering], [27], [2],
 )
 
-*Difficulty:* Easy
+*Difficulty:* Moderate for four, Low for five.
 
-*_Tactics._* The rug spends its first action letting go of the chair, then tries to smother the nearest creature on its next turn.
+*_Roll Initiative._* The rug drops the chair as Initiative is rolled. Place its nearest edge 10 feet from the first character through the door. On its first turn it moves towards the nearest intruder and uses Smother if in reach. Walking around it draws pursuit. Honour plans that pin it down or keep everyone out of reach.
 
 *_Trail._* A torn sleeve hangs from the chair. Someone wedged it into the rug, then fled upstairs. Dried blood leads to the upper hallway. Smaller tracks cross the dining room towards the kitchen.
 
@@ -379,7 +379,7 @@ Stat block on p. #folio(<constructs>).
 
 ===== Teaching Moment: Grapple and Restrain
 
-When the rug squeezes, describe the victim gasping. Warn players before they strike that blows will hurt both. An ally can Help the victim escape.
+On a hit, the rug grapples instead of dealing immediate damage. Explain the escape DC and shared damage before anyone strikes. An ally can Help the victim escape.
 
 ]
 
@@ -387,7 +387,7 @@ When the rug squeezes, describe the victim gasping. Warn players before they str
 
 ===== Class Spotlight: Fighter / Barbarian
 
-Grapple escape and raw damage output. High-Strength characters can break free and destroy the rug while others struggle. Rage damage resistance also helps a grappled barbarian survive.
+Strong characters can help pull a friend free. Ask who will stay close enough to help if the rug catches the first person through the door.
 
 ]
 ]
@@ -765,7 +765,7 @@ The party reaches *level 3* when the village is safe and the family’s fate is 
 
 #chart((1.2fr, 1.5fr, 1.3fr, 2fr),
   [Scene], [Monsters], [Difficulty], [Key Decision],
-  [Foyer], [1 × Weakened Rug], [Easy], [—],
+  [Foyer], [1 × Animated Rug], [Moderate / Low], [Free an ally],
   [Exploration], [—], [Help companion, find helm],
   [Cellar Door], [—], [—], [Earn Kenku trust (affects spectator fight)],
   [Spectator], [Confused Spectator], [Hard (variable)], [Fight, parley or reconcile],
@@ -974,17 +974,14 @@ _Medium Construct, Chaotic Evil_
 
 #colbreak()
 
-== Weakened Rug of Smothering
+== Animated Rug of Smothering
 
-Use the standard *Rug of Smothering* (MM'25) stat block with the following modifications:
+*Foyer setup* (p. #folio(<foyer>)). The chair falls free when Initiative is rolled. The rug has its full action on its first turn. Apply the first squeeze at the start of the victim's turn.
 
-- *Hit Points:* 22 (reduced from 27 due to days of grappling furniture)
-- The rug is already grappling furniture when combat begins
-- On its first turn, it must use its action to release the furniture before it can attack
 
 #monster[
 
-== Weakened Rug of Smothering
+== Animated Rug of Smothering
 
 _Large Construct, Unaligned_
 
@@ -992,7 +989,7 @@ _Large Construct, Unaligned_
 
 *Armor Class* 12
 
-*Hit Points* 22 (4d10)
+*Hit Points* 27 (5d10)
 
 *Speed* 10 ft.
 
@@ -1288,7 +1285,7 @@ The Kenku communication puzzle is the heart of Part 2's emotional core. Some gui
   [Animated Brooms], [Reduce to 3 brooms],
   [Scarecrow], [Keep it on its post],
   [Knight], [Referee blocks entry without dealing damage],
-  [Rug], [Keep as-is (already weakened)],
+  [Rug], [Reduce to 22 HP],
   [Spectator], [Reduce HP to 30],
 )
 
@@ -1299,7 +1296,7 @@ The Kenku communication puzzle is the heart of Part 2's emotional core. Some gui
   [Animated Brooms], [Add 2 more brooms],
   [Scarecrow], [Keep optional],
   [Knight], [Start with one shield lit],
-  [Rug], [Restore to full HP (27)],
+  [Rug], [Use the standard 27 HP],
   [Spectator], [Add +10 HP],
 )
 
@@ -1323,7 +1320,7 @@ The Kenku communication puzzle is the heart of Part 2's emotional core. Some gui
 
 #chart((1.7fr, 1.25fr, 2.3fr),
   [Act], [Target Time], [Notes],
-  [Foyer + Rug], [15-20 min], [Quick combat],
+  [Foyer + Rug], [15-20 min], [Smother and rescue],
   [Exploration (both floors)], [15-25 min], [Interactive rooms, roaming spectator],
   [Cellar Door Puzzle], [20-30 min], [The heart of Part 2],
   [Spectator], [20-30 min], [Combat, parley or reconciliation],
@@ -1350,7 +1347,7 @@ Keep the child in the refuge during danger. A frightened mother can always close
 
 This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at #link("https://www.dndbeyond.com/srd")[https://www.dndbeyond.com/srd]. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at #link("https://creativecommons.org/licenses/by/4.0/legalcode")[https://creativecommons.org/licenses/by/4.0/legalcode].
 
-The encounters use Animated Armor and Animated Flying Sword. The weakened rug adapts the Animated Rug of Smothering. The adventure also modifies the Helm of Telepathy.
+The encounters use Animated Armor, Animated Flying Sword and Animated Rug of Smothering. The adventure also modifies the Helm of Telepathy.
 
 == Typography & Design
 

@@ -47,7 +47,7 @@ The adventure prioritizes clear structure with defined goals, escalating stakes 
   [Part 2], [The Chaotic Manor], [2 → 3], [2–3 hours],
 )
 
-A long rest occurs naturally between parts via the manor's nightfall lockdown.
+The party takes a Long Rest at the village inn before setting out for the manor at dawn.
 
 ]
 
@@ -76,10 +76,10 @@ The adventure moves through three tonal phases:
 ]
 
 #divider(image(cover-path("part1_cover"), width: 100%, height: 100%, fit: "stretch"), [Part 1 · Festival in Chaos])[
-#entry([The Broom Brigade], <brooms>)
-#entry([The Road], <road>)
-#entry([The Scarecrow and the Manor Gate], <scarecrow>)
-#entry([Nightfall Lockdown], <night>)
+#entry([Harvest Festival and Broom Brigade], <brooms>)
+#entry([Something's Wrong], <leads>)
+#entry([The Unbeatable Knight], <knight>)
+#entry([The Commission], <night>)
 ]
 
 #chapter("PART 1 | FESTIVAL IN CHAOS")[
@@ -91,320 +91,221 @@ The adventure moves through three tonal phases:
 
 *Tone:* Comic chaos building to tension
 
-== Overview
-
-The party attends a village festival when enchanted objects from a reclusive sorcerer's manor begin attacking townsfolk. They trace the chaos to its source, fight through the manor's outer defenses, and arrive at nightfall, only to find the manor sealed until dawn.
-
-=== The Sorcerer's Reputation
-
-The villagers speak of Aldric Vorn with pride, not fear. Ten years ago, he cured a plague that had killed a dozen people in a week. His enchanted scarecrows protect the fields from crows and thieves alike. When a bandit crew threatened the village, he turned them into toads for a week, then released them at the crossroads with a warning they apparently took to heart.
-
-He asks for nothing. He bothers no one. His manor lights flicker on the hill each night like a second moon. But he never comes down. Some say he's cursed. Some say he's grieving. The children dare each other to touch his gate.
-
-Yesterday at dawn he left for the first time in years. Marta knows only that the authorities sought his expertise in an unusual magical matter. Leave the destination, even the plane, open for a future adventure.
-
-*Festival rumour.* A local merchant once tried Aldric's bronze helm. "I thought of a question and he answered it!" By the next town the tale had grown. "They say his helmet lets even the mute speak."
-
-== Act 1: The Broom Brigade
-
-The party is at the festival for their own reasons: a job posting, a delivery, a hot meal, or simply rest. Let players establish why they're here before chaos interrupts.
+== Act 1: Harvest Festival
 
 #read-aloud[
+Apple peel curls off a baker's knife. A broom catches it before it hits the cobbles. Beyond the market stalls a bell rings twice, followed by a roar of applause.
 
-The pie-eating contest is in full swing when the first broom hits. A wooden handle cracks across a man's shoulders, scattering crumbs. Another broom hurtles from an alley, sweeping at a child's sticky fingers. Within seconds, five enchanted brooms are attacking anyone holding food, and the crowd scatters.
-
+"Three clean hits!" calls a voice from the green. "Who else wants a crack at the Unbeatable Knight?"
 ]
+
+Ask each player why they're here and which attraction catches their eye. Let them introduce themselves by joining a game, cheering someone on or helping at a stall. Bring everyone to the square for the pie contest.
+
+*Village square.* The baker needs a judge to settle a dispute over whether crusts count. The brooms sweep around the judges' feet. The watch clears space for tables.
+
+*Market street.* A floating tray weaves between stalls, collecting empty tankards. A merchant claims to have tried on a helmet that let him speak without opening his mouth.
+
+*Village green.* See the Knight on p. #folio(<knight>). Offer a friendly bout before the contest. Show how the floating sword keeps spectators outside the ropes.
+
+=== Aldric's Reputation
+
+Ten years ago Aldric Vorn cured a plague here. Later he turned a band of thieves into toads for a week. He asks for nothing. The children dare each other to touch his gate before the house seals itself at sunset.
+
+His enchanted helpers are old friends. The baker even ties a different coloured ribbon around each broom handle.
 
 #colbreak()
 
-=== Encounter: Animated Brooms
-
-#chart((3fr, 1fr, 1fr),
-  [Creature], [Count], [CR],
-  [Animated Broom], [5], [1/4],
-)
-
-*Difficulty:* Easy
-
-*_Tactics._* The brooms target anyone holding food or making a mess. They're cleaning implements, and their original purpose bleeds through. They don't pursue fleeing targets who drop their food. They swarm anyone who fights back while still holding a pie.
-
-*_Creative Solutions:_*
-
-- Herding the brooms into a tent or stall: group Strength check (DC 10)
-- Calming them with tidy behavior and soothing words: Arcana or Performance (DC 13)
-- Luring them with a trail of crumbs into a confined space
-
-#note[
-
-===== Clue: The Black Feather
-
-One broom trails a large black feather caught in its bristles. It's too big to be from a crow. A character who succeeds on a DC 10 Wisdom (Perception) check notices it during or after the fight.
-
-Players won't know what this means yet.
-
-]
-
-#note[
-
-===== Class Spotlight: Fighter / Barbarian
-
-Multiple weak enemies swarming civilians. Melee characters shine here — they can protect bystanders, use crowd control, and deal with the swarm through raw damage output.
-
-]
-
-*_Evidence._* Each broom handle is stamped with a crest: a tower encircled by stars. Any villager confirms it: that's the sorcerer's mark.
-
-=== The Village Reeve
-
-After the fight, the village reeve approaches: *Marta Vess*, a practical woman with ink-stained fingers and no patience for nonsense.
-
-Marta describes three waves of trouble since morning. First the garden tools, then a welcome mat that tried to smother the baker, now the brooms. Aldric left yesterday after an urgent summons. Nobody knows when he'll return.
-
-Marta offers *50 gold* from the village fund, plus whatever the sorcerer himself offers when this is resolved. She stresses that he's good to them; this *isn't a monster hunt. It's a rescue.* Something's wrong.
-]
-]
-
-#chapter("PART 1 | FESTIVAL IN CHAOS")[
-
-#spread[
-== Act 2: The Road <road>
-
-The road to the manor climbs through orchards and fields. The afternoon light turns golden. Birds avoid the trees nearest the hill. The air hums faintly, like standing near a storm.
+== Act 2: The Broom Brigade
 
 #read-aloud[
+A contestant flings a fistful of pie. The broom with the blue ribbon swats him smartly across the backside.
 
-The road narrows as it climbs. Apple trees line both sides, heavy with fruit no one has picked. The wind dies. Even your footsteps sound muffled.
-
-Then you hear footsteps coming _down_. A man rounds the bend — old, stooped, hauling a sack over one shoulder. He freezes when he sees you.
-
+The crowd howls. Someone drops a mug. A second broom wheels round, and this time the blow knocks a man off his bench. Three more lift from the cobbles.
 ]
 
-=== Encounter: Harlan Briggs
+*Roll Initiative.* Run five Animated Brooms (CR 1/4 each) together. The constable opens an escape lane while the watch helps children clear the tables. No extra turns are needed for the watch.
 
-*Harlan Briggs* is a tenant farmer who works the sorcerer's lower fields. He's heading _away_ from the manor, fast, and he doesn't want to talk about why.
+*Show the pattern.* The brooms chase whoever made the latest mess. One ignores a woman carrying six whole pies to pursue a boy scattering crumbs. When he picks them up, it goes back to sweeping.
 
-*Personality:* Stubborn, frightened, embarrassed. He doesn't want to admit he's scared. He's been laughed at before.
+*Run the fight.* Start the brooms at different tables. Each pursues its own spill. If a character strikes one, that broom retaliates. Describe the targets before resolving attacks so players can intervene.
 
-*What he knows* (and will share with persuasion):
+=== Ways to End the Chaos
 
-#chart((1.4fr, 1.3fr, 2.4fr),
-  [Information], [DC], [What He Says],
-  [The sorcerer left], [Free], ["He walked out at dawn. First time in years. Then the tools went mad."],
-  [Something's in the manor], [DC 10 Persuasion], ["I heard screaming up there last night. Not human screaming."],
-  [He saw the Kenku], [DC 12 Persuasion or Insight], ["Three crow-folk yesterday afternoon. One little one riding on another's shoulders."],
-  [He's afraid], [DC 13 Insight], [He won't say it outright, but he's terrified. His hands are shaking.],
-)
+- Clean up a spill or catch falling scraps to settle the nearest broom.
+- Lay a trail of crumbs into an empty stall and drop the canvas flap.
+- Direct the crowd to clear the tables (DC 12 Charisma (Performance)). On a failure one last pie slides towards the edge. Ask who catches it.
 
-*_If the party helps or reassures him:_* He warns them about the scarecrows — "They've been twitchy since the sorcerer left. Don't make sudden moves." This gives the party advantage on initiative for the scarecrow fight in Act 3.
-
-*_If the party ignores or threatens him:_* He hurries away. No bonus.
-
-#colbreak()
-
-=== Environmental Clues
-
-#chart((2fr, .6fr, 2.4fr),
-  [Clue], [DC], [What It Tells],
-  [Black feathers in brambles], [10], [Multiple creatures passed this way],
-  [Three-toed tracks in mud], [12], [Non-human, bird-like, recent],
-  [Small footprints beside larger ones], [13], [The group stopped to rest a child],
-  [Black down on the bell cord], [14], [Someone rang for admission],
-)
-
-=== Garden Tools
-
-A rake, a hoe and a watering can hurry downhill. The can hides behind a character and whimpers in little sloshes. If reassured, it waters a single apple tree, then scurries away. Even frightened, it remembers its work.
+Accept other workable plans. When everyone is safe, let the players decide what to do with the surviving brooms.
 
 #note[
-
-===== Class Spotlight: Bard / Rogue
-
-Social skills drive this encounter. Persuasion and Insight unlock Harlan's information. A Rogue's keen observation catches his shaking hands; a Bard's reassurance earns the scarecrow warning.
-
+*First combat.* Show one player how to move and attack. Ask the next what they want to accomplish. A clever way to protect a bystander deserves as much attention as a good hit.
 ]
 ]
 ]
 
 #chapter("PART 1 | FESTIVAL IN CHAOS")[
-
 #spread[
-== Act 3: The Scarecrow <scarecrow>
+== Act 3: Something's Wrong <leads>
 
-Halfway up the hill, the party passes through the sorcerer's orchards. The scarecrows here aren't decoration; they're guardians.
-
-One of them has malfunctioned.
+Marta Vess, the village reeve, helps the baker upright. The constable is counting heads. Music still drifts down market street. From the green the pie contest sounded much as it always does.
 
 #read-aloud[
-
-The scarecrow drops from its post. Straw limbs bend at wrong angles. Its burlap face turns toward you, and stitched eyes begin to glow—then flicker. Yellow light pulses unevenly, like a heartbeat skipping.
-
-It lurches forward.
-
+"Has anyone seen the blue one do that before?" Marta asks. "I need to know whether it's safe to put these things back to work."
 ]
 
-=== Encounter: Malfunctioning Scarecrow
+Offer the feather, the argument and the tray in any order. Follow the party's curiosity. Give the relevant facts freely when they investigate. They can pick up missed leads at supper.
 
-Stat block on p. #folio(<constructs>).
+=== The Black Feather
 
-#chart((3fr, 1fr, 1fr),
-  [Creature], [HP], [CR],
-  [Scarecrow (modified)], [27], [1],
-)
+A long black feather sticks out of the blue broom's bristles. Anyone inspecting the broom finds it, even among broken pieces. A tower ringed by stars is stamped on every handle.
 
-*Difficulty:* Medium
+The baker recognises Aldric's mark. The village borrows these brooms every harvest. They swept the manor grounds until this morning.
 
-*_Modification: Glitching Glare._* When the scarecrow uses Terrifying Glare, the target has *advantage* on the saving throw. The enchantment flickers; its paralyzing stare cannot fully lock on.
+Ask about the feather and a stallholder waves over *Harlan Briggs*, a tenant farmer selling apples. He's tired of being laughed at. A sympathetic ear gets him talking.
 
-*_Tactics._* The scarecrow is erratic. It targets the nearest creature, then switches to anyone who damages it. Its movements stutter and jerk.
-
-*_Creative Solutions:_*
-
-- Fire deals normal damage but also spreads, as the scarecrow is highly flammable
-- A DC 13 Arcana check reveals the enchantment is destabilizing and will burn out when the scarecrow is destroyed
-- Grappling the scarecrow and pinning it: contested Strength check
-
-#note[
-
-===== Teaching Moment: Saving Throws
-
-This fight introduces the Frightened and Paralyzed conditions via Terrifying Glare. Pause before the first use to explain what's about to happen. "Its eyes flicker — everyone, this is a Wisdom saving throw. Here's how that works."
-
+#read-aloud[
+"Yesterday afternoon. Three crow-folk on the hill road. Well, two walking and a little one riding up here." He taps his shoulders. "Straight for the manor."
 ]
 
-#note[
+Harlan saw the orchard scarecrows twitching last night. If asked how to pass them, he suggests keeping to the road and leaving the apples alone.
 
-===== Class Spotlight: Wizard / Sorcerer
-
-Fire vulnerability makes casters shine. An Arcana check (DC 13) reveals the destabilizing enchantment — spellcasters can exploit the glitch where martial characters cannot.
-
-]
+*What it proves.* The visitors passed through the grounds. Let the players draw their own conclusions about what happened inside.
 
 #colbreak()
 
-== Act 4: The Manor Gate
-
-The party crests the hill as the sun touches the horizon. The manor looms ahead, a three-story stone building with ivy climbing its walls and light flickering in upper windows.
-
-A brass bell hangs beside the closed iron gate. Ringing it or approaching the bars wakes the house.
+=== A Disagreement
 
 #read-aloud[
+"I told you yesterday something was wrong," the baker says.
 
-The gate swings wide. A cheerful voice calls, "Welcome, welcome! Do come in. I'll be with you shortly." Beyond the gravel path the front doors open in answer.
+The merchant folds his arms. "I've known those brooms for years. Never so much as a hiccup."
 
-Standing in the gateway, perfectly still, is a suit of armor. No one is wearing it. A sword floats beside it, point aimed at your chest.
-
-The armor's helmet turns toward you. It raises one gauntleted hand.
-
-*"Entry. Suspended."*
-
+"Explain that to my backside."
 ]
 
-=== Encounter: The Gate Guardians
+*The baker* spent yesterday morning chasing a watering can that kept soaking the same flower bed. Ask about the timing and he remembers it happened before the midday meal, hours before Harlan saw the travellers.
 
-#chart((3fr, 1fr, 1fr),
-  [Creature], [Count], [CR],
-  [Animated Armor], [1], [1],
-  [Flying Sword], [1], [1/4],
-)
+*Marta* knows Aldric left yesterday at dawn, his first journey in years. The authorities urgently needed his expertise in a magical matter. Where he went and when he'll return are anyone's guess.
 
-*Difficulty:* Medium
+*The merchant* defends Aldric's inventions. "He put a bronze helm on my head. I thought of a question and he answered it!" By the next village the story had grown. "They say his helmet lets even the mute speak."
 
-*_Tactics._* The armor holds the chokepoint at the gate. The sword harasses anyone who tries to flank or who stays at range. They fight until destroyed; they cannot recognize authorization without the sorcerer present.
+=== The Insistent Tray
 
-*_Creative Solutions:_*
+An elderly man ducks under the innkeeper's stall. A tray bearing a full tankard dips after him. "Seven times I've said no!"
 
-- Climbing the wall bypasses the fight but takes time (DC 12 Athletics)
-- The armor's joints are damaged. A DC 14 Investigation check reveals a gap where a blade could be wedged to lock its arm
-- A DC 15 Arcana check reveals the enchantment is keyed to the sorcerer's presence; without him, the guardians can't be deactivated
-
-*_Evidence._* Three sets of muddy tracks pass between the armour's feet. The hinges are sound. A small black feather clings to the bell cord. Yesterday the armour stepped aside. Since the workshop alarm, it blocks entry even as the gate welcomes visitors.
+The man still holds his empty mug. The tray will keep offering a fresh drink until it collects the empty. Show another customer swapping mugs and the tray moving on immediately. Accept a swap, a decoy empty mug or a plan to contain it. Let a player try an idea before offering the clue.
 
 #note[
-
-===== Teaching Moment: Multiple Enemies
-
-This fight introduces action economy and positioning. The sword is fragile but mobile; the armor is tough but slow. Reward players who split their attention appropriately.
-
-]
-
-#note[
-
-===== Class Spotlight: Rogue / Artificer
-
-Investigation to find the armor's weak joint, Athletics to climb the wall, thieves' tools on the gate mechanism. Rogues and tinkerers have multiple ways to bypass or undermine this fight.
-
+*Meanwhile on the green.* If the party warns the watch or heads there, reward the warning (p. #folio(<knight>)). Otherwise, after a few exchanges a runner bursts through the stalls. "Get the watch! The Knight's gone mad!" Save unfinished conversations for supper.
 ]
 ]
 ]
 
 #chapter("PART 1 | FESTIVAL IN CHAOS")[
-
 #spread[
-== Act 5: Nightfall Lockdown <night>
+== Act 4: The Unbeatable Knight <knight>
 
-As the party passes the guardians or slips around them, the last daylight fades.
+=== Before the Trouble
 
-—and the doors slam shut.
+A rope marks a 20-foot square on the green. A brass bell hangs beside the entrance. Three painted shields on the Knight's breastplate light up one by one as challengers land blows.
+
+*Friendly bout.* Give a volunteer three swings with a padded sword. Roll a d20 and add their normal Strength-based melee attack bonus against AC 12 for the painted targets. Let them choose a second to call out an opening, granting Advantage on one swing. Three hits win a ribbon. No damage is dealt.
+
+The flying sword referees, gently turning aside anyone trying to enter during a match. One bell starts the bout. Two bells or a surrender end it. The Knight bows, the lights fade and the sword rises clear.
+
+=== When the Rules Fail
+
+If warned in time, the constable suspends the bouts. Let the party clear the ring and secure the weapons. If they prevent the incident, give them full credit and go to the commission.
+
+If the party arrives as the trouble starts, pause after the challenger yields. Let them intervene before the watchman steps in.
 
 #read-aloud[
+A young challenger drops his padded sword and raises both hands. "I yield!"
 
-The manor doors swing closed with a sound like a thunderclap. Stone grinds against stone. You hear bolts sliding home, not just at the door, but throughout the building. Windows seal. Shutters lock.
+The Knight swings again. The lad tumbles into the ropes. A watchman ducks under them. The referee catches him across the chest with the flat of its blade and sends him sprawling.
 
-The same cheerful voice calls from within,
-
-*"Nightfall protocols engaged. Entry suspended until dawn. Vorn apologizes for the inconvenience."*
-
-The lights in the windows flicker once, then go dark.
-
-You are locked out until morning.
-
+Two shields glow on the Knight's breastplate. The third is dark.
 ]
-
-=== The Night Scene
-
-The party cannot enter the manor until dawn. This is intentional: a natural long rest, a chance to process the day's events, and an opportunity for atmosphere.
-
-*_What they hear:_*
-
-- Movement inside. Heavy footsteps on the second floor.
-- A crash. Glass breaking.
-- Voices, not words, but sounds. Something mimicking speech.
-- Then silence. Long, heavy silence.
-
-*_What they can learn:_*
-
-- The manor's lockdown is defensive, not hostile. It protects what's inside.
-- Someone else is in the manor. Someone who got in before the lockdown.
-- The voices they heard weren't human. They weren't quite animal either.
 
 #colbreak()
 
-== Dawn
+=== Rescue on the Green
 
-#read-aloud[
-
-The sun breaks the horizon. Stone separates from stone with a grinding whisper. The doors drift open. "Welcome, welcome!" The greeting trails off with a faint click.
-
-The manor is quiet. Quieter than it should be.
-
-]
-
-=== Milestone
-
-The party reaches *level 2*. They've completed a long rest. They enter fresh, but something has been awake in there all night.
-
-== Part 1 Summary
-
-#chart((1.2fr, 1.5fr, 1.3fr, 2fr),
-  [Scene], [Monsters], [Difficulty], [Key Clues],
-  [Broom Brigade], [5 × Animated Broom], [Easy], [Black feather in bristles],
-  [The Road], [Harlan Briggs], [—], [Feathers, tracks, child-sized prints],
-  [Scarecrow], [1 × Malfunctioning Scarecrow], [Medium], [Malfunctioning enchantment],
-  [Manor Gate], [1 × Animated Armor + 1 × Flying Sword], [Medium], [Conflicting orders],
-  [Lockdown], [—], [—], [Mimicked voices inside],
+#chart((3fr, 1fr, 1fr),
+ [Creature], [Count], [CR],
+ [Animated Armor], [1], [1],
+ [Animated Flying Sword], [1], [1/4],
 )
 
-*Key NPCs:* Marta Vess (quest-giver), Harlan Briggs (road encounter, witness), Aldric Vorn (reputation). See *Appendix A* (p. #folio(<npcs>)).
+*Roll Initiative.* The Knight stands in the centre. The challenger is tangled at the far rope. The sword hovers at the entrance. Start the party beside the bell unless they chose positions earlier.
+
+*Knight.* It ignores speech and keeps sparring. On its first turn it winds up for a blow, giving everyone a chance to act. It turns on anyone who challenges it or attacks it. If nobody intervenes, the watchman pulls the lad clear on the next swing and takes the blow himself.
+
+*Referee.* It strikes at anyone crossing the ropes during a bout. On its turn it pursues the last interfering creature still inside. It leaves anyone outside alone. Use Bludgeoning damage for its blunt blade.
+
+*Watch.* The constable clears the green. If someone draws the sword away, the watchman extracts the challenger immediately. Otherwise a character beside the lad can use an action to free him and pull him clear. No roll needed.
+
+=== Ending the Bout
+
+- Strike the last painted shield (an attack against AC 12) to finish the contest and halt both constructs. Hits against the armour's normal AC count too.
+- Two bells dismiss the referee. The Knight keeps fighting until the third hit or until the ring is empty. Destroying the Knight also ends the bout.
+- Drop the ropes and lead everyone out. Once the ring is empty, the Knight bows and the referee returns to its stand.
+
+If the characters missed the friendly bout, have the attendant shout, "One more hit! Aim for the shield!" Reward other solutions that keep the crowd safe.
+]
+]
+
+#chapter("PART 1 | FESTIVAL IN CHAOS")[
+#spread[
+== Act 5: The Commission <night>
+
+Marta closes the festival. The watch checks the other enchantments and keeps people away from the ring. If the party prevented the bout, mention their warning and the tray when explaining her decision.
+
+#read-aloud[
+Marta sits on the inn steps and eases off a shoe. A piece of apple crust falls out.
+
+"I've a watch to keep here and a house full of these things up on the hill. Will you go up there and find out what's happened? Fifty gold from the village fund if you can put this right."
+]
+
+Mention a specific thing the party did to earn her confidence. She wants the village safe and anyone in trouble brought home. She has no idea whether the three travellers are still there.
+
+=== Supper at the Inn
+
+The innkeeper offers dinner and rooms. At sunset the manor's doors and shutters seal until dawn, as they do every night. Everyone here knows the routine.
+
+Ask what the adventurers think happened. If they suspect the travellers, let the baker recall when the watering can first went wrong. If they missed the merchant, have him tell his story over dinner.
+
+*Early departure.* If the party heads uphill before supper, let them go. The watch handles the green. Use the approach opposite. At night the bell answers, "Entry suspended until dawn." If they get inside early, honour it and warn them they have yet to rest.
+
+#colbreak()
+
+=== Lights on the Hill
+
+#read-aloud[
+A hollow boom rolls down the hill. Talk around the tables dies away. For a moment every window in the manor blazes with light.
+
+One by one they go dark. A single upstairs window stays lit.
+
+Marta pulls her shoe back on. "First thing tomorrow, then."
+]
+
+The shutters have struck their frames. Light leaks through a damaged shutter beside the glowing workshop alarm. The companion is hiding nearby.
+
+*Milestone.* Award level 2 for protecting the festival, including a rescue without combat. Allow a Long Rest at the inn. If they left early, award the milestone on reaching the manor after helping the village.
+
+=== Morning on the Hill
+
+At dawn the watch stays behind to protect the village. The road climbs between apple trees. A frightened watering can hurries downhill.
+
+*Optional scarecrow* (p. #folio(<constructs>)). A scarecrow tracks every movement near the fruit. It steps down if anyone takes an apple. Returning the fruit or withdrawing to the road ends the encounter. Skip it if time is short.
+
+Two sets of large prints and a few small ones lead through the undamaged gate. Black down clings to the bell cord. Ring it and the gate swings wide.
+
+#read-aloud[
+"Welcome, welcome! Do come in. I'll be with you shortly."
+
+Across the gravel path the front doors open by themselves.
+]
 ]
 ]
 
@@ -449,7 +350,7 @@ Most helpers are two to five years old, the oldest barely ten. Daily contact gav
 
 == Act 1: The Foyer
 
-The doors open at dawn. The welcome sounds once more.
+The cheerful welcome repeats as the party crosses the threshold.
 
 #read-aloud[
 
@@ -877,9 +778,9 @@ The party reaches *level 3* when the village is safe and the family’s fate is 
 
 #chart((1fr, 2fr),
   [Act], [Mechanic Taught],
-  [Part 1, Act 1], [Basic attacks, creative solutions],
-  [Part 1, Act 2], [Social skills, NPC interaction],
-  [Part 1, Act 3], [Saving throws, conditions],
+  [Part 1, Act 1], [Introductions and practice attacks],
+  [Part 1, Act 2], [Initiative and creative solutions],
+  [Part 1, Act 3], [Social interaction and investigation],
   [Part 1, Act 4], [Multiple enemies, positioning],
   [Part 2, Act 1], [Grapple and restrain],
   [Part 2, Act 2], [Environmental storytelling],
@@ -953,13 +854,13 @@ _Village Reeve_
 
 _Tenant Farmer_
 
-*Appearance:* Old, stooped, sun-weathered. Calloused hands that won't stop shaking. Hauling a sack of belongings like he's never coming back.
+*Appearance:* Stooped and sun-weathered. Turns an apple over in his hands as he talks.
 
 *Personality:* Stubborn, frightened, embarrassed. He's been laughed at before and doesn't want to seem foolish. But he's terrified.
 
 *Voice:* Gruff, reluctant. "I'm not drunk and I'm not crazy. I know what I saw."
 
-*Role:* NPC encounter on the road in Part 1. Provides exposition about the Kenku sighting and the sorcerer's departure. Can warn the party about the scarecrows.
+*Role:* Market witness to the three travellers. Knows how to pass the orchard safely.
 
 == Aldric Vorn
 
@@ -1262,9 +1163,9 @@ Found in the sorcerer's study. While wearing this ring, you are immune to magic 
 
 #chart((1fr, 2fr),
   [Source], [Reward],
-  [Village payment], [50 gp],
-  [Scarecrow components], [10 gp worth of alchemical reagents],
-  [Gate guardian salvage], [25 gp in scrap metal and enchantment dust],
+  [Innkeeper], [Dinner and rooms],
+  [Knight's contest], [Winner's ribbon],
+  [Marta's commission], [50 gp total on return],
 )
 
 === Part 2 Rewards
@@ -1325,7 +1226,7 @@ The manor is a three-story stone building with *two routes to the cellar*. The p
 For battle maps, you'll need:
 
 + *Village festival square* — Open area with stalls, tables, central stage
-+ *Manor gate* — Iron gate, gravel path, stone walls
++ *Village green* — 20-foot ring, ropes, entrance and bell
 + *Manor foyer* — Grand entrance with twin staircases, rug in center
 + *Kitchen / cellar stairs* — Route A to cellar door
 
@@ -1349,7 +1250,7 @@ For theater of the mind, emphasize the *two paths*: left from the foyer leads th
 - Apple orchards (scarecrow encounter)
 - Open fields with scattered scarecrows
 - Stone wall surrounding the manor
-- Iron gate (gate guardian encounter)
+- Iron gate with a bell and three sets of tracks
 
 === Manor Interior — Branching Layout
 
@@ -1385,8 +1286,8 @@ The Kenku communication puzzle is the heart of Part 2's emotional core. Some gui
 #chart((1fr, 2fr),
   [Encounter], [Adjustment],
   [Animated Brooms], [Reduce to 3 brooms],
-  [Scarecrow], [Remove advantage on Glare save],
-  [Gate Guardians], [Remove the flying sword],
+  [Scarecrow], [Keep it on its post],
+  [Knight], [Referee blocks entry without dealing damage],
   [Rug], [Keep as-is (already weakened)],
   [Spectator], [Reduce HP to 30],
 )
@@ -1396,8 +1297,8 @@ The Kenku communication puzzle is the heart of Part 2's emotional core. Some gui
 #chart((1fr, 2fr),
   [Encounter], [Adjustment],
   [Animated Brooms], [Add 2 more brooms],
-  [Scarecrow], [Add a second scarecrow at half HP],
-  [Gate Guardians], [Add a second flying sword],
+  [Scarecrow], [Keep optional],
+  [Knight], [Start with one shield lit],
   [Rug], [Restore to full HP (27)],
   [Spectator], [Add +10 HP],
 )
@@ -1410,12 +1311,12 @@ The Kenku communication puzzle is the heart of Part 2's emotional core. Some gui
 
 #chart((1.7fr, 1.25fr, 2.3fr),
   [Act], [Target Time], [Notes],
-  [Festival + Brooms], [30-40 min], [Let players establish characters],
-  [Road (Harlan Briggs)], [10-15 min], [Social encounter, clues],
-  [Scarecrow], [15-20 min], [Combat, can compress if long],
-  [Gate Encounter], [20-30 min], [Full combat],
-  [Lockdown Scene], [15-20 min], [Atmosphere, no dice],
-  [*Total*], [*2.5-3 hours*], [],
+  [Festival], [20 min], [Introductions and games],
+  [Brooms], [35 min], [First combat],
+  [Investigation], [35 min], [Feather, argument, tray],
+  [Knight], [40 min], [Rescue or prevention],
+  [Commission], [20 min], [Supper and milestone],
+  [*Total*], [*2.5 hours*], [Allow time for questions],
 )
 
 === Part 2 Timing
@@ -1480,7 +1381,7 @@ All artwork in this adventure is *AI-generated*. Some publishing platforms (incl
 
 A reclusive sorcerer leaves his manor for the first time in a long time. Within hours, everything goes wrong.
 
-Animated brooms attack a village festival. Enchanted scarecrows turn hostile. The manor's defenses seal the building at nightfall, with something trapped inside.
+Brooms attack a pie contest. The village's favourite tournament knight refuses to let a challenger yield. High on the hill, one window burns through the night.
 
 Three visitors came seeking a bronze helm said to give a voice to those who cannot speak. The house welcomed them. Its guardian heard an impostor. Now a wounded guest hides upstairs, and two more listen for footsteps beneath the kitchen.
 

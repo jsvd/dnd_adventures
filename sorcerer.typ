@@ -1,6 +1,6 @@
 #import "theme/adventure.typ": *
 #show: adventure.with(title: "When the Sorcerer's Away")
-#let art = image("images/cover.png", width: 100%, height: 100%, fit: "cover")
+#let art = image(cover-path("cover"), width: 100%, height: 100%, fit: "cover")
 
 #let entry(name, dest) = block(width: 100%, below: 6pt)[
   #grid(columns: (auto, 1fr, auto), column-gutter: 5pt, link(dest, name), repeat[.], folio(dest))
@@ -75,7 +75,7 @@ The adventure moves through three tonal phases:
 ]
 ]
 
-#divider(image("images/part1_cover.png", width: 100%, height: 100%, fit: "stretch"), [Part 1 · Festival in Chaos])[
+#divider(image(cover-path("part1_cover"), width: 100%, height: 100%, fit: "stretch"), [Part 1 · Festival in Chaos])[
 #entry([The Broom Brigade], <brooms>)
 #entry([The Road], <road>)
 #entry([The Scarecrow and the Manor Gate], <scarecrow>)
@@ -408,7 +408,7 @@ The party reaches *level 2*. They've completed a long rest. They enter fresh, bu
 ]
 ]
 
-#divider(image("images/part2_cover.png", width: 100%, height: 100%, fit: "stretch"), [Part 2 · The Chaotic Manor])[
+#divider(image(cover-path("part2_cover"), width: 100%, height: 100%, fit: "stretch"), [Part 2 · The Chaotic Manor])[
 #entry([The Foyer], <foyer>)
 #entry([Exploration], <rooms>)
 #entry([First Floor], <upstairs>)

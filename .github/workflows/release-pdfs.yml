@@ -26,6 +26,13 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Ensure ImageMagick is available
+        run: |
+          if ! command -v magick && ! command -v convert; then
+            sudo apt-get update
+            sudo apt-get install -y imagemagick
+          fi
+
       - name: Build and verify both editions of each adventure
         run: |
           make check

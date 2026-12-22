@@ -1,6 +1,6 @@
 #import "theme/adventure.typ": *
 #let title = [The Old Road to Larkesh]
-#let art = image("images/old_road_to_larkesh_cover.png", width: 100%, height: 100%, fit: "cover")
+#let art = image(cover-path("old_road_to_larkesh_cover"), width: 100%, height: 100%, fit: "cover")
 #show: adventure.with(title: "The Old Road to Larkesh")
 
 #cover(art, title, [A Greyhawk Introductory Adventure #linebreak() For Level 1 Characters],

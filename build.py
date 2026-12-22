@@ -2,17 +2,44 @@
 import argparse
 from hashlib import sha256
 from pathlib import Path
+from shutil import which
+from subprocess import run
+from tempfile import TemporaryDirectory
 
 import typst
 
 
-ADVENTURES = ("larkesh", "sorcerer")
+COVERS = {
+    "larkesh": ("old_road_to_larkesh_cover",),
+    "sorcerer": ("cover", "part1_cover", "part2_cover"),
+}
+ADVENTURES = tuple(COVERS)
 
 
 def render(adventure, edition):
+    if edition == "print":
+        return compile_pdf(adventure, {"edition": edition})
+
+    magick = which("magick") or which("convert")
+    if not magick:
+        raise SystemExit("Install ImageMagick to build the illustrated PDFs.")
+    # Keep temporary assets inside Typst's project root. Regenerate on each
+    # pass so --check tests the conversion as well as the PDF renderer.
+    with TemporaryDirectory(dir=".") as tmp:
+        folder = Path(tmp).resolve().relative_to(Path.cwd())
+        for name in COVERS[adventure]:
+            run([
+                magick, f"images/{name}.png", "-background", "white",
+                "-alpha", "remove", "-alpha", "off", "-strip",
+                "-sampling-factor", "4:4:4", "-quality", "90", folder / f"{name}.jpg",
+            ], check=True)
+        return compile_pdf(adventure, {"edition": edition, "cover-dir": folder.as_posix()})
+
+
+def compile_pdf(adventure, inputs):
     compiler = typst.Compiler(
         f"{adventure}.typ", font_paths=["theme/fonts"],
-        ignore_system_fonts=True, sys_inputs={"edition": edition}
+        ignore_system_fonts=True, sys_inputs=inputs
     )
     try:
         pdf, warnings = compiler.compile_with_warnings()

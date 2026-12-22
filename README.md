@@ -12,9 +12,13 @@ Rerunning a published commit leaves its release unchanged.
 
 ## Local builds
 
-Run `make pdf` from the repository root with Python 3.11 or 3.12, venv and Make.
+Run `make pdf` from the repository root with Python 3.11 or 3.12, venv, Make and ImageMagick (v6 or v7).
 The first run installs the pinned Typst Python wheel in a project virtual environment.
 Subsequent builds run offline using bundled fonts and the art in `images/`.
+Screen builds convert only the cover and part illustrations to full-resolution
+JPEGs (quality 90, 4:4:4) in a temporary directory. The original PNGs stay
+unchanged. Direct Typst previews use those originals. Use the same ImageMagick
+and JPEG encoder versions when comparing hashes across machines.
 
 - `larkesh-screen.pdf` and `sorcerer-screen.pdf` use US Letter, parchment and illustrated covers.
 - `larkesh-print.pdf` and `sorcerer-print.pdf` use white A4 pages without cover art. Both retain table shading. Larkesh keeps its maps and Sorcerer keeps the linked session guides.

@@ -6,6 +6,12 @@
 #let display = "Nodesto Caps"
 #let caps = "My Font" // Embedded family name of Scaly Sans Caps
 #let print-mode = sys.inputs.at("edition", default: "screen") == "print"
+// Standalone Typst previews use the original artwork.
+#let cover-path(name) = if "cover-dir" in sys.inputs {
+  "/" + sys.inputs.at("cover-dir") + "/" + name + ".jpg"
+} else {
+  "/images/" + name + ".png"
+}
 #let edge = if print-mode { 16mm } else { 19mm }
 
 #let adventure(title: none, body) = {

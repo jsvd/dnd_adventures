@@ -47,7 +47,7 @@ The adventure prioritizes clear structure with defined goals, escalating stakes 
   [Part 2], [The Chaotic Manor], [2 → 3], [2–3 hours],
 )
 
-The party takes a Long Rest at the village inn before setting out for the manor at dawn.
+The party takes a Long Rest at the Copper Hive before setting out for the manor at dawn.
 
 ]
 
@@ -61,7 +61,7 @@ The party takes a Long Rest at the village inn before setting out for the manor 
 
 Yesterday Aldric Vorn answered an urgent official summons. No one here knows where he went. For the first time his creations can barely sense him. Some panic. Others obey their instructions with terrible precision.
 
-A mother, her fledgling and a companion came seeking a bronze helm rumoured to give a voice to those who cannot speak. The house welcomed them. Its guardian heard thieves imitating its master. Now one guest lies wounded upstairs and two shelter below. Can the adventurers persuade each side to hear the other?
+Chime came seeking a bronze helm said to give her daughter Pip a voice. Her younger brother Flint came along. The house welcomed all three Kenku. Vigil, Aldric's spectator, heard thieves imitating its master. Now Flint lies wounded upstairs while Chime and Pip shelter below.
 
 === Tone
 
@@ -91,21 +91,23 @@ The adventure moves through three tonal phases:
 
 *Tone:* Comic chaos building to tension
 
-== Act 1: Harvest Festival
+== Act 1: Highharvestide
+
+*Honeywick, Mistledale.* A few hours' walk from Ashabenford, this village of 400 lies among orchards and wildflower meadows in the Dalelands of the Forgotten Realms. At Highharvestide, neighbours come for the cider, wildflower honey and honey-glazed apple pies.
 
 *Festival map* (p. #folio(<maps>)).
 
 #read-aloud[
 Apple peel curls off a baker's knife. A broom catches it before it hits the cobbles. Beyond the market stalls a bell rings twice, followed by a roar of applause.
 
-"Three clean hits!" calls a voice from the green. "Who else wants a crack at the Unbeatable Knight?"
+"One clean hit wins a ribbon!" calls a voice from the green. "Who wants a crack at the Unbeatable Knight?"
 ]
 
 Ask each player why they're here and which attraction catches their eye. Let them introduce themselves by joining a game, cheering someone on or helping at a stall. Bring everyone to the square for the pie contest.
 
-*Village square.* The baker needs a judge to settle a dispute over whether crusts count. The brooms sweep around the judges' feet. The watch clears space for tables.
+*Village square.* Nell Barley, the baker, needs a judge. Do crusts count? The watch clears space for tables.
 
-*Market street.* A floating tray weaves between stalls, collecting empty tankards. A merchant claims to have tried on a helmet that let him speak without opening his mouth.
+*Market street.* A tray weaves between stalls collecting mugs. Tobias Reed, a travelling merchant, claims he once wore a helmet that let him speak without opening his mouth.
 
 *Village green.* See the Knight on p. #folio(<knight>). Offer a friendly bout before the contest. Show how the floating sword keeps spectators outside the ropes.
 
@@ -122,14 +124,13 @@ His enchanted helpers are old friends. The baker even ties a different coloured 
 #read-aloud[
 A contestant flings a fistful of pie. The broom with the blue ribbon swats him smartly across the backside.
 
-The crowd howls. Someone drops a mug. A second broom wheels round, and this time the blow knocks a man off his bench. Three more lift from the cobbles.
+The crowd howls. Someone drops a mug. A second broom wheels round, and this time the blow knocks a man off his bench. Two more lift from the cobbles.
 ]
 
-*Roll Initiative.* Run five Animated Brooms (CR 1/4 each) together. The constable opens an escape lane while the watch helps children clear the tables. No extra turns are needed for the watch.
+*Roll Initiative.* Run four Animated Brooms (CR 1/4 each) together. Constable Bram Holt opens an escape lane while the watch helps children clear the tables.
 
-*Show the pattern.* The brooms chase whoever made the latest mess. One ignores a woman carrying six whole pies to pursue a boy scattering crumbs. When he picks them up, it goes back to sweeping.
+The brooms chase people making a mess. They resume sweeping when the mess stops and retaliate if attacked.
 
-*Run the fight.* Start the brooms at different tables. Each pursues its own spill. If a character strikes one, that broom retaliates. Describe the targets before resolving attacks so players can intervene.
 
 === Ways to End the Chaos
 
@@ -149,7 +150,7 @@ Accept other workable plans. When everyone is safe, let the players decide what 
 #spread[
 == Act 3: Something's Wrong <leads>
 
-Marta Vess, the village reeve, helps the baker upright. The constable is counting heads. Music still drifts down market street. From the green the pie contest sounded much as it always does.
+Marta Vess, the village reeve, helps the baker upright. Bram is counting heads. Music still drifts down market street. From the green the pie contest sounded much as it always does.
 
 #read-aloud[
 "Has anyone seen the blue one do that before?" Marta asks. "I need to know whether it's safe to put these things back to work."
@@ -185,15 +186,15 @@ The merchant folds his arms. "I've known those brooms for years. Never so much a
 "Explain that to my backside."
 ]
 
-*The baker* spent yesterday morning chasing a watering can that kept soaking the same flower bed. Ask about the timing and he remembers it happened before the midday meal, hours before Harlan saw the travellers.
+*Nell Barley* spent yesterday morning chasing a watering can that kept soaking the same flower bed. Ask about the timing and he remembers it happened before the midday meal, hours before Harlan saw the travellers.
 
 *Marta* knows Aldric left yesterday at dawn, his first journey in years. The authorities urgently needed his expertise in a magical matter. Where he went and when he'll return are anyone's guess.
 
-*The merchant* defends Aldric's inventions. "He put a bronze helm on my head. I thought of a question and he answered it!" By the next village the story had grown. "They say his helmet lets even the mute speak."
+*Tobias Reed* defends Aldric's inventions. "He put a bronze helm on my head. I thought of a question and he answered it!" By the next village the story had grown. "They say his helmet lets even the mute speak."
 
 === The Insistent Tray
 
-An elderly man ducks under the innkeeper's stall. A tray bearing a full tankard dips after him. "Seven times I've said no!"
+An elderly man ducks under the stall of Edwin Moss, the innkeeper. A tray bearing a full tankard dips after him. "Seven times I've said no!"
 
 The man still holds his empty mug. The tray will keep offering a fresh drink until it collects the empty. Show another customer swapping mugs and the tray moving on immediately. Accept a swap, a decoy empty mug or a plan to contain it. Let a player try an idea before offering the clue.
 
@@ -211,11 +212,11 @@ The man still holds his empty mug. The tray will keep offering a fresh drink unt
 
 *Ring map* (p. #folio(<green-map>)).
 
-A rope marks a 20-foot square on the green. A brass bell hangs beside the entrance. Three painted shields on the Knight's breastplate light up one by one as challengers land blows.
+A rope marks a 20-foot square on the green. A brass bell hangs beside the entrance. The Knight bows to each new challenger.
 
-*Friendly bout.* Give a volunteer three swings with a padded sword. Roll a d20 and add their normal Strength-based melee attack bonus against AC 12 for the painted targets. Let them choose a second to call out an opening, granting Advantage on one swing. Three hits win a ribbon. No damage is dealt.
+*Friendly bout.* Give a volunteer three swings with a padded sword. Roll a d20 and add their normal Strength-based melee attack bonus against the Knight's AC 18. A single clean hit wins a ribbon. No damage is dealt.
 
-The flying sword referees, gently turning aside anyone trying to enter during a match. One bell starts the bout. Two bells or a surrender end it. The Knight bows, the lights fade and the sword rises clear.
+The flying sword referees, gently turning aside spectators. One bell starts the bout. Two bells or a surrender normally end it.
 
 === When the Rules Fail
 
@@ -228,7 +229,7 @@ A young challenger drops his padded sword and raises both hands. "I yield!"
 
 The Knight swings again. The lad tumbles into the ropes. A watchman ducks under them. The referee catches him across the chest with the flat of its blade and sends him sprawling.
 
-Two shields glow on the Knight's breastplate. The third is dark.
+The attendant rings the bell twice. The Knight raises both fists.
 ]
 
 #colbreak()
@@ -243,19 +244,16 @@ Two shields glow on the Knight's breastplate. The third is dark.
 
 *Roll Initiative.* The Knight stands in the centre. The challenger is tangled at the far rope. The sword hovers at the entrance. Start the party beside the bell unless they chose positions earlier.
 
-*Knight.* It ignores speech and keeps sparring. On its first turn it winds up for a blow, giving everyone a chance to act. It turns on anyone who challenges it or attacks it. If nobody intervenes, the watchman pulls the lad clear on the next swing and takes the blow himself.
+*Use both standard stat blocks.* The Knight keeps sparring, turning on anyone who challenges it. The flying sword attacks those who interfere.
 
-*Referee.* It strikes at anyone crossing the ropes during a bout. On its turn it pursues the last interfering creature still inside. It leaves anyone outside alone. Use Bludgeoning damage for its blunt blade.
 
 *Watch.* The constable clears the green. If someone draws the sword away, the watchman extracts the challenger immediately. Otherwise a character beside the lad can use an action to free him and pull him clear. No roll needed.
 
-=== Ending the Bout
+=== Clearing the Green
 
-- Strike the last painted shield (an attack against AC 12) to finish the contest and halt both constructs. Hits against the armour's normal AC count too.
-- Two bells dismiss the referee. The Knight keeps fighting until the third hit or until the ring is empty. Destroying the Knight also ends the bout.
-- Drop the ropes and lead everyone out. Once the ring is empty, the Knight bows and the referee returns to its stand.
+Freeing the challenger gets him out of danger. The constructs keep fighting. Let the party defeat them, lure them away or find a way to contain them.
 
-If the characters missed the friendly bout, have the attendant shout, "One more hit! Aim for the shield!" Reward other solutions that keep the crowd safe.
+If the players suggest a plan, ask how they put it into action. The watch can lend hands, ropes or a cart once the crowd is clear.
 ]
 ]
 
@@ -266,7 +264,7 @@ If the characters missed the friendly bout, have the attendant shout, "One more 
 Marta closes the festival. The watch checks the other enchantments and keeps people away from the ring. If the party prevented the bout, mention their warning and the tray when explaining her decision.
 
 #read-aloud[
-Marta sits on the inn steps and eases off a shoe. A piece of apple crust falls out.
+Under the swinging copper beehive that gives the Copper Hive its name, Marta sits on the inn steps and eases off a shoe. A piece of apple crust falls out.
 
 "I've a watch to keep here and a house full of these things up on the hill. Will you go up there and find out what's happened? Fifty gold from the village fund if you can put this right."
 ]
@@ -275,7 +273,7 @@ Mention a specific thing the party did to earn her confidence. She wants the vil
 
 === Supper at the Inn
 
-The innkeeper offers dinner and rooms. At sunset the manor's doors and shutters seal until dawn, as they do every night. Everyone here knows the routine.
+Edwin offers dinner and rooms. At sunset the manor's doors and shutters seal until dawn, as they do every night. Everyone here knows the routine.
 
 Ask what the adventurers think happened. If they suspect the travellers, let the baker recall when the watering can first went wrong. If they missed the merchant, have him tell his story over dinner.
 
@@ -344,9 +342,9 @@ Most helpers are two to five years old, the oldest barely ten. Daily contact gav
   [When], [What Happened], [Evidence the Party Finds],
   [Two days ago, dawn], [Aldric leaves], [Orders go awry],
   [Afternoon], [The house admits three Kenku], [Tea for three],
-  [Dusk], [Friend touches case, flees down to foyer], [Rug grips chair],
+  [Dusk], [Flint touches case, flees down to foyer], [Rug grips chair],
   [Minutes later], [Wounded on stairs. Family flees to refuge], [Blood trail],
-  [Yesterday], [Mother and child stay hidden despite dawn reopening], [Barred refuge],
+  [Yesterday], [Chime and Pip stay hidden despite dawn reopening], [Barred refuge],
   [Now], [Party enters], [Distant hum],
 )
 
@@ -415,7 +413,7 @@ The party can reach the family first. Let them leave to find the companion, look
 
 === Where Is the Guardian?
 
-The spectator is searching for the thieves it believes fled the workshop. The refuge conceals its occupants from magical detection. The guardian has searched the cellar, but the closed door and silence gave it no cause to suspect anyone was inside.
+Vigil, the spectator, is searching for the thieves it believes fled the workshop. The refuge conceals its occupants from magical detection. The guardian has searched the cellar, but the closed door and silence gave it no cause to suspect anyone was inside.
 
 Choose a sign of its search when the pace slows.
 
@@ -464,7 +462,7 @@ Must investigate.
 
 *Floor plan* (p. #folio(<manor-upper>)).
 
-Blood leads here from the foyer. If the party visits the cellar first, the mother can slip a sketch of her friend and the stairs under the door.
+Blood leads here from the foyer. If the party visits the cellar first, the mother can slip a sketch of her brother and the stairs under the door.
 
 *Landing.* Scorched wallpaper, a shattered mirror and an overturned suit of quite ordinary armour mark the chase. Two slippers follow the first visitor into the bedroom.
 
@@ -476,11 +474,11 @@ A black-feathered figure crouches against the wall, one hand pressed to a bandag
 
 ]
 
-*The companion* is conscious at 1 HP. The spectator wounded him on the stairs, then lost him as the shutters slammed. Food, care or healing earns his confidence. Healing works normally.
+*Flint, Pip's uncle* is conscious at 1 HP. The spectator wounded him on the stairs, then lost him as the shutters slammed. Food, care or healing earns his confidence. Healing works normally.
 
-He mimics a bell, the welcome and a shrill alarm. He points towards the workshop and chirps like a child. He lost sight of the others in the foyer.
+He taps his chest and makes the sharp click of flint striking steel. Then he mimics the welcome and a shrill alarm. He points towards the workshop and chirps like a child.
 
-He prefers to hide. A promise to find his friends and a convincing plan or DC 12 Persuasion brings him along. He takes cover in danger. His familiar call earns the mother's trust.
+He prefers to hide. A promise to find his family and a convincing plan or DC 12 Persuasion brings him along. He takes cover in danger. His familiar call earns Chime's trust.
 
 === Workshop and Library
 
@@ -537,14 +535,14 @@ A small chirp comes from behind the door. Someone shushes a child. A shadow move
 
 === The Communication Puzzle
 
-The mother barred this refuge herself. She has food and water but fears the guardian outside. The wards hide the occupants. Sound can still carry through the gap.
+Chime, Pip’s mother, barred this refuge herself. She and Pip have food and water but fear the guardian outside. The wards hide them. Sound still carries through the gap.
 
 ===== Sounds the Mother Knows
 
 #chart((1fr, 2fr),
   [Source], [Examples],
   [Sorcerer's voice], ["Welcome, welcome!" and "Do come in."],
-  [Companion voices], [Her friend calling, the fledgling],
+  [Family], [Flint striking steel, Pip's chirp],
   [Manor sounds], [Doors, locks, the spectator's hum],
   [Collected words], [Common phrases from past encounters],
 )
@@ -595,9 +593,9 @@ Listen for three discoveries. There is a child, they fear the guardian, and they
 
 *None.* Threats bring silence. Give the party time to apologise or find the companion.
 
-*Partial.* She answers from behind the bar. She can slide out a sketch of her friend and the stairs.
+*Partial.* Chime answers from behind the bar. She repeats the click of flint on steel, then slips out a sketch of her brother and the stairs.
 
-*Full.* Recognising why she came or offering a credible way out earns trust. Her friend's familiar call wins it immediately. She opens the door before the guardian arrives. Read the refuge description on p. #folio(<return>).
+*Full.* Recognising why she came or offering a credible way out earns trust. Her brother's familiar call wins it immediately. She opens the door before the guardian arrives. Read the refuge description on p. #folio(<return>).
 
 *Trigger.* Once they've had time to talk, she recounts their arrival in Aldric's voice. _"Welcome, welcome! Do come in!"_ The words carry up the stairs. The humming stops.
 
@@ -608,9 +606,9 @@ If she stays silent, let the party withdraw or seek help. Respect quiet communic
 #chapter("PART 2 | THE CHAOTIC MANOR")[
 
 #spread[
-== Act 4: The Spectator <guardian>
+== Act 4: Vigil the Spectator <guardian>
 
-The guardian speaks into one mind at a time. If the door is shut, it addresses the mother through it.
+Vigil speaks into one mind at a time. If the door is shut, it addresses Chime through it.
 
 #read-aloud[
 _"There you are."_
@@ -652,7 +650,7 @@ If fighting starts, the mother takes her daughter back inside. She can distract 
 
 === Ways Through
 
-*Stand aside.* An eye swivels towards the mother, ready to paralyse her. Give the players a last chance to intervene. She yields under threat to keep her daughter close. If the bar is down, it promises safe passage for all three. She lifts it and calls for her friend. The guests head downhill before Aldric arrives. If their friend is still hiding upstairs, help them find him first.
+*Stand aside.* An eye swivels towards the mother, ready to paralyse her. Give the players a last chance to intervene. She yields under threat to keep her daughter close. If the bar is down, it promises safe passage for all three. She lifts it and calls for her brother. The guests head downhill before Aldric arrives. If Flint is still hiding upstairs, help them find him first.
 
 *Persuade.* Count distinct pieces of evidence the party explains. Each must address the guardian's suspicions. Examples include tea for three, the recorded welcome, the intact case, the companion's account and the mother's plea.
 
@@ -704,7 +702,7 @@ The fight ends. In peace, omit the gesture. He finds his guardian keeping watch 
 
 His presence steadies the enchantments. He recalls the village brooms. He felt the alarms but knows nothing of the guests' purpose.
 
-If the bar is still down, the mother wants proof her friend is safe. Let the party fetch him or arrange safe passage. If the family was expelled, use the outcome table on p. #folio(<aftermath>).
+If the bar is still down, the mother wants proof her brother is safe. Let the party fetch him or arrange safe passage. If the family was expelled, use the outcome table on p. #folio(<aftermath>).
 
 === Inside the Refuge
 
@@ -724,11 +722,11 @@ The fledgling looks at you with eyes that hold a question she cannot ask.
 
 Through fragments of mimicry, gestures, and whatever communication methods the party has developed, the Kenku explain:
 
-A merchant tried Aldric's helm. His tavern story spread from village to village until the mother heard of a helmet that could give her child a voice. She brought her daughter and a friend to ask for help.
+Tobias Reed tried Aldric's helm. His tavern story spread from village to village until Chime heard of a helmet that could give Pip a voice. She brought her daughter and brother to ask for help.
 
 They didn't come to steal. They came to ask.
 
-They waited over tea. Their friend went looking for their host, touched the case and fled the alarm. When the guardian raised the defences, the mother carried her child here.
+They waited over tea. Flint went looking for their host, touched the case and fled the alarm. When Vigil raised the defences, Chime carried Pip here.
 
 === An Audience with Aldric
 
@@ -748,7 +746,7 @@ The child bows her head to receive it.
 
 ===== The Fledgling's First Words
 
-The room goes quiet. The fledgling's eyes widen. Her beak opens—but no sound comes out.
+The room goes quiet. Pip's eyes widen. Her beak opens, but no sound comes out.
 
 Instead, a voice appears in your mind. Small. Tentative. Her voice. Not mimicked. Not borrowed.
 
@@ -859,33 +857,38 @@ It stops attacking fallen characters. If everyone falls, Aldric arrives immediat
 
 _Village Reeve_
 
-*Appearance:* A practical woman in her forties with ink-stained fingers, gray-streaked hair pulled back severely, and the permanent squint of someone who reads too much by candlelight.
+Ink-stained fingers, sleeves rolled up. She counts heads before she asks what happened.
 
-*Personality:* No-nonsense, efficient, protective of her village. She doesn't waste words but isn't unkind.
 
-*Voice:* Clipped sentences. Gets to the point. "That's the sorcerer's mark. Something's wrong up there. Fifty gold if you fix it."
+*Voice.* "Fifty gold if you fix it. Bring everyone home."
 
-*Role:* Quest-giver in Part 1. Provides payment and closure if the party returns.
+Marta hires the party and pays them on their return.
 
 == Harlan Briggs
 
 _Tenant Farmer_
 
-*Appearance:* Stooped and sun-weathered. Turns an apple over in his hands as he talks.
+Harlan turns an apple in his hands as he talks. He saw the travellers and knows the safe path through the orchard.
 
-*Personality:* Stubborn, frightened, embarrassed. He's been laughed at before and doesn't want to seem foolish. But he's terrified.
 
-*Voice:* Gruff, reluctant. "I'm not drunk and I'm not crazy. I know what I saw."
+*Voice.* "I know what I saw."
 
-*Role:* Market witness to the three travellers. Knows how to pass the orchard safely.
+=== Around Honeywick
+
+*Tobias Reed, merchant.* An enthusiastic storyteller who tried the helm. "I hadn't even opened my mouth!"
+
+*Nell Barley, baker.* Outspoken and quick to laugh. Her watering can went wild before the Kenku arrived.
+
+*Edwin Moss, innkeeper.* Endlessly patient with guests and tray alike. Offers rooms at the Copper Hive.
+
+*Constable Bram Holt.* Dependable and a little overwhelmed. "One at a time, please. That goes for the brooms too."
 
 == Aldric Vorn
 
 _The Sorcerer_
 
-*Appearance:* Middle-aged, disheveled, robes that were once fine but are now perpetually rumpled. Kind eyes behind thick spectacles. Moves with the distracted energy of someone whose mind is always elsewhere.
+Rumpled robes and thick spectacles. He built a household that could run itself, then spent years teaching the kettle his favourite tunes.
 
-*Personality:* Brilliant, lonely, kind. He built his manor to need no one, and now realizes that was a mistake. He cares deeply but shows it awkwardly.
 
 *Voice:* Rapid, tangential. "I knew the kettle missed me when I went upstairs. I thought it was a figure of speech."
 
@@ -893,45 +896,45 @@ _The Sorcerer_
 
 #colbreak()
 
-== The Mother
+== Chime
 
-_Survivor_
+_Pip's mother_
 
 *Appearance:* Sleek black feathers now dull and ragged from hiding. Sharp eyes that miss nothing. Moves with the coiled tension of someone expecting violence.
 
-*Personality:* Protective and resourceful. She fears for her missing friend and wants her daughter to speak freely.
+*Personality:* Protective and resourceful. She fears for her missing brother and wants her daughter to speak freely.
 
-*Voice:* Borrowed sounds and gestures. She can reply mentally once someone shows her how.
+*Voice:* She introduces herself with the soft ringing of wind chimes. She can reply mentally once someone shows her how.
 
 *Role:* Decides when to open the refuge and whether to accept help.
 
-== The Companion
+== Flint
 
-*Upstairs* (p. #folio(<upstairs>)). A family friend. He twists a strip of curtain between his claws whenever he hears the guardian. He wants to find the others but fears the stairs.
+Chime's curious younger brother and Pip's uncle (p. #folio(<upstairs>)). His name sounds like flint striking steel. He twists a strip of curtain between his claws whenever he hears Vigil.
 
-== The Fledgling
+== Pip
 
-_The Child_
+_Fledgling_
 
 *Appearance:* Small, young, feathers still soft. Eyes too large for her face. Silent in a way that feels heavy.
 
 *Personality:* Curious despite everything. Watches the party with intensity. Wants desperately to communicate but has almost no vocabulary to draw from.
 
-*Voice:* Chirps. Clicks. A few borrowed words ("no," "help," "please") but nothing she can call her own. Until the helm.
+*Voice:* A short high chirp gives Pip her name. She knows a handful of borrowed words, including "help" and "please."
 
 *Role:* Her mother wants her to have the freedom to speak first.
 
-== The Spectator
+== Vigil
 
-_Guardian_
+_Spectator guardian_
 
-*Appearance:* A floating sphere roughly four feet in diameter. One large central eye, four smaller eyestalks. Chitin-plated and ancient.
+Vigil has served 30 years of a 101-year term. It has a soft spot for Aldric and a low opinion of the kettle.
 
-*Personality:* Dutiful, confused, traumatized. Has served the sorcerer for thirty years. Doesn't understand why its master's voice has been lying to it.
+*Aldric's orders.* "Protect my home, safeguard my research and remove anyone who enters without my permission. Do no unnecessary harm."
 
-*Voice:* Telepathic. Formal, suspicious, wounded. "The master's voice said many things. None of it was true. You will explain yourselves."
+*Voice.* Formal, precise and telepathic. "Until yesterday, I was exceptionally satisfied with my employment."
 
-*Role:* Searches for supposed thieves. It wants them gone for good. It has mistaken a repeated invitation for impersonation.
+*Role.* Vigil mistook a repeated welcome for impersonation. It wants the intruders gone.
 ]
 ]
 
@@ -1222,9 +1225,9 @@ The Kenku communication puzzle is the heart of Part 2's emotional core. Some gui
 
 #chart((1fr, 2fr),
   [Encounter], [Adjustment],
-  [Animated Brooms], [Add 2 more brooms],
+  [Animated Brooms], [Use 5 brooms],
   [Scarecrow], [Keep optional],
-  [Knight], [Start with one shield lit],
+  [Knight], [Use both standard stat blocks],
   [Rug], [Use the standard 27 HP],
   [Spectator], [Add +10 HP],
 )
@@ -1307,7 +1310,7 @@ All artwork in this adventure is *AI-generated*. Some publishing platforms (incl
 
 A reclusive sorcerer leaves his manor for the first time in a long time. Within hours, everything goes wrong.
 
-Brooms attack a pie contest. The village's favourite tournament knight refuses to let a challenger yield. High on the hill, one window burns through the night.
+Brooms attack a pie contest at Highharvestide in Honeywick. The village's favourite tournament knight refuses to let a challenger yield. High on the hill, one window burns through the night.
 
 Three visitors came seeking a bronze helm said to give a voice to those who cannot speak. The house welcomed them. Its guardian heard an impostor. Now a wounded guest hides upstairs, and two more listen for footsteps beneath the kitchen.
 

@@ -12,7 +12,7 @@ _1 square = 5 feet • 120 × 60 feet • North is up • Festival, p. #folio(<b
 #spread[
 === Village Square
 
-The pie judges sit on the stage at the north end of the square. Place one broom at each of the five picnic tables. Leave the central aisle clear for the watch to lead families away.
+The pie judges sit on the stage at the north end of the square. Place the four brooms at separate picnic tables. Leave the central aisle clear for the watch to lead families away.
 
 === Market Street
 

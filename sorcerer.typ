@@ -93,6 +93,8 @@ The adventure moves through three tonal phases:
 
 == Act 1: Harvest Festival
 
+*Festival map* (p. #folio(<maps>)).
+
 #read-aloud[
 Apple peel curls off a baker's knife. A broom catches it before it hits the cobbles. Beyond the market stalls a bell rings twice, followed by a roar of applause.
 
@@ -206,6 +208,8 @@ The man still holds his empty mug. The tray will keep offering a fresh drink unt
 == Act 4: The Unbeatable Knight <knight>
 
 === Before the Trouble
+
+*Ring map* (p. #folio(<green-map>)).
 
 A rope marks a 20-foot square on the green. A brass bell hangs beside the entrance. Three painted shields on the Knight's breastplate light up one by one as challengers land blows.
 
@@ -330,7 +334,7 @@ Across the gravel path the front doors open by themselves.
 
 == Overview
 
-Follow the blood upstairs to a wounded guest, or go straight to the cellar and earn the mother's trust. Either route can lead back to the workshop. The spectator believes it has contained an attempted theft.
+Follow the blood upstairs, investigate the study or follow small footprints to the kitchen. The spectator is searching for the guests. It has no idea two are hiding beneath its feet.
 
 == The Timeline
 
@@ -343,7 +347,7 @@ Most helpers are two to five years old, the oldest barely ten. Daily contact gav
   [Dusk], [Friend touches case, flees down to foyer], [Rug grips chair],
   [Minutes later], [Wounded on stairs. Family flees to refuge], [Blood trail],
   [Yesterday], [Mother and child stay hidden despite dawn reopening], [Barred refuge],
-  [Now], [Party enters], [Guardian patrols],
+  [Now], [Party enters], [Distant hum],
 )
 
 #colbreak()
@@ -362,7 +366,7 @@ A wooden leg snaps. One corner of the rug lifts, turns towards you and curls lik
 
 === Encounter: Animated Rug of Smothering
 
-Stat block on p. #folio(<constructs>).
+Stat block on p. #folio(<constructs>). Foyer plan on p. #folio(<manor-foyer>).
 
 #chart((3fr, 1fr, 1fr),
   [Creature], [HP], [CR],
@@ -379,7 +383,7 @@ Stat block on p. #folio(<constructs>).
 
 ===== Teaching Moment: Grapple and Restrain
 
-On a hit, the rug grapples instead of dealing immediate damage. Explain the escape DC and shared damage before anyone strikes. An ally can Help the victim escape.
+On a hit, the rug grapples instead of dealing immediate damage. Explain escape DC 13 and shared damage before anyone strikes. Suffocation adds one Exhaustion level at each turn's end. Remove those levels when breathing resumes. An ally can Help the victim escape.
 
 ]
 
@@ -398,49 +402,58 @@ Strong characters can help pull a friend free. Ask who will stay close enough to
 #spread[
 == Act 2: Exploration <rooms>
 
-The foyer's twin staircases curve upward to a landing. Hallways branch left and right. Everything is still. Dust motes hang in the morning light.
+*Ground floor* (p. #folio(<manor-ground>)). Offer three leads. Describe what they can see before asking which way they go.
 
-There are *two routes to the cellar* where the family shelters.
-
-#chart((1fr, 2fr, 2fr),
-  [Route], [Path], [Risk],
-  [*A: Kitchen*], [Foyer → Dining Room → Kitchen → Cellar stairs], [Direct, but passes the spectator's patrol],
-  [*B: Secret Passage*], [Foyer → Study → Hidden passage behind bookcase → Cellar (different entrance)], [Quieter, but requires DC 14 Investigation (automatic if they read the sorcerer's notes carefully)],
+#chart((1fr, 1fr),
+ [Clue], [Where it leads],
+ [Blood on the stairs], [Landing and bedroom],
+ [Small muddy prints], [Dining room and kitchen],
+ [Paper sliding across the floor], [A draught behind the study shelves],
 )
 
-The party doesn't know the routes yet — they discover them through exploration. Both lead to Act 3.
+The party can reach the family first. Let them leave to find the companion, look for the helm or fetch evidence. Remember promises made through the door.
 
-=== The Spectator: Roaming Threat
+=== Where Is the Guardian?
 
-The spectator patrols the manor rather than waiting at a fixed point. When the party makes noise (combat, loud conversation, breaking objects), roll or choose from the table below.
+The spectator is searching for the thieves it believes fled the workshop. The refuge conceals its occupants from magical detection. The guardian has searched the cellar, but the closed door and silence gave it no cause to suspect anyone was inside.
 
-===== Spectator Location
+Choose a sign of its search when the pace slows.
 
-#chart((1fr, 7fr),
-  [d4], [Location],
-  [1], [First-floor landing, overlooking the foyer],
-  [2], [Upper hallway, outside the bedchamber],
-  [3], [Kitchen, blocking the direct cellar route],
-  [4], [Ground-floor corridor, between study and dining room],
-)
+- A low hum travels along the ceiling, then fades.
+- A round shadow crosses the frosted glass at the far end of the landing.
+- The wounded guest grips a character's sleeve and holds his breath until the humming passes.
 
-The spectator moves every 10 minutes (or when the party triggers noise). If the party is cautious (Stealth DC 12 for the group), they can avoid it.
-
-*Early contact.* "Halt. The workshop is sealed." The spectator speaks into one mind at a time. Let a player discover they can answer silently. It accepts a retreat and watches anyone offering evidence. If attacked, it defends itself and falls back towards the workshop. Track injuries and agreements. If it falls or agrees to help, skip the corresponding confrontation at the cellar.
+#note[
+*Keep the discovery in the players' hands.* Ordinary exploration and the spent alarm cause no encounter. If the party deliberately hails the guardian, it asks about the missing thieves. It will hear evidence or follow a lead. If they win its cooperation now, honour that at the refuge. Aldric's return follows the family's discovery.
+]
 
 #colbreak()
 
-=== Ground Floor Rooms
+=== Dining Room
 
-*Sitting Room.* Three cups, one on a child's stool. A humming drawer holds guest records. Opening it sounds a chime unless disarmed (DC 12 Arcana or thieves' tools). The last entry reads "Three admitted. Awaiting host." Roll for the patrol if the chime sounds.
+#read-aloud[
+A chair draws itself out for you. Three cups of cold tea stand beside a plate of half-eaten biscuits. A cushion raises one seat by a good six inches. A black feather lies across it.
+]
 
-*Dining Room.* A single chair at a long table. Two cold breakfasts and an untouched supper wait at the same place. Sit down and the chair scoots in, adjusts your posture and offers you a napkin.
+The house served three guests. At the head of the same table, two cold breakfasts and a congealed supper crowd a single place setting. The house still expects Aldric home.
 
-*Kitchen.* An enchanted kettle sits on the cold stove. If anyone approaches, it heats itself and pours a cup of tea. Accepting triggers a recorded voice — the sorcerer's, warm and distracted: _"Welcome home. The cellar stores are stocked if you need anything. I'll be in the workshop."_ This voice is useful later: the Kenku can mimic it, and the spectator recognizes it.
+=== Kitchen
 
-*Study.* A sketch of a bronze helm bears a note. "A thought can be answered, even in silence. Prototype upstairs." A plan shows the latch behind the third shelf. Reading it reveals the passage automatically.
+A knife minces the same onion into paste. A cupboard flaps until someone takes a plate. When the kettle pours, a warm voice says, _"Make yourselves comfortable. I'll be with you shortly."_
 
-A DC 14 Investigation check on the bookcase reveals a hidden passage behind the third shelf — the latch is loose, and careful examination shows recent disturbance in the dust pattern. This passage leads down to the cellar.
+The voice matches the greeting at the gate. Small muddy prints descend the only stairs to the cellar (p. #folio(<cellar>)).
+
+=== Study
+
+A folded summons requests Aldric's expertise in an urgent magical matter. Leave its origin and destination open. Under it lies a sketch of a bronze helm marked _"Mental communication. Prototype in workshop."_
+
+#handout[
+The kitchen kettle appears to have developed a preference for Earl Grey. I have no recollection of giving it one.
+
+Must investigate.
+]
+
+*Concealed stair.* A loose page flutters against the lowest shelf. A character following the draught or inspecting the worn third shelf finds a brass catch. Otherwise a DC 14 Intelligence (Investigation) check finds it. The bookcase swings inward to reveal stairs up to the workshop. A plain handle opens the panel from above.
 ]
 ]
 
@@ -449,9 +462,11 @@ A DC 14 Investigation check on the bookcase reveals a hidden passage behind the 
 #spread[
 === First Floor <upstairs>
 
+*Floor plan* (p. #folio(<manor-upper>)).
+
 Blood leads here from the foyer. If the party visits the cellar first, the mother can slip a sketch of her friend and the stairs under the door.
 
-*Upper Hallway.* The blood trail turns into the bedchamber.
+*Landing.* Scorched wallpaper, a shattered mirror and an overturned suit of quite ordinary armour mark the chase. Two slippers follow the first visitor into the bedroom.
 
 #read-aloud[
 
@@ -461,24 +476,48 @@ A black-feathered figure crouches against the wall, one hand pressed to a bandag
 
 ]
 
-*The companion* is stable at 1 HP. The spectator wounded him as he ran back upstairs. It lost him when the shutters slammed and now guards the workshop. Food, care or healing earns his confidence. Healing works normally.
+*The companion* is conscious at 1 HP. The spectator wounded him on the stairs, then lost him as the shutters slammed. Food, care or healing earns his confidence. Healing works normally.
 
 He mimics a bell, the welcome and a shrill alarm. He points towards the workshop and chirps like a child. He lost sight of the others in the foyer.
 
 He prefers to hide. A promise to find his friends and a convincing plan or DC 12 Persuasion brings him along. He takes cover in danger. His familiar call earns the mother's trust.
 
+=== Workshop and Library
+
+Books crowd every bench. A mirror reflects the empty dining room, a quill records the holder's thoughts and a wooden dragon sneezes sparks when tickled.
+
+A bronze *Helm of Telepathy* sits behind intact glass. A red glow lingers on the case. Touching it does nothing. A DC 12 Intelligence (Arcana) check identifies the residue of a spent alarm. The companion can reproduce its shrill note.
+
 #colbreak()
 
-*Workshop.* Half-finished enchantment projects cover the workbenches: a mirror that reflects the wrong room, a pen that writes what you're thinking, and a *music box with no song*. A DC 13 Arcana check activates the music box — it plays a haunting melody the spectator recognizes. A character carrying the activated music box has *advantage on one Persuasion check* during the spectator parley in Act 4.
+A journal reads, _"My visitor answered a question without moving his lips. How could I let him start the conversation?"_ Leave the helm here or let the players bring it to Aldric.
 
-A bronze *Helm of Telepathy* rests behind intact glass. A red ward pulses around it. A brass plaque reads "Visitors, ring for assistance." Touching the case sounds the same alarm the companion triggered while looking for his host. The helm can stay here until Aldric returns.
+*Music box.* A DC 13 Intelligence (Arcana) check coaxes out a melody Aldric often played. Bring it along for Advantage on one Persuasion check with the guardian.
 
-#note[
+A concealed stair descends to the study. A narrow spiral stair leads up.
 
-===== Class Spotlight: Wizard / Ranger
+=== Attic Observatory <attic>
 
-Arcana checks on enchantments, Investigation on the sorcerer's notes and the secret passage, Survival for tracking the Kenku's path through the manor. Knowledge-oriented characters piece the story together fastest.
+*Observatory plan* (p. #folio(<manor-attic>)).
 
+#read-aloud[
+Sunlight spills through the windows. Above a brass telescope, stars turn slowly across the dome. An empty teacup balances on the arm of the only chair.
+]
+
+Turn the dial to change the view. Roll or choose. These are glimpses of wonder. None requires investigation.
+
+#chart((.45fr, 3fr),
+ [d6], [Through the eyepiece],
+ [1], [An ocean suspended above clouds],
+ [2], [Luminous mushrooms beneath a violet sky],
+ [3], [Bridges strung between floating islands],
+ [4], [A waterfall pouring into a starry void],
+ [5], [Three suns setting over dunes],
+ [6], [An immense creature drifting among the stars],
+)
+
+#handout[
+Must bring another chair. Observations would be considerably more enjoyable with someone to share them with.
 ]
 ]
 ]
@@ -488,19 +527,17 @@ Arcana checks on enchantments, Investigation on the sorcerer's notes and the sec
 #spread[
 == Act 3: The Cellar Door <cellar>
 
-The party reaches the cellar via whichever route they chose. A narrow staircase descends into darkness (Route A via the kitchen) or a cramped passage opens into a low-ceilinged tunnel (Route B via the study). Either way, they reach the same heavy wooden door — and sounds from beyond.
+*Cellar plan* (p. #folio(<manor-cellar>)). The kitchen stairs end among jars of preserves and dusty wine bottles. Iron bands cross a heavy door at the far end.
 
 #read-aloud[
 
-You hear your own voice. Words you said in the foyer, scrambled and rearranged. Then the cheerful greeting from the gate. A small whimper. Something heavy scrapes against the inside of the door.
-
-Something is in there. And it's been listening.
+A small chirp comes from behind the door. Someone shushes a child. A shadow moves in the gap beneath the wood.
 
 ]
 
 === The Communication Puzzle
 
-The mother barred this refuge from within. It has food, water and protection against forced entry. She can leave at any time, but the guardian patrols outside. She answers through borrowed sounds. Her daughter peeks under the door.
+The mother barred this refuge herself. She has food and water but fears the guardian outside. The wards hide the occupants. Sound can still carry through the gap.
 
 ===== Sounds the Mother Knows
 
@@ -548,34 +585,23 @@ Almost nothing. Chirps. Clicks. Distressed sounds. A few simple words ("no," "he
 
 Don't try to have a normal conversation. The Kenku can't answer open questions easily. They respond to yes/no questions, react to emotional tone, and tell stories through sequences of sound.
 
-If players get frustrated, that's okay — so are the Kenku. If players find a creative way to communicate (writing under the door, asking only yes/no questions, feeding them phrases to repeat back), reward it.
+If the players stall, have her echo a player's words. Encourage writing, gestures beneath the door or lending her phrases.
 
-The emotional beat matters more than the information.
-
-]
-
-=== The Key Moment
-
-Recognising why they came, reuniting the companion with them or demonstrating a safe way out earns full trust.
-
-===== Signals of Trust
-
-#chart((2fr, 2fr, 1fr),
-  [Party Response], [Kenku Reaction], [Trust Level],
-  [Hostile ("We're coming to get you")], [Dead silence. They won't help.], [None],
-  [Confused but neutral ("We don't understand")], [They keep trying, but stay guarded], [Partial],
-  [Recognition ("You came for the child")], [A sound almost like a sob. Then: "Yes."], [Full],
-)
-
-At full trust she slides the bar back once she believes the way is safe. Let the party earn trust later if they return with help.
-
-#note[
-
-===== Class Spotlight: Bard / Cleric
-
-Communication, Insight, and creative social play. High-Charisma characters can read tone, build trust, and find creative workarounds for the mimicry barrier. This is _the_ roleplay encounter.
+Listen for three discoveries. There is a child, they fear the guardian, and they came for help.
 
 ]
+
+=== When the Bar Lifts
+
+*None.* Threats bring silence. Give the party time to apologise or find the companion.
+
+*Partial.* She answers from behind the bar. She can slide out a sketch of her friend and the stairs.
+
+*Full.* Recognising why she came or offering a credible way out earns trust. Her friend's familiar call wins it immediately. She opens the door before the guardian arrives. Read the refuge description on p. #folio(<return>).
+
+*Trigger.* Once they've had time to talk, she recounts their arrival in Aldric's voice. _"Welcome, welcome! Do come in!"_ The words carry up the stairs. The humming stops.
+
+If she stays silent, let the party withdraw or seek help. Respect quiet communication. Without the greeting, the guardian can spot the family when they emerge. If the party gets everyone out unseen, skip the confrontation and bring Aldric home as they reach the gate.
 ]
 ]
 
@@ -584,21 +610,21 @@ Communication, Insight, and creative social play. High-Charisma characters can r
 #spread[
 == Act 4: The Spectator <guardian>
 
-Unless already resolved, the guardian arrives as the party speaks with the mother. If they work silently, it returns on patrol as they leave. It knows the guests are contained and has orders to respect the refuge.
+The guardian speaks into one mind at a time. If the door is shut, it addresses the mother through it.
 
 #read-aloud[
+_"There you are."_
 
-A voice echoes in your mind — not your ears. Telepathic. Ancient. Suspicious.
+A sphere floats down the stairs. Four eyestalks turn towards you. Its central eye stays fixed on the refuge.
 
-*"More intruders. The master's voice said many things. None of it was true. You will explain yourselves."*
-
-A floating sphere drifts down the stairs behind you. Four eyestalks. One central eye. It's watching all of you at once.
-
-*"Or you will be removed."*
-
+_"You entered the master's workshop. You impersonated him. You will leave this house and never return."_
 ]
 
-It knows nothing of the curse. It commanded the fleeing companion to halt. Terrified by a voice inside his head, he answered aloud with Aldric's welcome. Hearing its absent master after a workshop alarm convinced the guardian it faced an impostor. It never asked why he came.
+The mother points upstairs or taps the door. _"Please. Help."_ She refuses to leave without asking for the helm.
+
+_"Leave voluntarily, or I will remove you."_ An eyestalk turns your way. _"Stand aside."_
+
+Pause. Ask what the party does. If questioned, it describes ordering the companion to halt and hearing Aldric's voice in reply. It has never met Kenku and never asked why they came.
 
 === Combat: Confused Spectator
 
@@ -609,7 +635,7 @@ Stat block on p. #folio(<spectator>).
   [Spectator (confused)], [45], [3],
 )
 
-*Difficulty:* Hard (modified by trust)
+*Budget:* High for four, Moderate for five before assistance.
 
 === Kenku Assistance
 
@@ -620,32 +646,31 @@ Stat block on p. #folio(<spectator>).
   [Full], [Sustained distraction], [As partial, plus advantage on saves against rays],
 )
 
-When fighting starts, the mother repeats the welcome to distract the guardian if she trusts the party.
-
-The guardian falters. It heard that greeting from all over the house as it chased the companion. Could he have been repeating an invitation?
-
-If a player calls for quiet so they can talk, she stops.
+If fighting starts, the mother takes her daughter back inside. She can distract the guardian through the door. The companion takes cover.
 
 #colbreak()
 
+=== Ways Through
+
+*Stand aside.* An eye swivels towards the mother, ready to paralyse her. Give the players a last chance to intervene. She yields under threat to keep her daughter close. If the bar is down, it promises safe passage for all three. She lifts it and calls for her friend. The guests head downhill before Aldric arrives. If their friend is still hiding upstairs, help them find him first.
+
+*Persuade.* Count distinct pieces of evidence the party explains. Each must address the guardian's suspicions. Examples include tea for three, the recorded welcome, the intact case, the companion's account and the mother's plea.
+
+#chart((1fr, 1.5fr),
+ [Evidence], [Charisma (Persuasion)],
+ [One clue], [DC 15],
+ [Two clues], [DC 12],
+ [Three or more], [Automatic success],
+)
+
+Success lets the family stay until Aldric returns. The music box gives Advantage once. On failure it repeats its warning. New evidence permits another attempt.
+
+*Reconcile.* If players propose mental contact, obtain the mother's consent and explain she can answer in thought. No roll. The guardian hears her account and lowers its eyes. _"I ordered him to stop. I never gave him time to answer."_
+
+*Fight.* Roll Initiative if the party attacks or blocks removal after the warning. Spread rays between active opponents. Never target the child or fallen creatures. A character can use an action to offer evidence or broker contact. End combat immediately on agreement.
+
 #note[
-
-===== Parley and reconciliation
-
-It listens before striking. A compelling account supported by the register and intact case wins safe passage. Otherwise seek *3 successes before 2 failures*. Use DC 13 Insight or Persuasion, or DC 10 to explain a fresh clue. On failure it orders everyone out. It fights if attacked or defied. New evidence can pause combat.
-
-*Reconciliation.* Ask it to contact the mother. Secure her consent and explain she can answer in thought. No roll is needed if both agree. For the first time, she can tell the whole story. The guardian backs away and promises safe passage. She lifts the bar.
-
-Playing the *music box* from the workshop gives advantage on one Persuasion check during parley.
-
-]
-
-#note[
-
-===== Class Spotlight: All Classes
-
-A character can spend an action during combat to present evidence, speak for the family or arrange mental contact. Honour a truce immediately.
-
+*Timing.* Aldric interrupts at the start of round 3. If the guardian falls first, he arrives moments later. For a peaceful outcome, let the players finish the scene.
 ]
 ]
 ]
@@ -655,7 +680,7 @@ A character can spend an action during combat to present evidence, speak for the
 #spread[
 == Act 5: Resolution <return>
 
-Distant wards tug at Aldric without conveying details. The first alarm faded at lockdown. Renewed disturbances now draw him home. He arrives at the start of round 3 of the cellar fight, immediately after an earlier victory, or when peaceful talks conclude. If the guardian was dealt with upstairs, bring him in after the cellar exchange.
+Distance muffled the first pull of the wards. It faded at lockdown. Renewed disturbances bring Aldric home after the family is found, even if the guardian never fights. Use the timing on p. #folio(<guardian>).
 
 === The Sorcerer Returns
 
@@ -679,13 +704,13 @@ The fight ends. In peace, omit the gesture. He finds his guardian keeping watch 
 
 His presence steadies the enchantments. He recalls the village brooms. He felt the alarms but knows nothing of the guests' purpose.
 
-If the door is shut, the mother wants proof her friend is safe. Let the party fetch him or arrange safe passage with Aldric.
+If the bar is still down, the mother wants proof her friend is safe. Let the party fetch him or arrange safe passage. If the family was expelled, use the outcome table on p. #folio(<aftermath>).
 
-=== The Cellar
+=== Inside the Refuge
 
 #read-aloud[
 
-The door swings open. The cellar is small, a bolt-hole, not a room. Emergency supplies line the walls. Water. Dried food. A bedroll.
+The bar slides back. Water jugs, dried food and two bedrolls fill a tiny refuge.
 
 Two figures huddle in the corner. One adult Kenku, feathers dull and ragged, watching you with desperate, calculating eyes. And pressed against her side, a smaller shape. A fledgling. Young. Silent.
 
@@ -705,24 +730,15 @@ They didn't come to steal. They came to ask.
 
 They waited over tea. Their friend went looking for their host, touched the case and fled the alarm. When the guardian raised the defences, the mother carried her child here.
 
-=== What the Party Can Do
+=== An Audience with Aldric
 
-Aldric asks, "What would you have me do?" Let the party lead.
+Ask what the party tells him. Let them suggest the helm, vouch for the guests or ask the guardian to relay the mother's account with her permission.
 
-+ *Suggest the helm* from the sorcerer's workshop, connecting the dots between the telepathy helm and the Kenku curse
-+ *Vouch for the Kenku* and explain what they went through, what they lost
-+ *Ask the guardian* to explain what it heard from the mother, with her permission
-+ *Decline to intervene.* Aldric offers safe passage.
-
-If no one found the helm, the mother traces its outline above her head. Let the characters investigate the workshop or recall the festival rumour.
-
-The mother wants her child to be able to start a conversation herself.
-
-
+If nobody mentions the helm, the mother sketches it and points to her daughter. She came here to ask for it. No roll or prior discovery is required. She wants her child to be able to start a conversation herself.
 
 === The Helm of Telepathy
 
-If the party proposes the helm or a similar solution, Aldric fetches the prototype. Ask the family first.
+Aldric retrieves the prototype if needed and asks permission to fit it. At first nothing happens. He studies the runes, then rotates a small bronze ring.
 
 He adjusts the enchantment so the wearer can reach out unaided. This first fitting establishes attunement.
 
@@ -749,7 +765,7 @@ Her mother nods. The bronze rim slips over the little one's eyes.
 #spread[
 === Aftermath <aftermath>
 
-"You keep it until we find you something better," Aldric says, adjusting the rim. "Something a little less ridiculous." The helm stays with her unless she accepts a replacement.
+*If the child receives the helm,* Aldric adjusts the rim. "You keep it until we find you something better. Something a little less ridiculous." It stays with her until she accepts a replacement.
 
 If the family trusts them, Aldric offers rooms to all three guests while he researches a better solution. "I've several spare bedrooms, you know."
 
@@ -768,8 +784,8 @@ The party reaches *level 3* when the village is safe and the family’s fate is 
   [Foyer], [1 × Animated Rug], [Moderate / Low], [Free an ally],
   [Exploration], [—], [Help companion, find helm],
   [Cellar Door], [—], [—], [Earn Kenku trust (affects spectator fight)],
-  [Spectator], [Confused Spectator], [Hard (variable)], [Fight, parley or reconcile],
-  [Resolution], [—], [—], [Advocate for Kenku, give helm → emotional climax],
+  [Spectator], [Confused Spectator], [Variable], [Intervene or stand aside],
+  [Resolution], [—], [Secure an audience for the family],
 )
 
 #note[
@@ -785,7 +801,7 @@ The party reaches *level 3* when the village is safe and the family’s fate is 
   [Part 2, Act 1], [Grapple and restrain],
   [Part 2, Act 2], [Environmental storytelling],
   [Part 2, Act 3], [Roleplay, creative communication],
-  [Part 2, Act 4], [Boss fights, skill challenges],
+  [Part 2, Act 4], [Evidence, negotiation and combat],
 )
 
 ]
@@ -800,7 +816,7 @@ Leave time for the family to decide what to do. Ask who walks back to tell Marta
 
 == Consequences and Failure
 
-Not every table reaches the best ending. The adventure's emotional impact depends on real stakes — the party's choices must matter, and that means failure is possible.
+Resolve the village's safety separately from the family's request. Ask who goes looking for any missing guests.
 
 === Outcome Table
 
@@ -808,7 +824,8 @@ Not every table reaches the best ending. The adventure's emotional impact depend
   [Outcome], [What Happens],
   [*Mistrust*], [If threatened, the mother stays behind the bar. Aldric asks the party to withdraw. The companion or another trusted intermediary can later arrange safe passage.],
   [*Guardian lost*], [Aldric grieves. He still hears the party out. The family can receive the helm even if the guardian died.],
-  [*Retreat*], [The guardian holds its position. Aldric arrives as the party regroups and invites them back to explain.],
+  [*Expulsion*], [The family leaves without the helm. Fresh tracks lead to the orchard. A promise that Aldric will hear them brings them back. Otherwise they continue home.],
+  [*Retreat*], [If the party abandons the family, resolve expulsion. They can still seek out the guests after Aldric returns.],
 )
 
 === Spectator Defeat Behavior
@@ -914,7 +931,7 @@ _Guardian_
 
 *Voice:* Telepathic. Formal, suspicious, wounded. "The master's voice said many things. None of it was true. You will explain yourselves."
 
-*Role:* Protects the workshop and respects the refuge. Its mistake was treating an invitation as a stolen password.
+*Role:* Searches for supposed thieves. It wants them gone for good. It has mistaken a repeated invitation for impersonation.
 ]
 ]
 
@@ -923,9 +940,9 @@ _Guardian_
 #spread[
 == Malfunctioning Scarecrow
 
-Use the standard *Scarecrow* stat block with the following modifications:
+Use the orchard variant below. It takes one action per turn.
 
-- *Glitching Glare:* The scarecrow's Terrifying Glare malfunctions; targets make their saving throw with advantage.
+Its gaze flickers, granting Advantage on the save. It returns to its post once the fruit is safe.
 
 #monster[
 
@@ -1044,11 +1061,11 @@ Use the standard *Spectator* stat block with the following modifications based o
 
 ===== Roleplaying the Spectator
 
-The spectator isn't evil. It's been tricked, confused, and is now deeply suspicious of everyone. It genuinely believes it's protecting the manor.
+The guardian believes it heard an impostor. It will explain its orders and listen to evidence before using force.
 
 If the party attempts to reason with it, it listens, but it's been burned. Any claim to be authorized, any mention of the sorcerer's name, makes it _more_ suspicious, not less.
 
-What works: The guest register, untouched helm and companion's account. Ask whether it ever gave the guest time to answer. The workshop melody grants advantage on one Persuasion check.
+Use the evidence table on p. #folio(<guardian>). The music box gives Advantage on one Persuasion check. Direct mental contact with the willing mother resolves the dispute.
 
 What doesn't work: Lying. Claiming to speak for the sorcerer. Using the sorcerer's name as a password.
 
@@ -1097,7 +1114,7 @@ _Medium Aberration (Beholder), Lawful Neutral_
 
 *_Confused State (Partial or Full Trust)._* If the party earned at least partial Kenku trust, the spectator wastes its first turn in combat as mimicked voices paralyze it with indecision. It also has disadvantage on Bite attacks for the rest of the fight.
 
-*_Kenku Interference (Full Trust Only)._* While the mother distracts the guardian, targets have advantage on saving throws against its Eye Rays.
+*_Kenku Interference (Full Trust Only)._* While the mother distracts the guardian, her allies have advantage on saving throws against its Eye Rays.
 
 === Actions
 
@@ -1136,21 +1153,9 @@ While wearing this helm, you can use an action to cast the _detect thoughts_ spe
 
 *Modification for Kenku:* When worn by a Kenku, this helm allows the wearer to project original thoughts telepathically, bypassing the Kenku curse's restriction on original speech. The Kenku can communicate freely through telepathy, though their audible voice remains limited to mimicry.
 
-== Reward Items
+== A Voice of Her Own
 
-The following items may be offered as rewards by the sorcerer or found in the manor:
-
-==== Broom of Flying (Damaged)
-
-_Wondrous item, uncommon_
-
-One of the animated brooms from the festival, now inert. With 8 hours of work and a successful DC 15 Arcana check, it can be repaired into a functional _broom of flying_. On a failed check, the broom remains inert but can be attempted again.
-
-==== Ring of Mind Shielding
-
-_Ring, uncommon (requires attunement)_
-
-Found in the sorcerer's study. While wearing this ring, you are immune to magic that allows other creatures to read your thoughts, determine whether you are lying, know your alignment, or know your creature type.
+The helm belongs to the fledgling once fitted. She can use it even if the party missed the workshop entirely. The guardian can relay her mother's account, but only the helm lets the child choose when to speak for herself.
 
 #colbreak()
 
@@ -1169,97 +1174,21 @@ Found in the sorcerer's study. While wearing this ring, you are immune to magic 
 
 #chart((1fr, 2fr),
   [Source], [Reward],
-  [Sorcerer's payment], [100 gp],
-  [Manor exploration], [Various small valuables worth 50 gp total],
+  [Sorcerer's payment], [100 gp total],
   [Sorcerer's gratitude], [One uncommon magic item of DM's choice],
 )
 
 #note[
 
-===== Scaling Rewards
+===== Sharing Rewards
 
-For wealthier campaigns, multiply gold values by 2-3. For lower-magic campaigns, replace the magic item reward with a favor from the sorcerer (a one-time casting of a 3rd-level or lower spell, access to his library for research, etc.).
-
-]
-]
-]
-
-#chapter("APPENDIX D | MAPS")[
-= Appendix D: Maps <maps>
-#spread[
-== Manor Overview
-
-The manor is a three-story stone building with *two routes to the cellar*. The party can explore freely; both routes converge at the cellar door.
-
-*Ground Floor:*
-
-- *Foyer* — Main entrance, grand staircase, rug of smothering encounter
-- *Sitting room* — Tea and guest register in alarmed drawer (DC 12 to disarm)
-- *Dining room* — Single chair (animates when sat in), lonely details
-- *Kitchen* — Enchanted kettle, cellar stairs access (*Route A* to cellar)
-- *Study* — Research notes, hidden passage behind bookcase (*Route B* to cellar, DC 14 Investigation)
-
-*First Floor:*
-
-- *Landing* — Overlooks foyer, spectator patrol point
-- *Upper hallway* — Blood trail to bedchamber
-- *Workshop* — Helm of Telepathy in glass case, music box (DC 13 Arcana), half-finished projects
-- *Bedchamber* — Wounded companion behind the bed
-- *Library* — Magical texts
-
-*Second Floor:*
-
-- Observatory, storage rooms, roof access
-
-*Cellar:*
-
-- Refuge barred by the mother. Both routes end outside it.
-- Accessible via kitchen stairs (Route A) or study secret passage (Route B)
-
-#note[
-
-===== Map Suggestions
-
-For battle maps, you'll need:
-
-+ *Village festival square* — Open area with stalls, tables, central stage
-+ *Village green* — 20-foot ring, ropes, entrance and bell
-+ *Manor foyer* — Grand entrance with twin staircases, rug in center
-+ *Kitchen / cellar stairs* — Route A to cellar door
-
-For theater of the mind, emphasize the *two paths*: left from the foyer leads through the dining room to the kitchen (Route A); right leads to the study and the hidden passage (Route B).
+The party shares 150 gp and one uncommon item chosen by the DM from the Dungeon Master's Guide. The helm is separate. The house's other possessions remain Aldric's. He may become a patron if the group continues.
 
 ]
-
-#colbreak()
-
-== Encounter Maps
-
-=== Festival Square
-
-- Market stalls around the perimeter
-- Central stage for contests
-- Tables and benches scattered throughout
-- Multiple exit points (alleys, main road)
-
-=== Manor Grounds
-
-- Apple orchards (scarecrow encounter)
-- Open fields with scattered scarecrows
-- Stone wall surrounding the manor
-- Iron gate with a bell and three sets of tracks
-
-=== Manor Interior — Branching Layout
-
-The foyer is the central hub (40 ft. × 30 ft.):
-
-- Twin curved staircases to the first floor landing
-- *Left hallway* → Dining room → Kitchen → Cellar stairs (Route A)
-- *Right hallway* → Study → Secret passage → Cellar (Route B)
-- Ornate (hostile) rug in the center
-- Upstairs: landing → hallway → workshop (Helm of Telepathy)
 ]
 ]
+
+#include "sorcerer_maps.typ"
 
 #chapter("APPENDIX E | DM GUIDANCE")[
 = Appendix E: DM Guidance <advice>
@@ -1321,11 +1250,11 @@ The Kenku communication puzzle is the heart of Part 2's emotional core. Some gui
 #chart((1.7fr, 1.25fr, 2.3fr),
   [Act], [Target Time], [Notes],
   [Foyer + Rug], [15-20 min], [Smother and rescue],
-  [Exploration (both floors)], [15-25 min], [Interactive rooms, roaming spectator],
+  [Exploration], [30-45 min], [Follow clues, optional attic],
   [Cellar Door Puzzle], [20-30 min], [The heart of Part 2],
   [Spectator], [20-30 min], [Combat, parley or reconciliation],
-  [Resolution], [15-20 min], [Let it breathe],
-  [*Total*], [*2-2.5 hours*], [],
+  [Resolution], [15-20 min], [Audience and rewards],
+  [*Total*], [*100–145 min*], [Allow time for a break],
 )
 
 == Safety Notes

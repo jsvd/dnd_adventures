@@ -31,7 +31,7 @@
 
 Written for new players and new Dungeon Masters, this adventure takes a party from level 1 to level 3 over approximately 6 hours of play.
 
-The adventure prioritizes clear structure with defined goals, escalating stakes across two sessions, a mix of combat, exploration, and roleplay, moral complexity without grimdark tone, and an emotional payoff that rewards player investment.
+Before play, read the premise and the timeline on p. #folio(<foyer>). Keep the two DM reference pages linked below open beside your dice or print them back to back.
 
 == At a Glance
 
@@ -39,7 +39,7 @@ The adventure prioritizes clear structure with defined goals, escalating stakes 
 
 *Players:* 4–5 | *Levels:* 1 → 3 | *Duration:* approx. 6 hours (two sessions)
 
-*You need:* 2024 Player's Handbook and Monster Manual (or SRD equivalents), the stat blocks in Appendix B (p. #folio(<constructs>)), and maps or theater-of-the-mind descriptions. See *Appendix A* (p. #folio(<npcs>)) for full NPC details.
+*You need:* 2024 Player's Handbook and revised Monster Manual (including Animated Broom), the stat blocks in Appendix B (p. #folio(<constructs>)), and maps or theater-of-the-mind descriptions. See *Appendix A* (p. #folio(<npcs>)) for full NPC details.
 
 #chart((1fr, 2fr, 1fr, 1.4fr),
   [Session], [Content], [Levels], [Duration],
@@ -54,6 +54,8 @@ The party takes a Long Rest at the Copper Hive before setting out for the manor 
 #entry([Part 1 · Festival in Chaos], <brooms>)
 #entry([Part 2 · The Chaotic Manor], <foyer>)
 #entry([Appendices], <index>)
+#entry([DM reference · Honeywick], <festival-guide>)
+#entry([DM reference · The Manor], <manor-guide>)
 
 #colbreak()
 
@@ -61,7 +63,7 @@ The party takes a Long Rest at the Copper Hive before setting out for the manor 
 
 Yesterday Aldric Vorn answered an urgent official summons. No one here knows where he went. For the first time his creations can barely sense him. Some panic. Others obey their instructions with terrible precision.
 
-Chime came seeking a bronze helm said to give her daughter Pip a voice. Her younger brother Flint came along. The house welcomed all three Kenku. Vigil, Aldric's spectator, heard thieves imitating its master. Now Flint lies wounded upstairs while Chime and Pip shelter below.
+Chime came seeking a bronze helm said to give her daughter Pip a voice. Her younger brother Flint came along. The house welcomed all three Kenku. Vigil, Aldric's spectator, mistook their mimicry for an attempt to impersonate its master. Now Flint lies wounded upstairs while Chime and Pip shelter below.
 
 === Tone
 
@@ -413,7 +415,7 @@ The party can reach the family first. Let them leave to find the companion, look
 
 === Where Is the Guardian?
 
-Vigil, the spectator, is searching for the thieves it believes fled the workshop. The refuge conceals its occupants from magical detection. The guardian has searched the cellar, but the closed door and silence gave it no cause to suspect anyone was inside.
+Vigil is searching for the thieves it believes fled the workshop. The refuge conceals its occupants from magical detection. The guardian checked the cellar, but the shelter looks sealed whether occupied or empty.
 
 Choose a sign of its search when the pace slows.
 
@@ -422,7 +424,7 @@ Choose a sign of its search when the pace slows.
 - The wounded guest grips a character's sleeve and holds his breath until the humming passes.
 
 #note[
-*Keep the discovery in the players' hands.* Ordinary exploration and the spent alarm cause no encounter. If the party deliberately hails the guardian, it asks about the missing thieves. It will hear evidence or follow a lead. If they win its cooperation now, honour that at the refuge. Aldric's return follows the family's discovery.
+*Keep the discovery in the players' hands.* Ordinary exploration and the spent alarm cause no encounter. If the party deliberately hails the guardian, it asks about the missing thieves. It will hear evidence or follow a lead. If they win its cooperation now, honour that at the refuge. If this meeting turns violent, Vigil withdraws to search for the fugitives. Preserve injuries and agreements. Aldric arrives after the family is found.
 ]
 
 #colbreak()
@@ -599,7 +601,7 @@ Listen for three discoveries. There is a child, they fear the guardian, and they
 
 *Trigger.* Once they've had time to talk, she recounts their arrival in Aldric's voice. _"Welcome, welcome! Do come in!"_ The words carry up the stairs. The humming stops.
 
-If she stays silent, let the party withdraw or seek help. Respect quiet communication. Without the greeting, the guardian can spot the family when they emerge. If the party gets everyone out unseen, skip the confrontation and bring Aldric home as they reach the gate.
+If she stays silent, let the party withdraw or seek help. If they give up the search, Aldric returns as they leave. He can offer safe passage, but Chime may still refuse. Respect quiet communication. Without the greeting, the guardian can spot the family when they emerge. If everyone slips away unseen, Aldric meets them at the gate.
 ]
 ]
 
@@ -608,7 +610,7 @@ If she stays silent, let the party withdraw or seek help. Respect quiet communic
 #spread[
 == Act 4: Vigil the Spectator <guardian>
 
-Vigil speaks into one mind at a time. If the door is shut, it addresses Chime through it.
+Vigil speaks into one mind at a time. If Chime is behind the door, it directs the adventurers to convey its demand. She can answer with two taps and a borrowed “No.”
 
 #read-aloud[
 _"There you are."_
@@ -618,7 +620,7 @@ A sphere floats down the stairs. Four eyestalks turn towards you. Its central ey
 _"You entered the master's workshop. You impersonated him. You will leave this house and never return."_
 ]
 
-The mother points upstairs or taps the door. _"Please. Help."_ She refuses to leave without asking for the helm.
+Chime points upstairs or taps the door. _"Please. Help."_ She refuses to leave without asking for the helm.
 
 _"Leave voluntarily, or I will remove you."_ An eyestalk turns your way. _"Stand aside."_
 
@@ -682,7 +684,7 @@ Distance muffled the first pull of the wards. It faded at lockdown. Renewed dist
 
 === The Sorcerer Returns
 
-If combat continues, read aloud.
+If combat continues, read aloud. In other outcomes, place Aldric wherever the party is and omit the gesture.
 
 #read-aloud[
 
@@ -702,9 +704,11 @@ The fight ends. In peace, omit the gesture. He finds his guardian keeping watch 
 
 His presence steadies the enchantments. He recalls the village brooms. He felt the alarms but knows nothing of the guests' purpose.
 
-If the bar is still down, the mother wants proof her brother is safe. Let the party fetch him or arrange safe passage. If the family was expelled, use the outcome table on p. #folio(<aftermath>).
+If the bar is still down, Chime wants proof her brother is safe. Let the party fetch him or arrange safe passage. If the family was expelled, use the outcome table on p. #folio(<aftermath>).
 
 === Inside the Refuge
+
+Read only when Chime first lifts the bar, even if this happens before Vigil appears.
 
 #read-aloud[
 
@@ -823,7 +827,7 @@ Resolve the village's safety separately from the family's request. Ask who goes 
   [*Mistrust*], [If threatened, the mother stays behind the bar. Aldric asks the party to withdraw. The companion or another trusted intermediary can later arrange safe passage.],
   [*Guardian lost*], [Aldric grieves. He still hears the party out. The family can receive the helm even if the guardian died.],
   [*Expulsion*], [The family leaves without the helm. Fresh tracks lead to the orchard. A promise that Aldric will hear them brings them back. Otherwise they continue home.],
-  [*Retreat*], [If the party abandons the family, resolve expulsion. They can still seek out the guests after Aldric returns.],
+  [*Retreat*], [If they leave Chime with Vigil, resolve expulsion. If the family is still hidden, use Mistrust. They can still seek out the guests after Aldric returns.],
 )
 
 === Spectator Defeat Behavior
@@ -844,6 +848,8 @@ It stops attacking fallen characters. If everyone falls, Aldric arrives immediat
 #entry([B · Confused Spectator], <spectator>)
 #entry([C · Magic Items], <items>)
 #entry([D · Maps and Layout], <maps>)
+#entry([E · Session 1 at the table], <festival-guide>)
+#entry([E · Session 2 at the table], <manor-guide>)
 #entry([E · DM Guidance], <advice>)
 #entry([F · Legal], <legal>)
 ]
@@ -1193,6 +1199,113 @@ The party shares 150 gp and one uncommon item chosen by the DM from the Dungeon 
 
 #include "sorcerer_maps.typ"
 
+#chapter("APPENDIX E | DM REFERENCE • SESSION 1")[
+= At the Table: Honeywick <festival-guide>
+#spread[
+*Level 1 • About 2½ hours • 4–5 players*
+
+#note[
+*Before play.* Check comfort with the themes on p. #folio(<advice>). Open the festival map (p. #folio(<maps>)) and ring (p. #folio(<green-map>)). Bookmark Animated Broom, Animated Armor and Animated Flying Sword in the Monster Manual. Set out four broom tokens.
+]
+
+== Welcome to Highharvestide
+
+Ask each player, _"What brought you to Honeywick, and who have you just met?"_ Let each try one thing. Bring everyone to Nell's pie contest (p. #folio(<brooms>)).
+
+*Practice bout.* Three padded swings against AC 18. One hit wins a ribbon. No damage. Show the sword keeping spectators outside the ropes.
+
+== When the Pie Flies
+
+Describe the blue broom striking a litterer. Ask everyone to roll Initiative. Write the names in descending order and roll once for all four brooms. On each turn ask, _"Who are you trying to help, and how?"_
+
+The brooms chase mess-makers, resume sweeping when the mess stops and retaliate if struck. Accept cleaning, luring or trapping them. Bram clears the square with the watch.
+
+== Give Them a Question
+
+Marta wants to know whether the brooms are safe to use again. Offer the feather, the argument and the tray (p. #folio(<leads>)). Give a clue when someone looks in the right place. A failed roll can cost time without hiding the clue.
+
+#colbreak()
+
+== Who Knows What?
+
+#chart((1fr, 2.45fr),
+ [Villager], [What to offer in play],
+ [Marta Vess], [Reeve. Aldric left at dawn yesterday on urgent official business.],
+ [Nell Barley], [Baker. Her watering can went wild that morning. The brooms came from the manor.],
+ [Harlan Briggs], [Farmer. Saw three crow-folk, one a child, going uphill that afternoon.],
+ [Tobias Reed], [Merchant. Aldric heard his thoughts through a bronze helm.],
+ [Edwin Moss], [Innkeeper. His serving tray wants the old man's empty mug.],
+ [Bram Holt], [Constable. Can close the ring if warned in time.],
+)
+
+*If they blame the visitors,* ask which came first, the watering can or the travellers. Let the players draw the conclusion.
+
+== Trouble on the Green
+
+*Early warning?* Let Bram halt the games. Credit the rescue. Otherwise a runner calls for the watch (p. #folio(<knight>)).
+
+Place the Knight in the middle, the lad at the east rope and the sword at the west entrance. The Knight keeps sparring. The sword attacks anyone interfering. Drawing it away lets the watchman pull the lad clear. A character beside him can do it with an action.
+
+== Supper and the Hill
+
+At the Copper Hive, recover missed clues over supper. Marta offers *50 gp on return*. The manor seals at sunset. If they leave early, follow p. #folio(<night>). Award *level 2* for protecting the festival. Allow a Long Rest.
+
+*Before packing up,* note who earned the watch's trust, what the party thinks happened and whether anyone remembers the helm.
+]
+]
+
+#chapter("APPENDIX E | DM REFERENCE • SESSION 2")[
+= At the Table: The Manor <manor-guide>
+#spread[
+*Level 2 • About 2 hours • 4–5 players*
+
+*Before play.* Confirm the level-up and rest. Keep the hidden stairs off player maps. Bookmark the rug (p. #folio(<constructs>)) and Vigil (p. #folio(<spectator>)). Skip the orchard fight and attic if time is short.
+
+== Foyer and Clues
+
+*Rug* (map p. #folio(<manor-foyer>)). AC 12, 27 HP. Drops the chair at Initiative. Smother +5, escape DC 13. A grapple replaces the initial damage. At the start of the victim's turn, deal 10 bludgeoning. Warn allies before they attack. The rug takes half damage rounded down and the victim takes that much too. If still choking at turn end add 1 Exhaustion. Remove suffocation levels when breathing resumes.
+
+#chart((1fr, 2.5fr),
+ [Lead], [Follow it to…],
+ [Blood], [Bedroom, p. #folio(<manor-upper>). Flint has 1 HP. Care earns trust. He hides unless given a plan or persuaded (DC 12).],
+ [Small prints], [Dining room, p. #folio(<manor-ground>). Tea for three. Kitchen stairs are the only way down.],
+ [Loose paper], [Study. Follow the draught or roll Investigation DC 14. Hidden stairs go up to the workshop.],
+)
+
+*Workshop.* Intact case, spent alarm, bronze helm. Music box (Arcana DC 13) grants Advantage on one Persuasion check with Vigil. Optional observatory on p. #folio(<manor-attic>).
+
+== Behind the Door
+
+*Cellar* (map p. #folio(<manor-cellar>)). Let the players talk first. Chime rings softly, Pip chirps, Flint clicks like steel striking stone. Two taps mean two guests inside. If stuck, slide a drawing of a helmet and a little bird under the door.
+
+*Cellar first?* Chime taps Flint's pattern. Show the sketch of a wounded figure and stairs. If they return with him, reward the detour with full trust.
+
+#colbreak()
+
+== When Vigil Arrives
+
+*Trust* (p. #folio(<cellar>)). Threats bring silence. Kind questions earn replies. Recognising Chime's purpose, offering safe passage or reuniting her with Flint opens the door. If they came here first, let them go back for him.
+
+Only bring Vigil in once the welcome echoes up the stairs or the family is spotted. On a quiet escape, bring Aldric to the gate. Vigil demands expulsion. Chime refuses. _"Stand aside."_ Pause for a choice.
+
+*Evidence.* Tea, welcome, intact case, Flint's account, Chime's plea. One clue requires Persuasion DC 15, two DC 12, three succeed. New evidence permits a retry. If players suggest telepathy, get Chime's consent and explain how to answer. That resolves the dispute.
+
+#note[
+*If they fight* (p. #folio(<guardian>)). Vigil has AC 14 and 45 HP. Roll two different d4 results. DC 12 saves. 1 Confusion (Wis), 2 Paralysis (Con), 3 Fear (Wis), 4 Wounding (Con, 3d10, half on success). Remember Spell Reflection. Spare Pip and fallen characters.
+
+*Partial trust* costs Vigil its first turn and gives it Disadvantage on Bite. *Full trust* also gives allies Advantage on saves against rays while Chime distracts it. Allow parley as an action.
+
+*Start of round 3.* Aldric intervenes. If Vigil falls or the party goes down first, he arrives immediately. In peace, let the scene finish.
+]
+
+== Who Gets an Audience?
+
+*Expelled?* Tracks lead to the orchard. A promised audience brings them back. *Still barred?* Find Flint or secure safe passage. *Together?* Let the players suggest the helm. Otherwise Chime asks. If Chime and Pip meet Aldric, read Pip's first words on p. #folio(<return>).
+
+When Honeywick is safe and the family's fate settled, award *level 3*. The party shares 50 gp from Marta, 100 gp from Aldric and one uncommon item. Pip keeps the helm.
+]
+]
+
 #chapter("APPENDIX E | DM GUIDANCE")[
 = Appendix E: DM Guidance <advice>
 #spread[
@@ -1206,7 +1319,7 @@ The Kenku communication puzzle is the heart of Part 2's emotional core. Some gui
 
 *Reward creative communication.* If players find inventive ways to communicate (writing under the door, asking only yes/no questions, feeding phrases to repeat back), let it work.
 
-*Give them time.* The mother can show what she wants by sketching a helmet, tapping her daughter's head and repeating the merchant's words. Let the party try its own solution.
+*Give them time.* Let Chime sketch the helm and tap Pip's head. Let the party try its own solution.
 
 == Scaling the Adventure
 
